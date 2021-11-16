@@ -9,3 +9,12 @@ Now we want to spawn a player ship. Click the -Setup button. In the next set of 
 
 Once you've spawned a player ship you are ready to go. If you're still trying to get started quickly, I suggest you spawn some enemies. Notice the two circles around the player ship. The inner circle is their short range radar range, the outer circle is their long range radar range. You should know that when the player docks with Icarus station, they will automatically get a 10 unit range increase to their long range radar range. Do the following to spawn enemies: -Player Ship > -Main > +Spawn Ship(s) > +Spawn Fleet > Spawn. You'll notice that the Spawn button changes into a >Spawn< button. This means that the GM screen is waiting for you to click on the screen to tell the sandbox the location of the enemies you want to spawn. Click outside of the player's sensor range. By default the sandbox spawns a fleet that is relatively comparable to the present player ships. The current default behavior for enemy ships spawned using this method is to stand their ground. If you're done spawning enemies, click the >Spawn< button to disable the GM Click mode. To make the newly spawned ships act more threatening, select them (I recommend a box drag). Then you can either click the Roaming button near the bottom right of the screen or you can right click near Icarus station. Roaming tells the enemy ships to pick the nearest target and start attacking. The right click near Icarus tells them to fly to where you clicked, attacking any convenient enemy along the way.
 
+# +Initial Set Up
+# +Spawn Ship(s)
+# +Order Fleet
+# +Order Ship
+# +Artifacts
+# +Tweak Terrain
+# +Countdown Timer
+# +Custom
+# +End Session
