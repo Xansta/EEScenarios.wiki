@@ -1,6 +1,12 @@
 The sandbox lets you run missions with added controls for the GM.
 ### Quick Start
-Once you've put scenario_09_sandbox.lua, sandbox_library.lua and sandbox_science_database.lua in the scripts folder of your Empty Epsilon installation, launch Empty Epsilon and click the Start server button. On the next screen select the Sandbox scenario (you'll need to scroll down a bit) and click the Start scenario button. On the next screen, click the left arrow on the left end of the 6/5 player crew widget, then click the Game master button followed by the Ready button near the bottom right of the screen. You're now on the game master (GM) screen where most of your interaction with the sandbox scenario takes place (assuming you're the GM). The sandbox has added a bunch of custom buttons just under the Pause button and the faction widget. At the top of the list is the +Initial Set Up button. The rest of the label tells you the version of the sandbox you're running. The sandbox uses the following convention for button labels: 
+Once you've put scenario_09_sandbox.lua, sandbox_library.lua and sandbox_science_database.lua in the scripts folder of your Empty Epsilon installation, launch Empty Epsilon and click the Start server button. On the next screen select the Sandbox scenario (you'll need to scroll down a bit) and click the Start scenario button. On the next screen, click the left arrow on the left end of the 6/5 player crew widget, then click the Game master button followed by the Ready button near the bottom right of the screen. You're now on the game master (GM) screen where most of your interaction with the sandbox scenario takes place (assuming you're the GM). The sandbox has added a bunch of custom buttons just under the Pause button and the faction widget. At the top of the list is the +Initial Set Up button. The rest of the label tells you the version of the sandbox you're running. 
+
+[[images/Main.png]]
+
+_**Note:** The images shown here show labels in upper and lower case since I have changed the default font on my installation of Empty Epsilon. You may see the same buttons with all upper case labels._
+
+The sandbox uses the following convention for button labels: 
 * If the first character is a plus sign ("+"), then the button brings up another set of buttons.
 * If the first character is a minus sign ("-"), then the button takes you back to a previous set of buttons.
 Click the +Initial Set Up button. In the next set of buttons, click the +Start Region button. In the next set of buttons, click the +Player Spawn Point button. In the next set of buttons, you'll see several region names. The sector of the named station in the region is in parentheses on the label. An asterisk indicates the current option (Icarus in this case). Click the Icarus (F5)* button.
@@ -38,7 +44,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
       - +Coolant
         - Add 1.0 coolant
         - Remove 1.0 coolant
-        - 1.0 (current) - 0.5 (increment) = 0.5 (result after click)
+        - 1.0 (current) - 0.5 (decrement) = 0.5 (result after click)
         - 1.0 (current) + 0.5 (increment) = 1.5 (result after click)
       - +Repair Crew
         - Add repair crew
@@ -179,10 +185,350 @@ Buttons with an asterisk at the end of the label indicate a selected option.
   - Ship Type On*
   - Ship Type Off
   - +Proximity 30U Dflt
+    - Default 30U
+    - Zero
+    - 5U
+    - 10U
+    - 20U
+    - 30U
 ## +Spawn Ship(s)
+- +Spawn Fleet
+  - +Exuari
+    - List of buttons: one for each faction, selection determines faction of fleet and single ship
+  - +1 (current strength ratio) player strength: 19* (calculated relative fleet value: player strength multiplied by ratio)
+    - 1/4
+    - 1/2
+    - 1*
+    - 2
+    - 3
+    - 5
+    - 8
+  - +Set Fixed Strength (asterisk on this or above button indicates selection between relative or fixed fleet strength)
+    - 250 (current) - 50 (decrement) = 200 (result after click)
+    - 250 (current) + 50 (increment) = 300 (result after click)
+  - +Random-U (ship category or Random - Filter value: U means to exclude unusual ships from fleet selection)
+    - +Group Random
+      - Random*
+      - Fighters
+      - Chasers
+      - Frigates
+      - Beamers
+      - Missilers
+      - Adders
+      - Non-DB
+      - Drones
+    - +Exclude-U
+      - Nuke
+      - Warp
+      - Jump
+      - Unusual*
+    - selectivity:full
+  - +unmodified
+    - Unmodified*
+    - Improved
+    - Degraded
+    - Tinkered
+  - +Stand Ground (default orders)
+    - Roaming
+    - Idle
+    - Stand Ground*
+  - +At Click
+    - At Selection
+    - Sensor Edge
+    - Beyond Sensors
+    - +Away
+      - +90 Degrees
+        - Random
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +60U
+        - 5U
+        - 10U
+        - 20U
+        - 30U
+        - 40U
+        - 50U
+        - 60U*
+    - +Ambush 5 (number indicates distance in units)
+      - 3
+      - 4
+      - 5*
+      - 6
+      - 7
+    - At Click*
+  - Spawn
+- +Spawn a Ship
+  - +At Click
+    - At Selection
+    - Sensor Edge
+    - Beyond Sensors
+    - +Away
+      - +90 Degrees
+        - Random
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +60U
+        - 5U
+        - 10U
+        - 20U
+        - 30U
+        - 40U
+        - 50U
+        - 60U*
+    - +Ambush 5 (number indicates distance in units)
+      - 3
+      - 4
+      - 5*
+      - 6
+      - 7
+    - At Click*
+  - Spawn Gnat (Spawn indicated ship type, Gnat in this case)
+  - List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
 ## +Order Fleet
+- +Select Fleet (needs rework, I don't recommend using this function)
+  - List of buttons: one for each fleet spawned: Label: fleet number and the call sign of one ship in the fleet 
+- +Reorganize Fleet (needs rework, I don't recommend using this function)
+- +Average Impulse
+  - Selected ships
+  - List of buttons: one for each fleet spawned: Label: fleet number and the call sign of one ship in the fleet (questionable functionality)
+- Set Player Fleet
+- Set Singly Scanned
+- Set Fully Scanned
 ## +Order Ship
+- +Warp/Jump Jammer
+  - Jam range 10 (current) - 5 (decrement) = 5U (result after click)
+  - Jam range 10 (current) + 5 (increment) = 15U (result after click)
+  - Drop Jammer 10U (10 indicates the jammer range of the jammer once it is dropped)
+- +Specials
+  - +Select Ship
+  - +Change from W12 (W12 is the call sign of the ship selected)
+  - +Shld Drain Beams
+    - No Shield Drain*
+    - Shld Drain Fctr:1
+    - Shld Drain Fctr:2
+    - Shld Drain Fctr:3
+    - Shld Drain Fctr:5
+    - Shld Drain Fctr:8
+    - Shld Drain Fctr:13
+    - Shld Drain Fctr:21
+  - Shield Freq Adjust
+  - +Tactical Hop
+    - No Tactical Hop*
+    - +Hop Type
+      - Hop Type 1 (hop to 4 units on the other side of target)
+      - Hop Type 2 (hop to 4 units on the other side of target and bring weapons to bear)
+      - Hop Type 3 (hop to optimum weapons range to other side of target)
+      - Hop Type 4 (hop to optimum weapons range to other side of target and bring weapons to bear)
+      - Hop Type 5 (like type 4, but with initial ship health evaluation: bad: retreat, good: attack)
+  - +Spiky Spin
+    - No Spiky Spin*
+    - Spiky Spin 10
+    - Spiky Spin 25
+    - Spiky Spin 50
+    - Spiky Spin 75
+    - Spiky Spin 90
+  - +Special Factor 1 (the higher the number, the more common the specials)
+    - Special Factor 0
+    - Special Factor 1*
+    - Special Factor 2
+    - Special Factor 3
+    - Special Factor 5
+    - Special Factor 8
+  - Special GM Msg On (toggle GM special notification message)
+- +Attach/Detach
+  - +Attach To Ship
+    - +Select object(s)
+      - List of three buttons: one for each of the nearest CpuShips: Label: Attach to (CpuShip call sign)
+  - +Detach
+    - +Select object(s) (will only appear if nothing selected)
+- +Patrol
+  - +Select ship
+  - +Select X3 (X3 is the call sign of the selected ship in this example)
+  - +Change from X3
+  - Add patrol point
+  - Add patrol point 3 (patrol point 1 is the current ship location, 2 is where you just clicked)
+  - Del Patrol Points
+- +AI
+  - default
+  - fighter
+  - missilevolley
+  - evasion
+- +Formation
+  - +Select X3
+  - +Change from X3
+  - Set Formation Target
+  - +Shape
+    - +V
+      - V
+      - V4
+      - Vac
+      - Vac4
+    - +A
+      - A
+      - A4
+      - Aac
+      - Aac4
+    - +Line
+      - /
+      - /ac
+      - -
+      - -4
+      - \
+      - \ac
+      - |
+      - |4
+    - +M
+      - M
+      - M6
+      - Mac
+      - Mac6
+    - +W
+      - W
+      - W6
+      - Wac
+      - Wac6
+    - +X
+      - X
+      - X8
+      - Xac
+      - Xac8
+  - +Spacing
+    - Spacing: 0.5
+    - Spacing: 0.6
+    - Spacing: 0.7
+    - Spacing: 0.8
+    - Spacing: 0.9
+    - Spacing: 1.0
+    - Spacing: 1.1
+    - Spacing: 1.2
+  - Create Formation (appears after formation fully configured)
+  - Remove Formation (appears after formation created)
+- +Revert
+  - List of Reverts
+  - +Select Ship
+  - Revert X1 (appears only if a ship has been selected - X1 in this example)
+- Docked?
+- Jam Sensors (button appears if one or more ships are selected)
 ## +Artifacts
+- +Drop Point
+  - +Escape Pod
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Place Pod
+      - Near radius but safe (button only appears if associated to a black hole)
+      - Edge but in danger (button only appears if associated to a black hole)
+      - Near radius but outside (button only appears if associated to a wormhole)
+      - Edge but inside (button only appears if associated to a wormhole)
+      - +90 Degrees (these three buttons, degrees, units and create, only appear if "Near To" selected)
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +30 Units
+        - .5U
+        - 1U
+        - 2U
+        - 3U
+        - 5U
+        - 10U
+        - 20U
+        - 30U*
+      - Create at 90 Deg (current angle setting), 30U (current distance setting)
+  - +Marine Point
+    - Drop marines*
+    - Extract marines
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Set Marine Point
+  - +Engineer Point
+    - Drop engineers*
+    - Extract engineers
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Set Engineer Point
+  - +Medical Team Point
+    - Drop Medical Team*
+    - Extract medical team
+    +At Click
+      - At Click*
+      - Associated
+      - Near To
+    Set Medic Point
+  - +Custom Supply
+    - Info: Label (switches between Label, Stock and Scan)
+    - +Missiles N1E1M2H4 (the information after the missiles part of the label tells the maximum number for each type of missile)
+      - +Nuke 1-1 (numbers represent range of the number of nukes to be placed in the supply drop)
+        - Min 1 (current) - 1 (decrement) = 0 (result after click)
+        - Min 1 (current) + 1 (increment) = 2 (result after click)
+        - Max 1 (current) - 1 (decrement) = 0 (result after click)
+        - Max 1 (current) + 1 (increment) = 2 (result after click)
+      - +EMP 1-1 (range of EMPs to be provided)
+        - Min 1 (current) - 1 (decrement) = 0 (result after click)
+        - Min 1 (current) + 1 (increment) = 2 (result after click)
+        - Max 1 (current) - 1 (decrement) = 0 (result after click)
+        - Max 1 (current) + 1 (increment) = 2 (result after click)
+      - +Mine 2-2 (range of mines)
+        - Min 2 (current) - 1 (decrement) = 1 (result after click)
+        - Min 2 (current) + 1 (increment) = 3 (result after click)
+        - Max 2 (current) - 1 (decrement) = 1 (result after click)
+        - Max 2 (current) + 1 (increment) = 3 (result after click)
+      - +Homing 4-4 (range of homing missiles)
+        - Min 4 (current) - 1 (decrement) = 3 (result after click)
+        - Min 4 (current) + 1 (increment) = 5 (result after click)
+        - Max 4 (current) - 1 (decrement) = 3 (result after click)
+        - Max 4 (current) + 1 (increment) = 5 (result after click)
+      - +HVLI 0-0 (range of HVLI)
+        - Min 0 (current) + 1 (increment) = 1 (result after click)
+        - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Energy 500-500 (numbers represent the range of energy to be put in the supply drop)
+      - Min 500 (current) - 100 (decrement) = 400 (result after click)
+      - Min 500 (current) + 100 (increment) = 600 (result after click)
+      - Max 500 (current) - 100 (decrement) = 400 (result after click)
+      - Max 500 (current) + 100 (increment) = 600 (result after click)
+    - +Repair Crew 0-0 (numbers = range of robotic repair crew on supply drop)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Coolant 0-0 (range of coolant)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Probes (range of probes)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Armor (range of hull repair)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +At Click
+      - At Click*
+      - Near To
+    - Set Supply Drop
+  - +Attach to NPS
+  - +Detach
+  - Artifact To Pod
+- +Scan Clue
+- +Sensor Jammer
+- +Select Artifact
 ## +Tweak Terrain
 ## +Countdown Timer
 ## +Custom
