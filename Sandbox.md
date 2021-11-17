@@ -524,12 +524,363 @@ Buttons with an asterisk at the end of the label indicate a selected option.
       - Near To
     - Set Supply Drop
   - +Attach to NPS
+    - +Select drop point
+      - List of buttons: One for each of the three nearest CpuShips. Label: Attach to (CpuShip call sign)
   - +Detach
+    - +Select Drop Point (only appears if drop point not already selected)
   - Artifact To Pod
 - +Scan Clue
+  - +Unscanned Desc
+    - List of buttons providing unscanned description options
+  - +Scanned Desc
+    - +None
+      - List of buttons with options for the first part of the scanned description
+    - +None
+      - List of buttons with options for the second part of the scanned description
+    - +None
+      - List of buttons with options for the third part of the scanned description
+    - +None
+      - List of buttons with options for the fourth part of the scanned description
+    - +None
+      - List of buttons with options for the fifth part of the scanned description
+  - Show Descriptions
+  - +Scan Complex: 1
+    - Complexity: 1*
+    - Complexity: 2
+    - Complexity: 3
+    - Complexity: 4
+  - +Scan Depth: 1
+    - Depth: 1*
+    - Depth: 2
+    - Depth: 3
+    - Depth: 4
+    - Depth: 5
+    - Depth: 6
+    - Depth: 7
+    - Depth: 8
+  - Unretrievable (toggle between Unretrievable and Retrievable - label shows current state)
+  - Expiring (toggle between Expiring and Non-Expiring - label shows current state)
+  - +At Click
+    - At Click*
+    - Near To
+  - Place Scan Clue
 - +Sensor Jammer
-- +Select Artifact
+  - 60 (current) Jam Range ^ -> 61 (result after click)
+  - 60 (current) Jam Range V -> 59 (result after click)
+  - 60 (current) Jam Power ^ -> 61 (result after click)
+  - 60 (current) Jam Power V -> 59 (result after click)
+  - +Scan Complex: 3
+    - 3 Up to 4
+    - 3 Down to 2
+  - +Scan Depth: 3
+    - 3 Up to 4
+    - 3 Down to 2
+  - Jam Power Percentage (toggle between jam power percentage and jam power units)
+  - Place Sensor Jammer
+- +Select Artifact (once an artifact is selected, the following buttons appear)
+- +Set Model
+  - +Normal
+    - artifact1
+    - artifact2
+    - artifact3
+    - artifact4
+    - artifact5
+    - artifact6
+    - artifact7
+    - artifact8
+  - +Utility
+    - SensorBuoyMKI
+    - SensorBuoyMKII
+    - SensorBuoyMKIII
+    - ammo_box
+    - shield_generator
+  - +Station
+    - space_station_4
+    - space_station_3
+    - space_station_2
+    - space_station_1
+  - +Ship
+    - +Misc
+      - Player Fighter
+      - Adv. Striker
+      - Tug
+      - space_frigate_6
+      - Missile Cruiser
+    - +Battleships
+      - Atlantis X23
+      - battleship_destroyer_2_upgraded
+      - Blockade Runner
+      - Gunship
+      - Player Cruiser
+      - Battlestation
+    - +Ktlitans
+      - Ktlitan Fighter
+      - Ktlitan Breaker
+      - Ktlitan Worker
+      - Ktlitan Drone
+      - Ktlitan Feeder
+      - Ktlitan Scout
+      - Ktlitan Destroyer
+      - Ktlitan Queen
+    - +Small Frigates
+      - small_frigate_1
+      - small_frigate_2
+      - Strikeship
+      - Karnack
+      - Nirvana R5
+    - +Color Groups
+      - +Adlers
+        - Adder MK4
+        - Adder MK7
+        - AdlerLongRangeScoutGrey
+        - Adder MK6
+        - AdlerLongRangeScoutWhite
+        - Adder MK5
+      - +Atlas
+        - AtlasHeavyFighterBlue
+        - AtlasHeavyFighterGreen
+        - AtlasHeavyFighterGrey
+        - Phobos M3
+        - AtlasHeavyFighterWhite
+        - Phobos T3
+      - +Lindworms
+        - ZX-Lindworm
+        - LindwurmFighterGreen
+        - LindwurmFighterGrey
+        - LindwurnFighterRed
+        - LindwurmFighterWhite
+        - WX-Lindworm
+      - +Wespe Scouts
+        - WespeScoutBlue
+        - WespeScoutGreen
+        - WespeScoutGrey
+        - MU52 Hornet
+        - WespeScoutWhite
+        - MT52 Hornet
+      - +Corvettes
+        - +Heavy
+          - HeavyCorvetteBlue
+          - Hathcock
+          - HeavyCorvetteGrey
+          - Piranha F12
+          - HeavyCorvetteWhite
+          - Storm
+        - +Laser
+          - LaserCorvetteBlue
+          - Maverick
+          - LaserCorvetteGrey
+          - Crucible
+          - LaserCorvetteWhite
+          - LaserCorvetteYellow
+        - +Light
+          - LightCorvetteBlue
+          - LightCorvetteGreen
+          - Flavia
+          - Repulse
+          - LightCorvetteWhite
+          - LightCorvetteYellow
+        - +Mine Layer
+          - MineLayerCorvetteBlue
+          - MineLayerCorvetteGreen
+          - MineLayerCorvetteGrey
+          - MineLayerCorvetteRed
+          - MineLayerCorvetteWhite
+          - MineLayerCorvetteYellow
+        - +Missile
+          - MissileCorvetteBlue
+          - Ranus U
+          - MissileCorvetteGrey
+          - MissileCorvetteRed
+          - MissileCorvetteWhite
+          - MissileCorvetteYellow
+        - +Multigun
+          - MultiGunCorvetteBlue
+          - MultiGunCorvetteGreen
+          - MultiGunCorvetteGrey
+          - MultiGunCorvetteRed
+          - MultiGunCorvetteWhite
+          - MultiGunCorvetteYellow
+    - +Transports
+      - Personnel Freighter 1
+      - Personnel Freighter 2
+      - Personnel Freighter 3
+      - Personnel Freighter 4
+      - Personnel Freighter 5
+      - Goods Freighter 1
+      - Goods Freighter 2
+      - Goods Freighter 3
+      - Goods Freighter 4
+      - Goods Freighter 5
+      - Garbage Freighter 1
+      - Garbage Freighter 2
+      - Garbage Freighter 3
+      - Garbage Freighter 4
+      - Garbage Freighter 5
+      - Equipment Freighter 1
+      - Equipment Freighter 2
+      - Equipment Freighter 3
+      - Equipment Freighter 4
+      - Equipment Freighter 5
+      - Fuel Freighter 1
+      - Fuel Freighter 2
+      - Fuel Freighter 3
+      - Fuel Freighter 4
+      - Fuel Freighter 5
+- +Set Spin
+  - Spin 0.5
+  - Spin 1.0
+  - Spin 1.5
+  - Spin 2.0
+  - Spin 2.5
+  - Spin 3.0
+- +Set Signature
+  - +Biological 0.00
+    - 0.00 (current) add .1 (increment) -> 0.10 (result after click)
+    - 0.00 (current) add .01 (increment) -> 0.01 (result after click)
+  - +Electrical 0.50
+    - 0.50 (current) add .1 (increment) -> 0.60 (result after click)
+    - 0.50 (current) add .01 (increment) -> 0.51 (result after click)
+    - 0.50 (current) del .1 (decrement) -> 0.40 (result after click)
+    - 0.50 (current) del .01 (decrement) -> 0.49 (result after click)
+  - +Gravitational 1.00
+    - 1.00 (current) del .1 (decrement) -> 0.90 (result after click)
+    - 1.00 (current) del .01 (decrement) -> 0.99 (result after click)
+- Make retrievable
+- Make unretrievable
+- Explode Sel Artifact
 ## +Tweak Terrain
+- +Update Editor
+  - +Edit Selected
+  - --object edit--
+- Pulse Asteroid
+- Jump Corridor Off (toggles between on and off, label shows current state)
+- +Station Manipulation
+  - +Station Operations
+    - +Select Station (only shows up if station not already selected)
+    - Probes On->Off
+    - Repair On->Off
+    - Energy On->Off
+    - Fix Probes On->Off
+    - Fix Hack On->Off
+    - Fix Scan On->Off
+    - Fix C. Maneuver On->Off
+    - Fix Destruct On->Off
+    - Fix Slow Tube On->Off
+  - +Station Defense
+    - +Select Station (only shows up if station not already selected)
+    - +Defense Fleet
+      - Avg Speed off
+      - +1 (current ratio) player strength: 19* (calculated fleet strength: ratio times player strength)
+        - 1/4
+        - 1/2
+        - 1*
+        - 2
+        - 3
+        - 5
+        - 8
+      - +Set Fixed Strength (asterisk between this and the button above indicates choice between relative and fixed fleet strength)
+        - 250 (current) - 50 (decrement) = 200 (result after click)
+        - 250 (current) + 50 (increment) = 300 (result after click)
+      - +Random-U
+        - +Group Random
+          - Random*
+          - Fighters
+          - Chasers
+          - Frigates
+          - Beamers
+          - Missilers
+          - Adders
+          - Non-DB
+          - Drones
+        - +Exclude-U
+          - Unusual*
+          - Warp
+          - Jump
+          - Nuke
+        - selectivity:full
+    - +Inner Ring
+      - +Platforms: 3
+        - v from 3 to 2
+        - ^ from 3 to 4
+      - +Orbit: No
+        - Orbit > Fast
+        - Orbit > Normal
+        - Orbit > Slow
+        - No*
+        - Orbit < Fast
+        - Orbit < Normal
+        - Orbit < Slow
+      - Spawn Def Platforms
+    - +Outer Ring
+      - +Platforms: 3
+        - v from 3 to 2
+        - ^ from 3 to 4
+      - +Mines: No
+        - +Inline: 0
+        - +Inside: 0
+        - +Outside: 0
+      - +DP Orbit: No
+      - Spawn outer defense
+    - Autorotate No
+  - +Station Report
+    - List of buttons: one for each station in the region. Each button reports the station's characteristics when clicked.
+  - +Station Goods
+    - +Sell Components
+      - List of buttons: one or two (add or del) for each component good
+    - +Sell Minerals
+      - List of buttons: one or two (add or del) for each mineral good
+    - +Buy Components
+      - List of buttons: one for each component good (Add or Del)
+    - +Buy Minerals
+      - List of buttons: one for each mineral good (Add or Del)
+    - +Trade Goods
+      - food Add (or Del)
+      - medicine Add (or Del)
+      - luxury Add (or Del)
+  - +Station Probes
+    - +Faster Probes
+      - Mark 3:0 (current) Add
+      - Screamer:0 (current) Add
+      - Gogo:0 (current) Add
+    - +Warp Jammer Probes
+      - Snag:0 (current) Add
+      - Mire:0 (current) Add
+      - Swamp:0 (current) Add
+    - +Sensor Boost Probes
+      - Spectacle:0 (current) Add
+      - Binoc:0 (current) Add
+      - Scope:0 (current) Add
+- +Minefield
+  - +Shape: Arc
+    - Arc*
+    - Line
+    - Circle
+    - Cubic interpolation
+  - +Width: 1
+    - Width 1*
+    - Width 2
+    - Width 3
+  - +Radius: 8 (only appears if circle is the shape)
+    - Radius 8 -> 7
+    - Radius 8 -> 9
+  - Center Point (appears for shape Arc)
+  - Start Point (appears for shape Line)
+  - Center of Circle (appears for shape Circle)
+  - add point (appears for shape Cubic)
+  - finalize (appears for shape Cubic)
+  - cancel (appears for shape Cubic)
+- +Move Selected (only appears if object selected)
+  - >Click Move Pos<
+- +Probes
+  - Stop
+  - Resume
+  - Divert
+  - Create
+  - Accelerate
+  - Decelerate
+- +Commerce
+  - Skeletal Off
+  - List of buttons: one for each spawned region. Toggles commerce for the region
 ## +Countdown Timer
 ## +Custom
 ## +End Session
