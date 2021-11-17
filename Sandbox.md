@@ -10,6 +10,7 @@ Now we want to spawn a player ship. Click the -Setup button. In the next set of 
 Once you've spawned a player ship you are ready to go. If you're still trying to get started quickly, I suggest you spawn some enemies. Notice the two circles around the player ship. The inner circle is their short range radar range, the outer circle is their long range radar range. You should know that when the player docks with Icarus station, they will automatically get a 10 unit range increase to their long range radar range. Do the following to spawn enemies: -Player Ship > -Main > +Spawn Ship(s) > +Spawn Fleet > Spawn. You'll notice that the Spawn button changes into a >Spawn< button. This means that the GM screen is waiting for you to click on the screen to tell the sandbox the location of the enemies you want to spawn. Click outside of the player's sensor range. By default the sandbox spawns a fleet that is relatively comparable to the present player ships. The current default behavior for enemy ships spawned using this method is to stand their ground. If you're done spawning enemies, click the >Spawn< button to disable the GM Click mode. To make the newly spawned ships act more threatening, select them (I recommend a box drag). Then you can either click the Roaming button near the bottom right of the screen or you can right click near Icarus station. Roaming tells the enemy ships to pick the nearest target and start attacking. The right click near Icarus tells them to fly to where you clicked, attacking any convenient enemy along the way.
 
 # Summary By Button Label
+Buttons with an asterisk at the end of the label indicate a selected option.
 ## +Initial Set Up
 - +Start Region
   - +Player Spawn Point
@@ -117,23 +118,67 @@ Once you've spawned a player ship you are ready to go. If you're still trying to
         - +Select Msg Obj (select object and put message in unscanned description field, recommend using an asteroid)
         - +Change Msg Obj
         - +pShip:All
-          - List of buttons: one for each player ship
+          - List of buttons: one for each player ship plus "All" for all the player ships
         - +Color:Magenta (information after colon indicates the color of the message to be placed in the ship log)
           - List of buttons: one for each available color
         - Preview
         - Send
       - +Hail Message
         - +Source
+          - List of buttons: one for each station in the area
         - +Select Msg Obj (select object and put message in unscanned description field, recommend using an asteroid)
         - +Change Msg Obj
         - +pShip:All
+          - List of buttons: one for each player ship plus "All" for all the player ships
+        - Preview
+        - Send
     - get hacked status
     - +Sensors
+      - 1.0 (current) LRS ^ -> 1.1 (result after click)
+      - 1.0 (current) LRS V -> 0.9 (result after click)
   - +Spawn
+    - Ship Button Info (explains label on ship buttons)
+    - --Active Ships-- (clicking swaps to scrapped ships list)
+    - List of buttons: one for each active custom player ship
+    - --Active Ships-- (clicking swaps to scrapped ships list)
+    - --Scrapped Ships-- (clicking swaps to active ships list)
+    - List of buttons: one for each scrapped player ship
+    - --Scrapped Ships-- (clicking swaps to active ships list)
   - +Teleport Players
+    - To Icarus
+    - To Kentar
+    - To Lafrina
+    - To Astron
 - +Wormholes
+  - +Icarus to default
+    - Default*
+    - Kentar
 - +Zones
+  - +Add Zone
+    - +Red
+      - List of buttons: one for each available color
+    - +Via Object
+      - Sector
+      - Small Square
+    - +Via Click
+      - +Rectangle W5 x H5* (width 5, height 5, asterisk indicates rectangle selected)
+        - Wider 5 (current) -> 6 (result after click)
+        - Narrower 5 (current) -> 4 (result after click)
+        - Taller 5 (current) -> 6 (result after click)
+        - Shorter 5 (current) -> 4 (result after click)
+      - +Polygon 3
+        - More 3 (current) -> 4 (result after click - number of points)
+      - Put Rect Zone (if rectangle selected)
+      - Set First Point (if polygon selected)
+  - +Delete Zone (if a zone is present)
+    - zone identifying label (click to delete identified zone)
+    - Select Next Zone (click to select next zone in list for deletion)
 - +Warn (Y/N) (Ship/NoShip) (0/5/10/20/30U) (D)
+  - Warning On*
+  - Warning Off
+  - Ship Type On*
+  - Ship Type Off
+  - +Proximity 30U Dflt
 ## +Spawn Ship(s)
 ## +Order Fleet
 ## +Order Ship
