@@ -40,13 +40,13 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Tknolg Base
 - [[ +Player Ships (number of player ships) | Sandbox: Initial Set Up#player-ships-0 ]]
   - [[ +Tweak Player | Sandbox: Initial Set Up#tweak-player ]]
-    - +Engineering
-      - +Coolant
+    - [[ +Engineering | Sandbox: Initial Set Up#engineering ]]
+      - [[ +Coolant | Sandbox: Initial Set Up#coolant ]]
         - Add 1.0 coolant
         - Remove 1.0 coolant
         - 1.0 (current) - 0.5 (decrement) = 0.5 (result after click)
         - 1.0 (current) + 0.5 (increment) = 1.5 (result after click)
-      - +Repair Crew
+      - [[ +Repair Crew | Sandbox: Initial Set Up#repair-crew ]]
         - Add repair crew
         - Remove repair crew 
       - +Max System
