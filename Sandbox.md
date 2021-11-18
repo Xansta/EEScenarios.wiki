@@ -38,7 +38,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Add Kentar Whirlpool
     - Add Wormhole Tour
     - Tknolg Base
-- +Player Ships (number of player ships)
+- [[ +Player Ships (number of player ships) | Sandbox: Initial Set Up#player-ships-0 ]]
   - +Tweak Player
     - +Engineering
       - +Coolant
