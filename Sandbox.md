@@ -18,7 +18,7 @@ Once you've spawned a player ship you are ready to go. If you're still trying to
 # Summary By Button Label
 Buttons with an asterisk at the end of the label indicate a selected option.
 ## [[ +Initial Set Up | Sandbox: Initial Set Up ]]  
-- [[ +Start Region | Sandbox: Initial Set Up#+Start Region ]]  
+- [[ +Start Region | Sandbox: Initial Set Up#start-region ]]  
   - [[ +Player Spawn Point | Sandbox: Initial Set Up#player-spawn-point ]]
     - Icarus (F5)*
     - Kentar (R17)
