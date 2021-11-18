@@ -39,7 +39,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Add Wormhole Tour
     - Tknolg Base
 - [[ +Player Ships (number of player ships) | Sandbox: Initial Set Up#player-ships-0 ]]
-  - +Tweak Player
+  - [[ +Tweak Player | Sandbox: Initial Set Up#tweak-player ]]
     - +Engineering
       - +Coolant
         - Add 1.0 coolant
