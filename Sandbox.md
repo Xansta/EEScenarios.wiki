@@ -27,7 +27,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Lafrina (T93)
     - Teresh (K44)
     - Santa Containment (J41)
-  - [[ +Terrain | Sandbox: Initial Set Up#+Terrain ]]
+  - [[ +Terrain | Sandbox: Initial Set Up#terrain ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
