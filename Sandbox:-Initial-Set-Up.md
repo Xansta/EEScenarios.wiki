@@ -100,8 +100,8 @@ The players can buy any of these from stations or freighters that offer them. Th
   - List of buttons: one for each cargo of type mineral (dilithium, tritanium, gold, etc.)  
 - +Add Component (requires that you select a player ship)  
   - List of buttons: one for each component type cargo (circuit, filament, impulse, etc.)  
-#### +Reputation (requires that you select a player ship)  
-Earlier version of Empty Epsilon did not have reputation as an adjustable field in the tweak dialog box. Now it does. I left this in here because it offers finer control over how much reputation is given or taken.
+#### +Reputation  
+This button requires that you select a player ship. Earlier version of Empty Epsilon did not have reputation as an adjustable field in the tweak dialog box. Now it does. I left this in here because it offers finer control over how much reputation is given or taken.
 - Add one rep 50 (current rep)
 - Add five rep 50 (current rep)
 - Add ten rep 50 (current rep)
