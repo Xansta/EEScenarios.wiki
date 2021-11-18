@@ -1,114 +1,107 @@
-These buttons generally cover things you do at the start of a session. The main exception is the tweak player button under player ships. You may use that more than just at the start of the session.
+These buttons generally cover things you do at the start of a session. The main exception is the tweak player button under player ships. You may use that more than just at the start of the session.  
+[[images/InitialSetUp.png]]  
+# +Start Region  
+You mainly pick your region here. The sandbox has a skeleton universe consisting of one Human Navy station from each region. Having different regions lightens the load on the server, making for smoother game play especially for lower powered servers and/or clients. Having a skeleton universe allows for communication across the entire universe. The stations selected from each region can communicate with the player ships (call for help, coordinate, provide role play color, etc.). This can be initiated by the GM or a Relay officer.  
+## +Player Spawn Point  
+The player spawn point picks the region and the location in that region where a player ship is spawned. The regions are named after the Human Navy station in the region that is also in the skeletal portion of the universe. The sector provided is where that station is located - often in the center of the region, but not always.  
 
-[[images/InitialSetUp.png]]
-# +Start Region
-You mainly pick your region here. The sandbox has a skeleton universe consisting of one Human Navy station from each region. Having different regions lightens the load on the server, making for smoother game play. Having a skeleton universe allows for communication across the entire universe. The stations selected from each region can communicate with the player ships (call for help, coordinate, provide role play color, etc.). This can be initiated by the GM or a Relay officer.
-
-## +Player Spawn Point
-
-The player spawn point picks the region and the location in that region where a player ship is spawned. The regions are named after the Human Navy Station in the region that is also in the skeletal portion of the universe. The sector provided is where that station is located - often in the center of the region, but not always.
-
-As more regions are added, the player spawn point and the terrain button sections will likely be reorganized into a hierarchy.
-
-  - Icarus (F5)*
-  - Kentar (R17)
-  - Eris (WIP) work in progress, not available
-  - Astron (U33)
-  - Lafrina (T93)
-  - Teresh (K44)
-  - Santa Containment (J41)
-
-## +Terrain
-
-These buttons let you add or remove regions as necessary. There are times when a session covers more than one region. Use the Terrain buttons to toggle in or out regions. The jump corridor between stations does region to region transfers semi-automatically. 
-  - Icarus (F5)*
-  - Kentar (R17)
-  - Eris (WIP) work in progress, not available
-  - Astron (U33)
-  - Lafrina (T93)
-  - Teresh (K44)
-  - Santa Containment (J41)
-  - Add Kentar Whirlpool
-
-The Kentar whirlpool toggle was added to give the GM the ability to remove it. It's got a large number of moving asteroids. The number of asteroids combined with their motion can burden the server. The button lets the GM take it out or put it in as necessary.
-  - Add Wormhole Tour
-
-These wormholes take the users through four very distant points around the map. They're supposed to be transitory in the story line, so the toggle button was added
-  - Tknolg Base
-
-T'k'nol'gut is a recurring alien character. He's been an outlaw, nuisance and savior. This buttons lets you place his research facility wherever the GM desires.
-
-# +Player Ships 0
-The number at the end of this button is the number of active player ships spawned.
-## +Tweak Player
-Many of the items under Tweak Player were written before the Empty Epsilon code had comparable features in the tweak button. Consequently, they may seem redundant. However, in some cases, these buttons give you finer or different control over the values than what the built in tweak button offers. Some of these feature may go away in favor of the built in controls.
-### +Engineering
-These tweaks primarily relate to engineering systems. Of course, they have related impacts to other areas.
-#### +Coolant
-In older versions of Empty Epsilon, coolant was always a fixed amount. When it became adjustable via Lua, the default amount was 10. This button section lets you raise and lower the coolant amount in 5% increments
-- Add 1.0 coolant
-- Remove 1.0 coolant
-- 1.0 (current) - 0.5 (decrement) = 0.5 (result after click)
-- 1.0 (current) + 0.5 (increment) = 1.5 (result after click)
+As more regions are added, the player spawn point and the terrain button sections will likely be reorganized into a hierarchy.  
+  - Icarus (F5)*  
+  - Kentar (R17)  
+  - Eris (WIP) work in progress, not available  
+  - Astron (U33)  
+  - Lafrina (T93)  
+  - Teresh (K44)  
+  - Santa Containment (J41)  
+## +Terrain  
+These buttons let you add or remove regions as necessary. There are times when a session covers more than one region. Use the Terrain buttons to toggle in or out regions. The jump corridor between stations does region to region transfers semi-automatically.  
+  - Icarus (F5)*  
+  - Kentar (R17)  
+  - Eris (WIP) work in progress, not available  
+  - Astron (U33)  
+  - Lafrina (T93)  
+  - Teresh (K44)  
+  - Santa Containment (J41)  
+  - Add Kentar Whirlpool  
+The Kentar whirlpool toggle was added to give the GM the ability to remove it. It's got a large number of moving asteroids. The number of asteroids combined with their motion can burden the server. The button lets the GM take it out or put it in as necessary.  
+  - Add Wormhole Tour  
+These wormholes take the users through four very distant points around the map. They're supposed to be transitory in the story line, so the toggle button was added.  
+  - Tknolg Base  
+T'k'nol'gut is a recurring alien character. He's been an outlaw, nuisance and savior. This buttons lets you place his research facility wherever the GM desires.  
+# +Player Ships 0  
+The number at the end of this button is the number of active player ships spawned.  
+## +Tweak Player  
+Many of the items under Tweak Player were written before the Empty Epsilon code had comparable features in the tweak button. Consequently, they may seem redundant. However, in some cases, these buttons give you finer or different control over the values than what the built in tweak button offers. Some of these feature may go away in favor of the built in controls.  
+### +Engineering  
+These tweaks primarily relate to engineering systems. Of course, they have related impacts to other areas.  
+#### +Coolant  
+In older versions of Empty Epsilon, coolant was always a fixed amount. When it became adjustable via Lua, the default amount was 10. This button section lets you raise and lower the coolant amount in specified increments.  
+- Add 1.0 coolant  
+Click this button to add 10% coolant.  
+- Remove 1.0 coolant  
+Click this button to remove 10% coolant.  
+- 1.0 - 0.5 = 0.5  
+This button sets the increment/decrement value. The text on this button has the following meaning: "1.0" = current increment/decrement value (1.0 = 10%), "-" = minus, "0.5" is the decrement the increment/decrement value, "=" means "after clicking the button and applying the math, the coolant increment/decrement value will be the value that follows" and "0.5" is the new increment/decrement value after you click the button. This will change the number in the add/remove buttons, too.  
+- 1.0 + 0.5 = 1.5   
+This button sets the increment/decrement value. The text on this button has the following meaning: "1.0" = current increment/decrement value (1.0 = 10%), "+" = plus, "0.5" is the increment the increment/decrement value, "=" means "after clicking the button and applying the math, the coolant increment/decrement value will be the value that follows" and "1.5" is the new increment/decrement value after you click the button. This will change the number in the add/remove buttons, too.  
 #### +Repair Crew
-In older versions of Empty Epsilon, the repair crew was immortal. They never suffered any losses during combat. Once the number of repair crew became adjustable outside of the template files, I enhanced the combat system so that there was a chance that a repair crew can perish. These controls allow the GM to manually adjust the number of repair crew.
-- Add repair crew
-- Remove repair crew 
-#### +Max System
+In older versions of Empty Epsilon, the repair crew was immortal. They never suffered any losses during combat. Once the number of repair crew became adjustable outside of the template files, I enhanced the combat system so that there was a chance that a repair crew can perish. These controls allow the GM to manually adjust the number of repair crew.  
+- Add repair crew  
+- Remove repair crew  
+#### +Max System  
 In older versions of Empty Epsilon, there was no concept of maximum repairable system, so I added one. These controls used to adjust my internal max system variables. Eventually, Empty Epsilon added max fixable values and made them available to the Lua scripting as well as via the tweak button. You even see a nice red wrench in Engineering marking the max repairable value. These button controls have been modified to adjust the system health max in 5% increments. V means lower the value, ^ means raise the value. 
-- +Select Player
-
-The +Select Player button only appears if you don't have a player selected.
-- +Reactor 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Beam 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Missile 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Maneuver 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Impulse 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Warp 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Jump 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Front Shield 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-- +Rear Shield 1.00 (current)
-  - V From 1.00 (current) to 0.95 (result after click)
-#### +Beam heat/energy
-These buttons change the beam energy per fire and the beam heat per fire settings. In the tweak dialog box, there are places for coolant rate, heat rate and power rate where each system can have a different value including beams. Those tweaks are more general than the settings controlled by these buttons. The change increments are 10% per click for these buttons.
-- Beam Heat +
-- Beam Heat -
-- Beam Energy +
-- Beam Energy _ 
-#### shields degrade
-This feature was added as part of a scenario where a virus could infect systems. The degrade gradually reduces the effectiveness of shields over time.
-#### shields regen
-This feature was added as part of a scenario where a virus could infect systems. The regen gradually increases the effectiveness of shields over time.
-#### bleed energy
-This feature was added as part of a scenario where a virus could infect systems. The bleed gradually reduces the energy capacity over time.
-#### restore energy
-This feature was added as part of a scenario where a virus could infect systems. The restore gradually increases the energy capacity over time.
-### +Relay
-This set of buttons pertains to the things most visible to the Relay officer
-#### +Cargo
-The sandbox adds cargo to the base Empty Epsilon game since it is not currently included. Three basic functions, buy, sell, trade are built into the Relay system. These buttons let the GM manipulate the player's cargo directly. The cargo types can be divided into three categories: mineral, component and trade.
+- +Select Player  
+The +Select Player button only appears if you don't have a player selected.  
+- +Reactor 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Beam 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Missile 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Maneuver 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Impulse 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Warp 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Jump 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Front Shield 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+- +Rear Shield 1.00 (current)  
+  - V From 1.00 (current) to 0.95 (result after click)  
+#### +Beam heat/energy  
+These buttons change the beam energy per fire and the beam heat per fire settings. In the tweak dialog box, there are places for coolant rate, heat rate and power rate where each system can have a different value including beams. Those tweaks are more general than the settings controlled by these buttons. The change increments are 10% per click for these buttons.  
+- Beam Heat +  
+- Beam Heat -  
+- Beam Energy +  
+- Beam Energy -  
+#### shields degrade  
+This feature was added as part of a scenario where a virus could infect systems. The degrade gradually reduces the effectiveness of shields over time.  
+#### shields regen  
+This feature was added as part of a scenario where a virus could infect systems. The regen gradually increases the effectiveness of shields over time.  
+#### bleed energy  
+This feature was added as part of a scenario where a virus could infect systems. The bleed gradually reduces the energy capacity over time.  
+#### restore energy  
+This feature was added as part of a scenario where a virus could infect systems. The restore gradually increases the energy capacity over time.  
+### +Relay  
+This set of buttons pertains to the things most visible to the Relay officer.  
+#### +Cargo  
+The sandbox adds cargo to the base Empty Epsilon game since it is not currently included. Three basic functions (buy, sell, trade) are built into the Relay system. These buttons let the GM manipulate the player's cargo directly. The cargo types can be divided into three categories: mineral, component and trade.  
 
 _Mineral:_ dilithium, nickel, platinum, gold, tritanium, cobalt.  
 _Component:_ impulse, warp, shield, tractor, repulsor, beam, optic, robotic, filament, transporter, sensor, communication, autodoc, lifter, android, nanites, software, circuit.  
 _Trade:_ food, medicine, luxury.  
 
-The players can buy any of these from stations or freighters that offer them. They can sell any of these to stations that wish to buy them. They can trade food, medicine or luxury with stations or freighters if the stations or freighters want to.
-- +Remove Cargo (requires that you select a player ship)
-  - List of buttons: one for each cargo type on board the selected player ship
-- +Add Mineral (requires that you select a player ship)
-  - List of buttons: one for each cargo of type mineral (dilithium, tritanium, gold, etc.)
-- +Add Component (requires that you select a player ship)
-  - List of buttons: one for each component type cargo (circuit, filament, impulse, etc.)
-#### +Reputation (requires that you select a player ship)
-Earlier version of Empty Epsilon did not have reputation as an adjustable field in the tweak dialog box. ow it does. I left this in here because it offers finer control over how much reputation is given or taken.
+The players can buy any of these from stations or freighters that offer them. They can sell any of these to stations that wish to buy them. They can trade food, medicine or luxury with stations or freighters if the stations or freighters want to.  
+- +Remove Cargo (requires that you select a player ship)  
+  - List of buttons: one for each cargo type on board the selected player ship  
+- +Add Mineral (requires that you select a player ship)  
+  - List of buttons: one for each cargo of type mineral (dilithium, tritanium, gold, etc.)  
+- +Add Component (requires that you select a player ship)  
+  - List of buttons: one for each component type cargo (circuit, filament, impulse, etc.)  
+#### +Reputation (requires that you select a player ship)  
+Earlier version of Empty Epsilon did not have reputation as an adjustable field in the tweak dialog box. Now it does. I left this in here because it offers finer control over how much reputation is given or taken.
 - Add one rep 50 (current rep)
 - Add five rep 50 (current rep)
 - Add ten rep 50 (current rep)
@@ -154,9 +147,9 @@ This button allows you to type the source by using another object.
     - +Sel Src Msg Obj  
 Select another "source of the message" object (not the message object). Click the tweak button and type the source in the field labeled "Unscanned description."  
     - +Chg Src Msg Obj  
-This button lets you change the object that species the source. Select another "source of the message" object (not the message object).  Click the tweak button and type the source in the field labeled "Unscanned description:."  
+This button lets you change the object that specifies the source. Select another "source of the message" object (not the message object).  Click the tweak button and type the source in the field labeled "Unscanned description:."  
   - List of buttons with station names in the area (alphabetic order)  
-Use one of these buttons to specify one of the stations as the source of the message. This way, you don't have to type anything since the sandbox will use the call sign of the station as the source. It will even include the station's sector in the source identifying section of the message.  
+Use one of these buttons to specify one of the stations as the source of the message. This way, you don't have to type anything since the sandbox will use the call sign of the station as the source. It will even include the station's sector in the source identifying portion of the message.  
 - +Select Msg Obj  
 Select the message object. I recommend an isolated asteroid. Click the Tweak button and type the message in the field labeled "Unscanned description:."  
 - +Change Msg Obj  
@@ -196,10 +189,10 @@ Click this button to increase the radar range by 10%. The "1.0" represents the c
 - 1.0 LRS V -> 0.9  
 Click this button to decrease the radar range by 10%. The "1.0" represents the current range (1 = 100% of normal), the "LRS" represents "Long Range Sensors," the "V" means "lower," the "->" means "clicking this button will take you to the following value," and "0.9" represents the long range sensor value after the button is clicked.  
 ## +Spawn
-Spawn a custom player ship. This button provides the GM with options for spawning the various custom player ships in the sandbox.
+Spawn a custom player ship. This button provides the GM with options for spawning the various custom player ships in the sandbox. You'll notice the player ships are grouped into active ships and scrapped ships. These lists frequently change as players destroy the ships they are deployed on. Feel free to choose from either list. In general, the ships are designed to be slightly weaker than the stock Empty Epsilon ships. They are also designed to have something different about them compared to the stock player ships.
 - Ship Button Info 
 This explains the labels on the ship buttons:
-There's a number a letter and a number a space then the ship name. The first number is the relative strength. The letter in the middle tells you the faster than light (FTL) drive:  
+There's a number, a letter, a number, a space then the ship name. The first number is the relative strength. The letter in the middle tells you the faster than light (FTL) drive:  
 W = Warp  
 J = Jump  
 B = Both  
@@ -257,7 +250,7 @@ This button appears if the zone type being created is rectangle. When you click 
 - Set First Point  
 Use this button to start placing the points of your zone polygon. The button text will change to tell you which point you need to place next.
 ## +Delete Zone
-This button only appears if there is a zone in the zone list to delete. Zones are added to the zone list in the script or dynamically via the add zone button as described above. The name given to the zone in the script should easily identify the zone. I usually try to name it after the thing that's being constructed and include the sector where it's located. For dynamically created zones, the a name will be generated including the zone type, a letter and the sector in which it's located. This name will appear in a GM message when the zone is created.  
+This button only appears if there is a zone in the zone list to delete. Zones are added to the zone list in the script or dynamically via the add zone button as described above. The name given to the zone in the script should easily identify the zone. I usually try to name it after the thing that's being constructed and include the sector where it's located. For dynamically created zones, a name will be generated including the zone type, a letter and the sector in which it's located. This name will appear in a GM message when the zone is created.  
 - zone identifying label  
 The text of the label indicates the zone to be deleted.  
 - Select Next Zone  
