@@ -8,6 +8,8 @@ You mainly pick your region here. The sandbox has a skeleton universe consisting
 
 The player spawn point picks the region and the location in that region where a player ship is spawned. The regions are named after the Human Navy Station in the region that is also in the skeletal portion of the universe. The sector provided is where that station is located - often in the center of the region, but not always.
 
+As more regions are added, the player spawn point and the terrain button sections will likely be reorganized into a hierarchy.
+
   - Icarus (F5)*
   - Kentar (R17)
   - Eris (WIP) work in progress, not available
