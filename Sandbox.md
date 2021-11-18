@@ -19,7 +19,7 @@ Once you've spawned a player ship you are ready to go. If you're still trying to
 Buttons with an asterisk at the end of the label indicate a selected option.
 ## [[ +Initial Set Up | Sandbox: Initial Set Up ]]  
 - [[ +Start Region | Sandbox: Initial Set Up#+Start Region ]]  
-  - +Player Spawn Point [[ (more details here) | Sandbox: Initial Set Up#+Player Spawn Point ]]
+  - [[ +Player Spawn Point | Sandbox: Initial Set Up#player-spawn-point ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
