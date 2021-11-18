@@ -882,5 +882,115 @@ Buttons with an asterisk at the end of the label indicate a selected option.
   - Skeletal Off
   - List of buttons: one for each spawned region. Toggles commerce for the region
 ## +Countdown Timer
+- +Display: GM,R
+  - Helm
+  - Weapons
+  - Engineer
+  - Science
+  - Relay*
+- +Length: 5
+  - 1 Minutes
+  - 3 Minutes
+  - 5 Minutes*
+  - 10 Minutes
+  - 15 Minutes
+  - 20 Minutes
+  - 30 Minutes
+  - 45 Minutes
+- +Purpose: Timer
+  - Timer*
+  - Death
+  - Breakdown
+  - Mission
+  - Departure
+  - Destruction
+  - Discovery
+  - Decompression
+- +Type: time
+  - time*
+  - Percent
+- Start Timer
+- +Add Seconds (this and the following buttons appear after the timer has been started)
+  - Add 1 second
+  - Add 3 seconds
+  - Add 5 seconds
+  - Add 10 seconds
+- +Delete Seconds
+  - Del 1 second
+  - Del 3 seconds
+  - Del 5 seconds
+  - Del 10 seconds
+- +Change Speed
+  - Speed up
+  - Normalize
+  - Slow down
+- Show Current
+- Stop Timer
 ## +Custom
+- +Debug
+- +Snippet
+  - +callsign cycle
+    - setup
+    - drone
+    - fighter
+    - beam
+    - missile
+    - chaser
+    - adder
+  - Expire Selected
+  - +Science DB
+    - Traverse
+    - Dump
+  - +Tractor Sound
+    - 0.2 Power ^ -> 1.2
+    - 0.2 Power ^ -> 0.3
+    - 0.2 Power V -> -0.8
+    - 0.2 Power V -> 0.1
+    - EMP Explosion*
+    - Shield Down
+    - Explosion
+    - Engine Fighter
+    - Shield Up
+    - Laser Fire
+    - R Launch
+    - Missile Launch
+    - Button
+    - Nuke Explosion
+    - Engine
+    - Laser
+    - HVLI Fire
+- +One-Offs
+  - +MMOTM
+    - ghost setup
+    - boss battle
+  - +Starry
+    - +Christmas
+      - xmas artifact
+      - carol
+      - spawn
+      - !elf rename
+      - !sleigh rename
+    - +Kraylor
+      - O6 Research Base
+      - W22 Auto dfnd base
+      - V22 Rift Base
+      - O3 Hide@Speculator
+      - E45 Teresh Base
+    - wj around rigil
+    - sale Buoy
+    - mines in monocle orbit
+- +Gateway/Rifts
+  - subspace rift
+  - Colored Subspace Rift
+  - gateway rift
+  - set gateway exit
+  - pending gateway defences
+- Object Counts
+- 4k mine ring
+- contact gm
+- ***DANGER*** run desc
 ## +End Session
+- +Region Report
+  - List of buttons: one for each region spawned
+- +Faction Victory
+  - List of buttons: one for each faction
