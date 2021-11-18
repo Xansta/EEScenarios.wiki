@@ -1,4 +1,4 @@
-
+[[images/InitialSetUp.png]]
 # +Start Region
 - +Player Spawn Point
   - Icarus (F5)*
