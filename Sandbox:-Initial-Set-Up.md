@@ -1,6 +1,13 @@
+These buttons generally cover things you do at the start of a session. The main exception is the tweak player button under player ships. You may use that more than just at the start of the session.
+
 [[images/InitialSetUp.png]]
 # +Start Region
-- +Player Spawn Point
+You mainly pick your region here. The sandbox has a skeleton universe consisting of one Human Navy station from each region. Having different regions lightens the load on the server, making for smoother game play. Having a skeleton universe allows for communication across the entire universe. The stations selected from each region can communicate with the player ships (call for help, coordinate, provide role play color, etc.). This can be initiated by the GM or a Relay officer.
+
+## +Player Spawn Point
+
+The player spawn point picks the region and the location in that region where a player ship is spawned. The regions are named after the Human Navy Station in the region that is also in the skeletal portion of the universe. The sector provided is where that station is located - often in the center of the region, but not always.
+
   - Icarus (F5)*
   - Kentar (R17)
   - Eris (WIP) work in progress, not available
@@ -8,7 +15,10 @@
   - Lafrina (T93)
   - Teresh (K44)
   - Santa Containment (J41)
-- +Terrain
+
+## +Terrain
+
+These buttons let you add or remove regions as necessary. There are times when a session covers more than one region. Use the Terrain buttons to toggle in or out regions. The jump corridor between stations does region to region transfers semi-automatically. 
   - Icarus (F5)*
   - Kentar (R17)
   - Eris (WIP) work in progress, not available
@@ -17,8 +27,15 @@
   - Teresh (K44)
   - Santa Containment (J41)
   - Add Kentar Whirlpool
+
+The Kentar whirlpool toggle was added to give the GM the ability to remove it. It's got a large number of moving asteroids. The number of asteroids combined with their motion can burden the server. The button lets the GM take it out or put it in as necessary.
   - Add Wormhole Tour
+
+These wormholes take the users through four very distant points around the map. They're supposed to be transitory in the story line, so the toggle button was added
   - Tknolg Base
+
+T'k'nol'gut is a recurring alien character. He's been an outlaw, nuisance and savior. This buttons lets you place his research facility wherever the GM desires.
+
 # +Player Ships 0
 - +Tweak Player
   - +Engineering
