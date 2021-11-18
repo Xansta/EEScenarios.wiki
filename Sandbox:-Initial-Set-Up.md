@@ -263,7 +263,7 @@ The text of the label indicates the zone to be deleted.
 - Select Next Zone  
 Click this button to select the next zone in the list for deletion.  
 # +Warn Y Ship 30U D
-The sandbox has a feature where the stations in a region will contact the player ships to warn of enemies if they detect them and even identify the ship type if applicable. From a GM perspective, this may be too useful for the player. This button lets the GM tone down or eliminate the warning messages sent my stations in a region.  
+The sandbox has a feature where the stations in a region will contact the player ships to warn of enemies if they detect them and even identify the ship type if applicable. From a GM perspective, this may be too useful for the player. This button lets the GM tone down or eliminate the warning messages sent by stations in a region.  
 
 The text of this button has the following meaning: "Y" means the warning feature is enabled. "N" would mean there is no warning. "Ship" means that a ship type is included in the warning if applicable. "NoShip" means no ship type is included in the warning. "30U" indicates the proximity to a station that triggers the warning, 30 units in this example. "D" indicates that the default proximity is in use.
 - Warning On*  
