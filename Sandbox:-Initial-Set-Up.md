@@ -159,7 +159,7 @@
 - +Delete Zone (if a zone is present)
   - zone identifying label (click to delete identified zone)
   - Select Next Zone (click to select next zone in list for deletion)
-# +Warn (Y/N) (Ship/NoShip) (0/5/10/20/30U) (D)
+# +Warn Y Ship 30U D
 - Warning On*
 - Warning Off
 - Ship Type On*
