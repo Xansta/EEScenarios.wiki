@@ -17,9 +17,9 @@ Once you've spawned a player ship you are ready to go. If you're still trying to
 
 # Summary By Button Label
 Buttons with an asterisk at the end of the label indicate a selected option.
-## +Initial Set Up [[Details | Sandbox: Initial Set Up]]
-- +Start Region [[ Details | Sandbox: Initial Set Up#+Start Region]]
-  - +Player Spawn Point
+## +Initial Set Up [[ Details | Sandbox: Initial Set Up ]]
+- +Start Region [[ Details | Sandbox: Initial Set Up#+Start Region ]]
+  - +Player Spawn Point [[ Details | Sandbox: Initial Set Up#+Player Spawn Point ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
@@ -27,7 +27,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Lafrina (T93)
     - Teresh (K44)
     - Santa Containment (J41)
-  - +Terrain
+  - +Terrain [[ Details | Sandbox: Initial Set Up#+Terrain ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
