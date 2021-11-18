@@ -18,7 +18,7 @@
   - Add Kentar Whirlpool
   - Add Wormhole Tour
   - Tknolg Base
-# +Player Ships (number of player ships)
+# +Player Ships 0
 - +Tweak Player
   - +Engineering
     - +Coolant
