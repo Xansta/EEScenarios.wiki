@@ -6,17 +6,19 @@ First, be aware of the built in GM screen ability to spawn enemy ships via the C
 [[images/SpawnFleet.png]]  
 Generally, a fleet is multiple ships. However, the random nature combined with the configurable parameters can easily make a fleet consist of one ship. Right now, the fleets are largely randomly generated with this section controlling the parameters around what gets generated. I have not set up predefined sets of fleets. I may go back and do that, but I like the variability of randomly created fleets. 
 ## +Exuari
-This button set the faction of the fleet. It is also used to set the faction of the ship spawned under the +Spawn a ship button. You can also spawn friendly fleets by setting the faction appropriately here.  
+This button set the faction of the fleet. It is also used to set the faction of the ship spawned under the +Spawn a ship button. You can also spawn friendly fleets by setting the faction appropriately here. The text of the button indicates the faction selected.  
 - List of buttons: one for each faction, asterisk indicates selected faction.  
 ## +1 player strength: 19*
 The text on this button has the following meaning: 1 = the current strength ratio, 19 = the calculated relative fleet value (total player ship strength multiplied by the strength ratio) and the asterisk indicates that the system will use this relative strength rather than a fixed strength when constructing the fleet. Basing the strength of the enemy fleet on the strength of the deployed player ships simplifies the task of presenting a balanced challenge for the players.
-- 1/4
-- 1/2
-- 1*
-- 2
-- 3
-- 5
-- 8
+
+Additional relative strength examples: If 3 were the ratio value selected, the calculated strength value would be 57 (3 * 19 = 57 in this example). If the total player strength were 40 and the ratio selected was 1/2, then the calculated strength value would be 20 (1/2 * 40 = 20).  
+- 1/4  
+- 1/2  
+- 1*  
+- 2  
+- 3  
+- 5  
+- 8  
 ## +Set Fixed Strength  
 This button lets the GM determine the numerical strength of the enemy fleet rather than using a relative strength. If this option has been selected, the numerical value will appear as part of the button text along with an asterisk. Clicking this button lets you raise or lower the fixed strength by 50.  
 - 250 - 50 = 200  
@@ -26,7 +28,7 @@ The text on this button has the following meaning: 250 = the current fixed stren
 ## +Random-U  
 This button brings you to the grouping, filtering and strength biasing options. The text on the button has the following meaning: Random = the selected group of enemy vessel types (random meaning all types) and "U" = the Unusual filter exclusion is in place. There is currently no indication of bias in the button label text, but that may be added soon (F = Full, L = Light, H = Heavy)
 ### +Group Random  
-This button lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox.  
+This button lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox. The strength values are subjective. There's no calculation made to determine the player strength or the strength of the ship template vessel.
 |Template|Str.|Adder|Missiler|Beamer|Frigate|Chaser|Fighter|Drone|SRS|
 |---|---|---|---|---|---|---|---|---|---|
 |Gnat|2|FALSE|FALSE|TRUE|FALSE|FALSE|TRUE|TRUE|4500|
@@ -245,7 +247,7 @@ This is the last step in spawning your fleet. If you have configured the spawn p
 If you chose some other method to position your fleet, then the fleet will spawn at the location configured when you click the Spawn button.  
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
-This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button.
+This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
 - +At Click  
 This button determines how to position the ship you want to spawn. The default of "At Click" is highly recommended. When the sandbox was first written, there was no option to access a screen click, so other methods to determine spawn location were added to the sandbox. Those other methods are still available, but may be removed in the future.  
   - At Selection  
