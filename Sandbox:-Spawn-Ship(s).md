@@ -1,1 +1,109 @@
+
+
 Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players
+
+## +Spawn Ship(s)
+- +Spawn Fleet
+  - +Exuari
+    - List of buttons: one for each faction, selection determines faction of fleet and single ship
+  - +1 (current strength ratio) player strength: 19* (calculated relative fleet value: player strength multiplied by ratio)
+    - 1/4
+    - 1/2
+    - 1*
+    - 2
+    - 3
+    - 5
+    - 8
+  - +Set Fixed Strength (asterisk on this or above button indicates selection between relative or fixed fleet strength)
+    - 250 (current) - 50 (decrement) = 200 (result after click)
+    - 250 (current) + 50 (increment) = 300 (result after click)
+  - +Random-U (ship category or Random - Filter value: U means to exclude unusual ships from fleet selection)
+    - +Group Random
+      - Random*
+      - Fighters
+      - Chasers
+      - Frigates
+      - Beamers
+      - Missilers
+      - Adders
+      - Non-DB
+      - Drones
+    - +Exclude-U
+      - Nuke
+      - Warp
+      - Jump
+      - Unusual*
+    - selectivity:full
+  - +unmodified
+    - Unmodified*
+    - Improved
+    - Degraded
+    - Tinkered
+  - +Stand Ground (default orders)
+    - Roaming
+    - Idle
+    - Stand Ground*
+  - +At Click
+    - At Selection
+    - Sensor Edge
+    - Beyond Sensors
+    - +Away
+      - +90 Degrees
+        - Random
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +60U
+        - 5U
+        - 10U
+        - 20U
+        - 30U
+        - 40U
+        - 50U
+        - 60U*
+    - +Ambush 5 (number indicates distance in units)
+      - 3
+      - 4
+      - 5*
+      - 6
+      - 7
+    - At Click*
+  - Spawn
+- +Spawn a Ship
+  - +At Click
+    - At Selection
+    - Sensor Edge
+    - Beyond Sensors
+    - +Away
+      - +90 Degrees
+        - Random
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +60U
+        - 5U
+        - 10U
+        - 20U
+        - 30U
+        - 40U
+        - 50U
+        - 60U*
+    - +Ambush 5 (number indicates distance in units)
+      - 3
+      - 4
+      - 5*
+      - 6
+      - 7
+    - At Click*
+  - Spawn Gnat (Spawn indicated ship type, Gnat in this case)
+  - List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
