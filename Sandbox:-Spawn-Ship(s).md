@@ -1,9 +1,9 @@
+# +Spawn Ship(s)
+[[images/SpawnShips.png]]  
+Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players through the creation of enemy ships.
 
-
-Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players
-
-## +Spawn Ship(s)
-- +Spawn Fleet
+First, be aware of the built in GM screen ability to spawn enemy ships via the Create... button. All the stock ships can be created this way. The Spawn a ship button is designed to be used in a similar fashion, listing the ships custom made for the Sandbox. The Spawn Fleet button is set up to provide a variety of groups of ships for the players with random elements combined with various configurable parameters.
+## +Spawn Fleet
   - +Exuari
     - List of buttons: one for each faction, selection determines faction of fleet and single ship
   - +1 (current strength ratio) player strength: 19* (calculated relative fleet value: player strength multiplied by ratio)
