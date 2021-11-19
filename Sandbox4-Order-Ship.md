@@ -1,1 +1,115 @@
-Tell the ship where to go
+## +Order Ship
+# +Warp/Jump Jammer
+  - Jam range 10 (current) - 5 (decrement) = 5U (result after click)
+  - Jam range 10 (current) + 5 (increment) = 15U (result after click)
+  - Drop Jammer 10U (10 indicates the jammer range of the jammer once it is dropped)
+- +Specials
+  - +Select Ship
+  - +Change from W12 (W12 is the call sign of the ship selected)
+  - +Shld Drain Beams
+    - No Shield Drain*
+    - Shld Drain Fctr:1
+    - Shld Drain Fctr:2
+    - Shld Drain Fctr:3
+    - Shld Drain Fctr:5
+    - Shld Drain Fctr:8
+    - Shld Drain Fctr:13
+    - Shld Drain Fctr:21
+  - Shield Freq Adjust
+  - +Tactical Hop
+    - No Tactical Hop*
+    - +Hop Type
+      - Hop Type 1 (hop to 4 units on the other side of target)
+      - Hop Type 2 (hop to 4 units on the other side of target and bring weapons to bear)
+      - Hop Type 3 (hop to optimum weapons range to other side of target)
+      - Hop Type 4 (hop to optimum weapons range to other side of target and bring weapons to bear)
+      - Hop Type 5 (like type 4, but with initial ship health evaluation: bad: retreat, good: attack)
+  - +Spiky Spin
+    - No Spiky Spin*
+    - Spiky Spin 10
+    - Spiky Spin 25
+    - Spiky Spin 50
+    - Spiky Spin 75
+    - Spiky Spin 90
+  - +Special Factor 1 (the higher the number, the more common the specials)
+    - Special Factor 0
+    - Special Factor 1*
+    - Special Factor 2
+    - Special Factor 3
+    - Special Factor 5
+    - Special Factor 8
+  - Special GM Msg On (toggle GM special notification message)
+- +Attach/Detach
+  - +Attach To Ship
+    - +Select object(s)
+      - List of three buttons: one for each of the nearest CpuShips: Label: Attach to (CpuShip call sign)
+  - +Detach
+    - +Select object(s) (will only appear if nothing selected)
+- +Patrol
+  - +Select ship
+  - +Select X3 (X3 is the call sign of the selected ship in this example)
+  - +Change from X3
+  - Add patrol point
+  - Add patrol point 3 (patrol point 1 is the current ship location, 2 is where you just clicked)
+  - Del Patrol Points
+- +AI
+  - default
+  - fighter
+  - missilevolley
+  - evasion
+- +Formation
+  - +Select X3
+  - +Change from X3
+  - Set Formation Target
+  - +Shape
+    - +V
+      - V
+      - V4
+      - Vac
+      - Vac4
+    - +A
+      - A
+      - A4
+      - Aac
+      - Aac4
+    - +Line
+      - /
+      - /ac
+      - -
+      - -4
+      - \
+      - \ac
+      - |
+      - |4
+    - +M
+      - M
+      - M6
+      - Mac
+      - Mac6
+    - +W
+      - W
+      - W6
+      - Wac
+      - Wac6
+    - +X
+      - X
+      - X8
+      - Xac
+      - Xac8
+  - +Spacing
+    - Spacing: 0.5
+    - Spacing: 0.6
+    - Spacing: 0.7
+    - Spacing: 0.8
+    - Spacing: 0.9
+    - Spacing: 1.0
+    - Spacing: 1.1
+    - Spacing: 1.2
+  - Create Formation (appears after formation fully configured)
+  - Remove Formation (appears after formation created)
+- +Revert
+  - List of Reverts
+  - +Select Ship
+  - Revert X1 (appears only if a ship has been selected - X1 in this example)
+- Docked?
+- Jam Sensors (button appears if one or more ships are selected)
