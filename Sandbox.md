@@ -17,9 +17,9 @@ Once you've spawned a player ship you are ready to go. If you're still trying to
 
 # Summary By Button Label
 Buttons with an asterisk at the end of the label indicate a selected option.
-## [[ +Initial Set Up | Sandbox: Initial Set Up ]]  
-- [[ +Start Region | Sandbox: Initial Set Up#start-region ]]  
-  - [[ +Player Spawn Point | Sandbox: Initial Set Up#player-spawn-point ]]
+## [[ +Initial Set Up | Sandbox1 Initial Set Up ]]  
+- [[ +Start Region | Sandbox1 Initial Set Up#start-region ]]  
+  - [[ +Player Spawn Point | Sandbox1 Initial Set Up#player-spawn-point ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
@@ -27,7 +27,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Lafrina (T93)
     - Teresh (K44)
     - Santa Containment (J41)
-  - [[ +Terrain | Sandbox: Initial Set Up#terrain ]]
+  - [[ +Terrain | Sandbox1 Initial Set Up#terrain ]]
     - Icarus (F5)*
     - Kentar (R17)
     - Eris (WIP) work in progress, not available
@@ -38,10 +38,10 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Add Kentar Whirlpool
     - Add Wormhole Tour
     - Tknolg Base
-- [[ +Player Ships (number of player ships) | Sandbox: Initial Set Up#player-ships-0 ]]
-  - [[ +Tweak Player | Sandbox: Initial Set Up#tweak-player ]]
-    - [[ +Engineering | Sandbox: Initial Set Up#engineering ]]
-      - [[ +Coolant | Sandbox: Initial Set Up#coolant ]]
+- [[ +Player Ships (number of player ships) | Sandbox1 Initial Set Up#player-ships-0 ]]
+  - [[ +Tweak Player | Sandbox1 Initial Set Up#tweak-player ]]
+    - [[ +Engineering | Sandbox1 Initial Set Up#engineering ]]
+      - [[ +Coolant | Sandbox1 Initial Set Up#coolant ]]
         - Add 1.0 coolant
         - Remove 1.0 coolant
         - 1.0 (current) - 0.5 (decrement) = 0.5 (result after click)
