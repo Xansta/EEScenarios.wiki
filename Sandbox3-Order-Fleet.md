@@ -19,7 +19,7 @@ Average the impulse speed of the selected ships.
 - List of buttons: one for each fleet spawned: Label: fleet number and the call sign of one ship in the fleet  
 This needs work, I don't recommend using it. This falls into the incomplete category along with +Select Fleet and +Reorganize Fleet.  
 # Set Player Fleet  
-This takes the selected ships and gives them a fleet name (the next letter of the alphabet). Useful for friendly fleets that you wish for Relay to direct. You'll get a GM message confirming the fleet and its name and reminding you to set the fleet up with sandbox comms: Tweak Terrain > Sandbox Comms. I have not fully automated the addition of sandbox comms yet because I don't know how often this will be used and I don't have something that unsets sandbox comms yet.  
+This takes the selected ships and gives them a fleet name (the next letter of the alphabet). No boundary checking yet, so if you do more than 26 fleets, you may run into issues. Useful for friendly fleets that you wish for Relay to direct. You'll get a GM message confirming the fleet and its name and reminding you to set the fleet up with sandbox comms: Tweak Terrain > Sandbox Comms. I have not fully automated the addition of sandbox comms yet because I don't know how often this will be used and I don't have something that unsets sandbox comms yet.  
 # Set Singly Scanned  
 This takes the selected ships and sets them to already be single scanned for the Human Navy. Useful for friendly fleets. Could save some time and unnecessary scanning for the players when in the heat of combat with other priorities.  
 # Set Fully Scanned  
