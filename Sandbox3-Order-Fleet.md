@@ -1,3 +1,4 @@
+Give orders to a group of CpuShips.  
 [[images/OrderFleet.png]]  
 # +Select Fleet 
 This needs rework. I don't recommend using it.  
