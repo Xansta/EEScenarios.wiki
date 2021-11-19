@@ -191,7 +191,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - 10U
     - 20U
     - 30U
-## +Spawn Ship(s)
+## [[ +Spawn Ship(s) | Sandbox: Spawn Ship(s) ]]
 - +Spawn Fleet
   - +Exuari
     - List of buttons: one for each faction, selection determines faction of fleet and single ship
