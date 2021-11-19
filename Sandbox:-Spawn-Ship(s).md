@@ -2,7 +2,8 @@
 Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players through the creation of enemy ships.
 
 First, be aware of the built in GM screen ability to spawn enemy ships via the Create... button. All the stock ships can be created this way. The +Spawn a ship button is designed to be used in a similar fashion, listing the ships custom made for the Sandbox. The +Spawn Fleet button is set up to provide a variety of groups of ships for the players with random elements combined with various configurable parameters.
-# +Spawn Fleet
+# +Spawn Fleet  
+[[images/SpawnFleet.png]]  
 Generally, a fleet is multiple ships. However, the random nature combined with the configurable parameters can easily make a fleet consist of one ship. Right now, the fleets are largely randomly generated with this section controlling the parameters around what gets generated. I have not set up predefined sets of fleets. I may go back and do that, but I like the variability of randomly created fleets. 
 ## +Exuari
 This button set the faction of the fleet. It is also used to set the faction of the ship spawned under the +Spawn a ship button. You can also spawn friendly fleets by setting the faction appropriately here.  
@@ -243,36 +244,40 @@ This is the last step in spawning your fleet. If you have configured the spawn p
 
 If you chose some other method to position your fleet, then the fleet will spawn at the location configured when you click the Spawn button.  
 # +Spawn a Ship  
+[[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button.
-  - +At Click
-    - At Selection
-    - Sensor Edge
-    - Beyond Sensors
-    - +Away
-      - +90 Degrees
-        - Random
-        - 0
-        - 45
-        - 90*
-        - 135
-        - 180
-        - 225
-        - 270
-        - 315
-      - +60U
-        - 5U
-        - 10U
-        - 20U
-        - 30U
-        - 40U
-        - 50U
-        - 60U*
-    - +Ambush 5 (number indicates distance in units)
-      - 3
-      - 4
-      - 5*
-      - 6
-      - 7
-    - At Click*
-  - Spawn Gnat (Spawn indicated ship type, Gnat in this case)
-  - List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
+- +At Click  
+This button determines how to position the ship you want to spawn. The default of "At Click" is highly recommended. When the sandbox was first written, there was no option to access a screen click, so other methods to determine spawn location were added to the sandbox. Those other methods are still available, but may be removed in the future.  
+  - At Selection  
+Selecting this spawn location method will spawn the fleet at the point where you the GM have selected something.  
+  - Sensor Edge
+Selecting this spawn location method will take the currently selected player, determine the edge of their long range radar sensors and spawn the ship there. The point around that circle of sensor range is determined by the direction button that appears below the Sensor Edge and Beyond Sensors button.  
+  - Beyond Sensors  
+Selecting this spawn location method puts the ship at ten units beyond the edge of the selected player's long range sensor range. The point around that circle of sensor range plus ten is determined by the direction button that appears below the Sensor Edge and Beyond Sensors button.  
+  - +Away
+Use this if you don't want to base the distance of the spawning on the sensor range of the player. Use the angle and the distance buttons to determine the spawn location of the ship based on the selected object. Once you have made your selections, the text of the +Away button will change to reflect your selections.  
+    - +90 Degrees
+This button determines the angle from the selected object. The text of the button indicates the selected direction.  
+      - Random  
+      - 0  
+      - 45  
+      - 90*  
+      - 135  
+      - 180  
+      - 225  
+      - 270  
+      - 315  
+    - +60U  
+This button determines the distance from the selected object. The text of the button indicates the selected distance.
+      - 5U  
+      - 10U  
+      - 20U  
+      - 30U  
+      - 40U  
+      - 50U  
+      - 60U*  
+  - At Click*  
+This is the recommended default, now that we can access the click in the sandbox.  
+- Spawn Gnat 
+This button spawns the selected ship (Gnat in this example). If you chose to spawn your ship at the next click, you'll see this button change to >Spawn Gnat< (or whatever ship type you selected). This indicates that you are in the GM click mode and the next click will spawn the ship. Don't forget to turn off the GM click mode by clicking the button again or you may accidentally end up with another ship out there.  
+- List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
