@@ -1,3 +1,4 @@
+[[images/OrderFleet.png]]  
 # +Select Fleet 
 This needs rework. I don't recommend using it.  
 The idea was to number or name the fleets as they got spawned so that they could be ordered around later. I followed this until I discovered the mouse commands. For reference:  
@@ -12,7 +13,7 @@ I may come back and revisit this in the future.
 # +Reorganize Fleet 
 This needs rework. I don't recommend using this function. The idea is to create new fleets out of residual fleets and order them. I may revisit this in the future.  
 # +Average Impulse
-This feature takes the ships in the fleet, averages the max speed of their impulse engines, then sets all the ships in the fleet to the average impulse speed. The intent is to get the ships to mostly stay together in flight.  
+This feature takes the ships in the fleet, averages the max speed of their impulse engines, then sets the max impulse speed of all the ships in the fleet to the calculated average impulse speed. The intent is to get the ships to mostly stay together in flight.  
 - Selected ships  
 Average the impulse speed of the selected ships.
 - List of buttons: one for each fleet spawned: Label: fleet number and the call sign of one ship in the fleet  
