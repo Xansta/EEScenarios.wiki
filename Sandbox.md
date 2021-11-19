@@ -296,7 +296,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - At Click*
   - Spawn Gnat (Spawn indicated ship type, Gnat in this case)
   - List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
-## +Order Fleet
+## [[ +Order Fleet | Sandbox3 Order Fleet ]]
 - +Select Fleet (needs rework, I don't recommend using this function)
   - List of buttons: one for each fleet spawned: Label: fleet number and the call sign of one ship in the fleet 
 - +Reorganize Fleet (needs rework, I don't recommend using this function)
