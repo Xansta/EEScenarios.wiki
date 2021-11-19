@@ -1,0 +1,1 @@
+Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players
