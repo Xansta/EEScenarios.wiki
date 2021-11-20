@@ -306,7 +306,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
 - Set Player Fleet
 - Set Singly Scanned
 - Set Fully Scanned
-## +Order Ship
+## [[ +Order Ship | Sandbox4 Order Ship ]]
 - +Warp/Jump Jammer
   - Jam range 10 (current) - 5 (decrement) = 5U (result after click)
   - Jam range 10 (current) + 5 (increment) = 15U (result after click)
