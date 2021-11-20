@@ -203,4 +203,4 @@ This button only appears if a ship has been selected. X1 is the call sign of the
 # Docked?  
 Clicking this will tell you whether the CpuShip is docked or not. If it is docked, it will tell you what station or ship it is docked with. I added this because sometimes it was hard to tell whether or not a ship was docked due to crowding and other reasons.  
 # Jam Sensors  
-This button appears if one or more CpuShips are selected. This lets the ship engage sensor jammers. The power and range are set over in the artifacts section.  
+This button appears if one or more CpuShips are selected. This lets the ship engage or disengage sensor jammers. The power and range are set over in the artifacts section.  
