@@ -421,7 +421,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
   - Revert X1 (appears only if a ship has been selected - X1 in this example)
 - Docked?
 - Jam Sensors (button appears if one or more ships are selected)
-## +Artifacts
+## [[ +Artifacts | Sandbox5 Artifacts ]]
 - +Drop Point
   - +Escape Pod
     - +At Click
