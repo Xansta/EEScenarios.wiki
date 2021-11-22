@@ -1,0 +1,327 @@
+## +Artifacts
+- +Drop Point
+  - +Escape Pod
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Place Pod
+      - Near radius but safe (button only appears if associated to a black hole)
+      - Edge but in danger (button only appears if associated to a black hole)
+      - Near radius but outside (button only appears if associated to a wormhole)
+      - Edge but inside (button only appears if associated to a wormhole)
+      - +90 Degrees (these three buttons, degrees, units and create, only appear if "Near To" selected)
+        - 0
+        - 45
+        - 90*
+        - 135
+        - 180
+        - 225
+        - 270
+        - 315
+      - +30 Units
+        - .5U
+        - 1U
+        - 2U
+        - 3U
+        - 5U
+        - 10U
+        - 20U
+        - 30U*
+      - Create at 90 Deg (current angle setting), 30U (current distance setting)
+  - +Marine Point
+    - Drop marines*
+    - Extract marines
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Set Marine Point
+  - +Engineer Point
+    - Drop engineers*
+    - Extract engineers
+    - +At Click
+      - At Click*
+      - Associated
+      - Near To
+    - Set Engineer Point
+  - +Medical Team Point
+    - Drop Medical Team*
+    - Extract medical team
+    +At Click
+      - At Click*
+      - Associated
+      - Near To
+    Set Medic Point
+  - +Custom Supply
+    - Info: Label (switches between Label, Stock and Scan)
+    - +Missiles N1E1M2H4 (the information after the missiles part of the label tells the maximum number for each type of missile)
+      - +Nuke 1-1 (numbers represent range of the number of nukes to be placed in the supply drop)
+        - Min 1 (current) - 1 (decrement) = 0 (result after click)
+        - Min 1 (current) + 1 (increment) = 2 (result after click)
+        - Max 1 (current) - 1 (decrement) = 0 (result after click)
+        - Max 1 (current) + 1 (increment) = 2 (result after click)
+      - +EMP 1-1 (range of EMPs to be provided)
+        - Min 1 (current) - 1 (decrement) = 0 (result after click)
+        - Min 1 (current) + 1 (increment) = 2 (result after click)
+        - Max 1 (current) - 1 (decrement) = 0 (result after click)
+        - Max 1 (current) + 1 (increment) = 2 (result after click)
+      - +Mine 2-2 (range of mines)
+        - Min 2 (current) - 1 (decrement) = 1 (result after click)
+        - Min 2 (current) + 1 (increment) = 3 (result after click)
+        - Max 2 (current) - 1 (decrement) = 1 (result after click)
+        - Max 2 (current) + 1 (increment) = 3 (result after click)
+      - +Homing 4-4 (range of homing missiles)
+        - Min 4 (current) - 1 (decrement) = 3 (result after click)
+        - Min 4 (current) + 1 (increment) = 5 (result after click)
+        - Max 4 (current) - 1 (decrement) = 3 (result after click)
+        - Max 4 (current) + 1 (increment) = 5 (result after click)
+      - +HVLI 0-0 (range of HVLI)
+        - Min 0 (current) + 1 (increment) = 1 (result after click)
+        - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Energy 500-500 (numbers represent the range of energy to be put in the supply drop)
+      - Min 500 (current) - 100 (decrement) = 400 (result after click)
+      - Min 500 (current) + 100 (increment) = 600 (result after click)
+      - Max 500 (current) - 100 (decrement) = 400 (result after click)
+      - Max 500 (current) + 100 (increment) = 600 (result after click)
+    - +Repair Crew 0-0 (numbers = range of robotic repair crew on supply drop)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Coolant 0-0 (range of coolant)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Probes (range of probes)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +Armor (range of hull repair)
+      - Min 0 (current) + 1 (increment) = 1 (result after click)
+      - Max 0 (current) + 1 (increment) = 1 (result after click)
+    - +At Click
+      - At Click*
+      - Near To
+    - Set Supply Drop
+  - +Attach to NPS
+    - +Select drop point
+      - List of buttons: One for each of the three nearest CpuShips. Label: Attach to (CpuShip call sign)
+  - +Detach
+    - +Select Drop Point (only appears if drop point not already selected)
+  - Artifact To Pod
+- +Scan Clue
+  - +Unscanned Desc
+    - List of buttons providing unscanned description options
+  - +Scanned Desc
+    - +None
+      - List of buttons with options for the first part of the scanned description
+    - +None
+      - List of buttons with options for the second part of the scanned description
+    - +None
+      - List of buttons with options for the third part of the scanned description
+    - +None
+      - List of buttons with options for the fourth part of the scanned description
+    - +None
+      - List of buttons with options for the fifth part of the scanned description
+  - Show Descriptions
+  - +Scan Complex: 1
+    - Complexity: 1*
+    - Complexity: 2
+    - Complexity: 3
+    - Complexity: 4
+  - +Scan Depth: 1
+    - Depth: 1*
+    - Depth: 2
+    - Depth: 3
+    - Depth: 4
+    - Depth: 5
+    - Depth: 6
+    - Depth: 7
+    - Depth: 8
+  - Unretrievable (toggle between Unretrievable and Retrievable - label shows current state)
+  - Expiring (toggle between Expiring and Non-Expiring - label shows current state)
+  - +At Click
+    - At Click*
+    - Near To
+  - Place Scan Clue
+- +Sensor Jammer
+  - 60 (current) Jam Range ^ -> 61 (result after click)
+  - 60 (current) Jam Range V -> 59 (result after click)
+  - 60 (current) Jam Power ^ -> 61 (result after click)
+  - 60 (current) Jam Power V -> 59 (result after click)
+  - +Scan Complex: 3
+    - 3 Up to 4
+    - 3 Down to 2
+  - +Scan Depth: 3
+    - 3 Up to 4
+    - 3 Down to 2
+  - Jam Power Percentage (toggle between jam power percentage and jam power units)
+  - Place Sensor Jammer
+- +Select Artifact (once an artifact is selected, the following buttons appear)
+- +Set Model
+  - +Normal
+    - artifact1
+    - artifact2
+    - artifact3
+    - artifact4
+    - artifact5
+    - artifact6
+    - artifact7
+    - artifact8
+  - +Utility
+    - SensorBuoyMKI
+    - SensorBuoyMKII
+    - SensorBuoyMKIII
+    - ammo_box
+    - shield_generator
+  - +Station
+    - space_station_4
+    - space_station_3
+    - space_station_2
+    - space_station_1
+  - +Ship
+    - +Misc
+      - Player Fighter
+      - Adv. Striker
+      - Tug
+      - space_frigate_6
+      - Missile Cruiser
+    - +Battleships
+      - Atlantis X23
+      - battleship_destroyer_2_upgraded
+      - Blockade Runner
+      - Gunship
+      - Player Cruiser
+      - Battlestation
+    - +Ktlitans
+      - Ktlitan Fighter
+      - Ktlitan Breaker
+      - Ktlitan Worker
+      - Ktlitan Drone
+      - Ktlitan Feeder
+      - Ktlitan Scout
+      - Ktlitan Destroyer
+      - Ktlitan Queen
+    - +Small Frigates
+      - small_frigate_1
+      - small_frigate_2
+      - Strikeship
+      - Karnack
+      - Nirvana R5
+    - +Color Groups
+      - +Adlers
+        - Adder MK4
+        - Adder MK7
+        - AdlerLongRangeScoutGrey
+        - Adder MK6
+        - AdlerLongRangeScoutWhite
+        - Adder MK5
+      - +Atlas
+        - AtlasHeavyFighterBlue
+        - AtlasHeavyFighterGreen
+        - AtlasHeavyFighterGrey
+        - Phobos M3
+        - AtlasHeavyFighterWhite
+        - Phobos T3
+      - +Lindworms
+        - ZX-Lindworm
+        - LindwurmFighterGreen
+        - LindwurmFighterGrey
+        - LindwurnFighterRed
+        - LindwurmFighterWhite
+        - WX-Lindworm
+      - +Wespe Scouts
+        - WespeScoutBlue
+        - WespeScoutGreen
+        - WespeScoutGrey
+        - MU52 Hornet
+        - WespeScoutWhite
+        - MT52 Hornet
+      - +Corvettes
+        - +Heavy
+          - HeavyCorvetteBlue
+          - Hathcock
+          - HeavyCorvetteGrey
+          - Piranha F12
+          - HeavyCorvetteWhite
+          - Storm
+        - +Laser
+          - LaserCorvetteBlue
+          - Maverick
+          - LaserCorvetteGrey
+          - Crucible
+          - LaserCorvetteWhite
+          - LaserCorvetteYellow
+        - +Light
+          - LightCorvetteBlue
+          - LightCorvetteGreen
+          - Flavia
+          - Repulse
+          - LightCorvetteWhite
+          - LightCorvetteYellow
+        - +Mine Layer
+          - MineLayerCorvetteBlue
+          - MineLayerCorvetteGreen
+          - MineLayerCorvetteGrey
+          - MineLayerCorvetteRed
+          - MineLayerCorvetteWhite
+          - MineLayerCorvetteYellow
+        - +Missile
+          - MissileCorvetteBlue
+          - Ranus U
+          - MissileCorvetteGrey
+          - MissileCorvetteRed
+          - MissileCorvetteWhite
+          - MissileCorvetteYellow
+        - +Multigun
+          - MultiGunCorvetteBlue
+          - MultiGunCorvetteGreen
+          - MultiGunCorvetteGrey
+          - MultiGunCorvetteRed
+          - MultiGunCorvetteWhite
+          - MultiGunCorvetteYellow
+    - +Transports
+      - Personnel Freighter 1
+      - Personnel Freighter 2
+      - Personnel Freighter 3
+      - Personnel Freighter 4
+      - Personnel Freighter 5
+      - Goods Freighter 1
+      - Goods Freighter 2
+      - Goods Freighter 3
+      - Goods Freighter 4
+      - Goods Freighter 5
+      - Garbage Freighter 1
+      - Garbage Freighter 2
+      - Garbage Freighter 3
+      - Garbage Freighter 4
+      - Garbage Freighter 5
+      - Equipment Freighter 1
+      - Equipment Freighter 2
+      - Equipment Freighter 3
+      - Equipment Freighter 4
+      - Equipment Freighter 5
+      - Fuel Freighter 1
+      - Fuel Freighter 2
+      - Fuel Freighter 3
+      - Fuel Freighter 4
+      - Fuel Freighter 5
+- +Set Spin
+  - Spin 0.5
+  - Spin 1.0
+  - Spin 1.5
+  - Spin 2.0
+  - Spin 2.5
+  - Spin 3.0
+- +Set Signature
+  - +Biological 0.00
+    - 0.00 (current) add .1 (increment) -> 0.10 (result after click)
+    - 0.00 (current) add .01 (increment) -> 0.01 (result after click)
+  - +Electrical 0.50
+    - 0.50 (current) add .1 (increment) -> 0.60 (result after click)
+    - 0.50 (current) add .01 (increment) -> 0.51 (result after click)
+    - 0.50 (current) del .1 (decrement) -> 0.40 (result after click)
+    - 0.50 (current) del .01 (decrement) -> 0.49 (result after click)
+  - +Gravitational 1.00
+    - 1.00 (current) del .1 (decrement) -> 0.90 (result after click)
+    - 1.00 (current) del .01 (decrement) -> 0.99 (result after click)
+- Make retrievable
+- Make unretrievable
+- Explode Sel Artifact
