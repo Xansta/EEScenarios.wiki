@@ -1,15 +1,30 @@
-## +Artifacts
-- +Drop Point
-  - +Escape Pod
-    - +At Click
-      - At Click*
-      - Associated
-      - Near To
-    - Place Pod
+[[images/OrderShip.png]]  
+Artifacts sort of fill in for a variety or purposes.
+# +Drop Point  
+Drop points cover anything where the ship needs a marker to go do something.  
+## +Escape Pod  
+An escape pod simulates a tiny containers with life forms in it that escaped from some predicament like their ship being destroyed. Clicking the +Escape Pod button brings up options associated with escape pods.  
+### +At Click  
+This button determines where the escape pod will be created. In older versions of Empty Epsilon, Lua did not have access to the point where the mouse is clicked. Now that a GM click is available, the most convenient method of placing an Escape pod is via the next mouse click. Clicking this button will let you choose an alternative method. The button text indicates the option selected.  
+- At Click*  
+The default. Escape pod will be placed where you click the mouse after entering the GM click mode via the Place Pod button.  
+- Associated  
+The escape pod will be placed relative to the object selected. If you've selected a black hole, you'll get two additional buttons: Near radius but safe and Edge but in danger. If you select a wormhole, you'll get two additional buttons under the Place Pod button: Near radius but outside and Edge but inside. For other object types, it will simply be placed an appropriate distance from the selected object.
+- Near To  
+You can set the angle and the distance from the selected object via buttons after the Place Pod button
+### Place Pod
       - Near radius but safe (button only appears if associated to a black hole)
+The pod will be close to the edge of the black hole but not within the influence of the gravity well.  
+
       - Edge but in danger (button only appears if associated to a black hole)
+The pod will be placed such that it's just within the influence of the black hole and will require some fancy flying on the part of Helm to retrieve it.
+
       - Near radius but outside (button only appears if associated to a wormhole)
+This means the pod will be placed just outside of the influence of the wormhole.  
+
       - Edge but inside (button only appears if associated to a wormhole)
+The pod will be placed just within the influence of the wormhole, thus Helm will have to move quickly if the desire is to retrieve the escape pod before it enters the wormhole.
+
       - +90 Degrees (these three buttons, degrees, units and create, only appear if "Near To" selected)
         - 0
         - 45
