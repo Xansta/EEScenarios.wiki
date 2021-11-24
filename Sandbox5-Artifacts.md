@@ -95,7 +95,9 @@ You can set the angle and the distance from the selected object via buttons afte
 ### Set Medic Point  
 If you've selected the At Click placement method, clicking this button will enter the GM click mode. The text of the button will change to >Set Medic Point< to indicate the GM click mode. The next click will place the medic drop point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra medic drop point. If you chose an alternative placement method, clicking this button will place the medic drop point as configured.  
 ## +Custom Supply  
-The players can request the custom supply drops from stations as in most scenarios. A ship will be dispatched and place a supply drop at the designated waypoint. This button lets the GM create a custom supply drop point for the player. Many of the buttons here configure what goes into the custom supply drop.
+The players can request the custom supply drops from stations as in most scenarios. A ship will be dispatched and place a supply drop at the designated waypoint. This button lets the GM create a custom supply drop point for the player. Many of the buttons here configure what goes into the custom supply drop.  
+
+In the Saturday USN game, to facilitate the flow of the story, rather than waiting while the players trek across the galaxy looking for resupply, some stations (notably Icarus and Kentar) have a resource flinger. A Relay officer can contact the station and click the first button (which puts them in contact with the GM, though the prompts vary) and request supplies be sent to them via the flinger. Of course, the GM can choose to accommodate them or not. Supplies often end up near minefields, black holes, wormholes, enemy defense platforms, etc.
 ### Info: Scan  
 Stock EE does not tell you what's in the supply drop. This button lets you change that for the custom supply drop you're configuring. The default mode is "Scan" which means that the player won't know what's in the supply drop until the science officer scans it, after which the contents are in the description available to Science. "Stock" sets the supply drop to be information opaque just like stock Empty Epsilon. "Label" sets the supply drop to have the call sign provide the details of the supply drop as well as the description field for Science. The text of the button after the Info: portion indicates the selected informational option.
 ### +Missiles N1E1M2H4  
@@ -195,52 +197,71 @@ The numbers on this button = range of hull repair on supply drop. The first numb
 The text of this button has the following meaning: "Min" = minimum hull repair value (not percentage), 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum hull repair value, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
-    - +At Click
-      - At Click*
-      - Near To
-    - Set Supply Drop
-  - +Attach to NPS
-    - +Select drop point
-      - List of buttons: One for each of the three nearest CpuShips. Label: Attach to (CpuShip call sign)
-  - +Detach
-    - +Select Drop Point (only appears if drop point not already selected)
-  - Artifact To Pod
-- +Scan Clue
-  - +Unscanned Desc
-    - List of buttons providing unscanned description options
-  - +Scanned Desc
-    - +None
-      - List of buttons with options for the first part of the scanned description
-    - +None
-      - List of buttons with options for the second part of the scanned description
-    - +None
-      - List of buttons with options for the third part of the scanned description
-    - +None
-      - List of buttons with options for the fourth part of the scanned description
-    - +None
-      - List of buttons with options for the fifth part of the scanned description
-  - Show Descriptions
-  - +Scan Complex: 1
-    - Complexity: 1*
-    - Complexity: 2
-    - Complexity: 3
-    - Complexity: 4
-  - +Scan Depth: 1
-    - Depth: 1*
-    - Depth: 2
-    - Depth: 3
-    - Depth: 4
-    - Depth: 5
-    - Depth: 6
-    - Depth: 7
-    - Depth: 8
-  - Unretrievable (toggle between Unretrievable and Retrievable - label shows current state)
-  - Expiring (toggle between Expiring and Non-Expiring - label shows current state)
-  - +At Click
-    - At Click*
-    - Near To
-  - Place Scan Clue
-- +Sensor Jammer
+### +At Click  
+This button lets you choose how to deploy the custom supply drop. Previous versions of Empty Epsilon did not have access to the mouse click, so "Near To" was implemented to specify the location. Now, the most convenient method is the "At Click" method (which is the default).
+- At Click*  
+Place the custom supply drop using the GM click mode.
+- Near To  
+Specify the angle and the distance from the selected object for the supply drop position.
+### Set Supply Drop  
+If you've chosen the "At Click" method of supply drop placement, the button will change to >Set Supply Drop< indicating you are in the GM click mode. The next place you click will place a custom supply drop as configured. Don't forget to exit this mode by clicking the button again, or you might accidentally end up with extra custom supply drops.
+## +Attach to NPS  
+This button lets you attach an artifact to a Non-Player Ship. This function has been generalized in the Order Ship section allowing the GM to attach anything to a CpuShip (or NPS).
+### +Select drop point  
+First, select the artifact or drop point. Then click this button indicating that you've selected the artifact.
+- List of buttons: One for each of the three nearest CpuShips. Label: Attach to (CpuShip call sign)  
+Click the matching CpuShip button to attach the artifact. The artifact will follow that ship around until you detach it or the ship is destroyed.
+## +Detach  
+This button only appears if there's an artifact to detach from a NPS. If an artifact is selected, it is detached as soon as this button is clicked.
+- +Select Drop Point  
+This button only appears if drop point not already selected. The selected artifact is detached as soon as this button is clicked.  
+## Artifact To Pod  
+This button lets you take an artifact created in some other fashion (like the stock Create... button) and convert it into an escape pod.  
+# +Scan Clue  
+Before the tweak menus were added that let you type in unscanned descriptions and scanned descriptions, these functions were created to generate text that might be needed to give the players a clue as to where to go or what to do next in the story. Now that an object can be tweaked and text typed in directly, the vast majority of these buttons and sub-buttons superfluous. They are strong candidates for removal.
+- +Unscanned Desc  
+  - List of buttons providing unscanned description options  
+- +Scanned Desc  
+  - +None  
+    - List of buttons with options for the first part of the scanned description
+  - +None
+    - List of buttons with options for the second part of the scanned description
+  - +None
+    - List of buttons with options for the third part of the scanned description
+  - +None
+    - List of buttons with options for the fourth part of the scanned description
+  - +None
+    - List of buttons with options for the fifth part of the scanned description
+- Show Descriptions  
+Preview the text generated by choosing the various options above.  
+- +Scan Complex: 1  
+Set the scan clue's scan complexity (number of scan bars to twiddle)  
+  - Complexity: 1*  
+  - Complexity: 2  
+  - Complexity: 3  
+  - Complexity: 4  
+- +Scan Depth: 1  
+Set the scan clue's scan depth (number of pop-up screens)  
+  - Depth: 1*
+  - Depth: 2
+  - Depth: 3
+  - Depth: 4
+  - Depth: 5
+  - Depth: 6
+  - Depth: 7
+  - Depth: 8
+- Unretrievable  
+This button toggles between Unretrievable and Retrievable. The button text shows current state.  
+- Expiring  
+This button toggles between Expiring and Non-Expiring. The button text shows current state. The scan clues originally expired after 5 minutes. After several instances where it took forever for the players to reach the clue and get the information, we put in a control to toggle it to non-expiring.  
+- +At Click  
+Select method for scan clue placement. 
+  - At Click*
+  - Near To
+- Place Scan Clue  
+Assuming you selected the At Click method (the default), this button text changes to >Place Scan Clue< when clicked indicating that you've entered the GM click mode. The next place you click will place the scan clue. Exit the GM click mode by clicking the button again.  
+# +Sensor Jammer  
+This button lets you place an artifact that adversely impacts the player's long range radar range.
   - 60 (current) Jam Range ^ -> 61 (result after click)
   - 60 (current) Jam Range V -> 59 (result after click)
   - 60 (current) Jam Power ^ -> 61 (result after click)
