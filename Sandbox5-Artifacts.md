@@ -13,45 +13,45 @@ The escape pod will be placed relative to the object selected. If you've selecte
 - Near To  
 You can set the angle and the distance from the selected object via buttons after the Place Pod button
 ### Place Pod
-      - Near radius but safe (button only appears if associated to a black hole)
-The pod will be close to the edge of the black hole but not within the influence of the gravity well.  
-
-      - Edge but in danger (button only appears if associated to a black hole)
-The pod will be placed such that it's just within the influence of the black hole and will require some fancy flying on the part of Helm to retrieve it.
-
-      - Near radius but outside (button only appears if associated to a wormhole)
-This means the pod will be placed just outside of the influence of the wormhole.  
-
-      - Edge but inside (button only appears if associated to a wormhole)
-The pod will be placed just within the influence of the wormhole, thus Helm will have to move quickly if the desire is to retrieve the escape pod before it enters the wormhole.
-
-      - +90 Degrees (these three buttons, degrees, units and create, only appear if "Near To" selected)
-        - 0
-        - 45
-        - 90*
-        - 135
-        - 180
-        - 225
-        - 270
-        - 315
-      - +30 Units
-        - .5U
-        - 1U
-        - 2U
-        - 3U
-        - 5U
-        - 10U
-        - 20U
-        - 30U*
-      - Create at 90 Deg (current angle setting), 30U (current distance setting)
-  - +Marine Point
-    - Drop marines*
-    - Extract marines
-    - +At Click
+- Near radius but safe  
+This button only appears if associated to a black hole. The pod will be close to the edge of the black hole but not within the influence of the gravity well.  
+- Edge but in danger  
+This button only appears if associated to a black hole. The pod will be placed such that it's just within the influence of the black hole and will require some fancy flying on the part of Helm to retrieve it.  
+- Near radius but outside  
+This button only appears if associated to a wormhole. This means the pod will be placed just outside of the influence of the wormhole.  
+- Edge but inside  
+This button only appears if associated to a wormhole. The pod will be placed just within the influence of the wormhole, thus Helm will have to move quickly if the desire is to retrieve the escape pod before it enters the wormhole.  
+- +90 Degrees  
+These three buttons (+x Degrees, +y Units and Create at x Deg, yU) only appear if "Near To" has been selected. The +x Degrees button lets you select the angle from the selected object where you want to spawn the artifact (escape pod in this case).
+  - 0
+  - 45
+  - 90*
+  - 135
+  - 180
+  - 225
+  - 270
+  - 315
+- +30 Units  
+This button lets you specify the distance from the selected object where you want to spawn the artifact (escape pod in this case).  
+  - .5U
+  - 1U
+  - 2U
+  - 3U
+  - 5U
+  - 10U
+  - 20U
+  - 30U*
+- Create at 90 Deg, 30U  
+The text on this button indicates the selections made on the previous two buttons. Deg is short for degrees and U means units. Clicking this button will create the artifact (escape pod in this case) at the designated position relative to the object selected.  
+## +Marine Point  
+Setting a marine point simulates the coordination necessary to transport a team of marines. The two options are to drop marines or extract marines. The idea is to role play getting close to a target at the designated artifact location to transport marines on or from a nearby object. You should also know that crew are cross trained. This means that one of the repair crew in Engineering will be on the marine team when they are dropped, so the engineer will notice that he has one fewer repair crew when the marines are deployed. Similarly, when the marines are extracted, the repair crew count will go up by one. 
+### Drop marines*
+### Extract marines
+### +At Click
       - At Click*
       - Associated
       - Near To
-    - Set Marine Point
+### Set Marine Point
   - +Engineer Point
     - Drop engineers*
     - Extract engineers
