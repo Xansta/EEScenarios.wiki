@@ -61,7 +61,7 @@ The marine drop point will be placed relative to the object selected. Additional
 - Near To  
 You can set the angle and the distance from the selected object via buttons after clicking the Set Marine Point button.  
 ### Set Marine Point  
-If you've selected the At Click placement method, clicking this button will enter the GM click mode. The next click will place the marine point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra marine drop point. If you chose an alternative placement method, clicking this button will place the marine drop point as configured.
+If you've selected the At Click placement method, clicking this button will enter the GM click mode. The text of the button changes to >Set Marine Point< to indicate that you are in the GM click mode. The next click will place the marine point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra marine drop point. If you chose an alternative placement method, clicking this button will place the marine drop point as configured.
 ## +Engineer Point  
 Setting an engineer point simulates the coordination necessary to transport a team of engineers. The two options are to drop engineers or extract engineers. The idea is to role play getting close to a target at the designated artifact location to transport engineers on or from a nearby object. You should also know that crew are cross trained. This means that one of the repair crew in Engineering will be on the engineering team when they are dropped, so the engineer will get a message that one of the repair crew is on the engineering team when the engineers are deployed. Similarly, when the engineers are extracted, the repair crew count will go up by one. 
 ### Drop engineers*  
@@ -77,29 +77,64 @@ The engineering drop point will be placed relative to the object selected. Addit
 - Near To  
 You can set the angle and the distance from the selected object via buttons after clicking the Set Engineer Point button.  
 ### Set Engineer Point  
-If you've selected the At Click placement method, clicking this button will enter the GM click mode. The next click will place the engineering drop point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra engineering drop point. If you chose an alternative placement method, clicking this button will place the engineering drop point as configured.
-## +Medical Team Point
-    - Drop Medical Team*
-    - Extract medical team
-    - +At Click
-      - At Click*
-      - Associated
-      - Near To
-    Set Medic Point
-  - +Custom Supply
-    - Info: Label (switches between Label, Stock and Scan)
-    - +Missiles N1E1M2H4 (the information after the missiles part of the label tells the maximum number for each type of missile)
-      - +Nuke 1-1 (numbers represent range of the number of nukes to be placed in the supply drop)
-        - Min 1 (current) - 1 (decrement) = 0 (result after click)
-        - Min 1 (current) + 1 (increment) = 2 (result after click)
-        - Max 1 (current) - 1 (decrement) = 0 (result after click)
-        - Max 1 (current) + 1 (increment) = 2 (result after click)
-      - +EMP 1-1 (range of EMPs to be provided)
-        - Min 1 (current) - 1 (decrement) = 0 (result after click)
-        - Min 1 (current) + 1 (increment) = 2 (result after click)
-        - Max 1 (current) - 1 (decrement) = 0 (result after click)
-        - Max 1 (current) + 1 (increment) = 2 (result after click)
-      - +Mine 2-2 (range of mines)
+If you've selected the At Click placement method, clicking this button will enter the GM click mode. The text of the button will change to >Set Engineer Point< to indicate the GM click mode. The next click will place the engineering drop point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra engineering drop point. If you chose an alternative placement method, clicking this button will place the engineering drop point as configured.
+## +Medical Team Point  
+Setting a medical team drop point simulates the coordination necessary to transport a medical team. The two options are to drop medical team or extract medical team. The idea is to role play getting close to a target at the designated artifact location to transport medics on or from a nearby object. You should also know that crew are cross trained. This means that one of the repair crew in Engineering will be on the medic team when they are dropped, so the engineer will get a message that one of the repair crew is on the engineering team when the medics are deployed. Similarly, when the medics are extracted, the repair crew count will go up by one.  
+### Drop Medical Team*  
+Clicking this button sets the drop point action of the drop point to be placed to drop medics. An asterisk at the end of the text indicates the selection.  
+### Extract medical team  
+Clicking this button sets the drop point action of the drop point to be placed to extract medics. An asterisk at the end of the text would indicate the selection.  
+### +At Click  
+This button determines where the medical team drop point will be created. In older versions of Empty Epsilon, Lua did not have access to the point where the mouse is clicked. Now that a GM click is available, the most convenient method of placing a medical team drop point is via the next mouse click. Clicking this button will let you choose an alternative method. The button text indicates the option selected.  
+- At Click*  
+The default. The medical team drop point will be placed where you click the mouse after entering the GM click mode via the Set Medic Point button.  
+- Associated  
+The medical team drop point will be placed relative to the object selected. Additionally, if the object selected is a station or a ship, the station or ship call sign will be in the Science scan of the drop point. Also, when the drop action occurs, the station or ship call sign will be part of the successful completion message in the ship's log.
+- Near To  
+You can set the angle and the distance from the selected object via buttons after clicking the Set Medic Point button.  
+### Set Medic Point  
+If you've selected the At Click placement method, clicking this button will enter the GM click mode. The text of the button will change to >Set Medic Point< to indicate the GM click mode. The next click will place the medic drop point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra medic drop point. If you chose an alternative placement method, clicking this button will place the medic drop point as configured.  
+## +Custom Supply  
+The players can request the custom supply drops from stations as in most scenarios. A ship will be dispatched and place a supply drop at the designated waypoint. This button lets the GM create a custom supply drop point for the player. Many of the buttons here configure what goes into the custom supply drop.
+### Info: Scan  
+Stock EE does not tell you what's in the supply drop. This button lets you change that for the custom supply drop you're configuring. The default mode is "Scan" which means that the player won't know what's in the supply drop until the science officer scans it, after which the contents are in the description available to Science. "Stock" sets the supply drop to be information opaque just like stock Empty Epsilon. "Label" sets the supply drop to have the call sign provide the details of the supply drop as well as the description field for Science. The text of the button after the Info: portion indicates the selected informational option.
+### +Missiles N1E1M2H4  
+This button takes you to the section where you configure the missile quantity and type in the custom supply drop. The text of the button  after the +Missiles part tells the maximum number for each type of missile. When the custom supply function was first added, the GM would simply set the number of missiles. Later a range feature was added to make it easy to randomize what goes into the custom supply drop. So, the meaning of the numbers went from being the configured missile quantity to being the maximum possible quantity. The default values still match stock Empty Epsilon supply drops.
+N = Nuke  
+E = EMP  
+M = Mine  
+H = Homing  
+L = HVLI  
+#### +Nuke 1-1  
+The numbers on the text of this button represent range of the number of nukes to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for nukes in the custom supply drop.  
+- Min 1 - 1 = 0  
+The text of this button has the following meaning: "Min" = minimum number of nukes, 1 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 0 = "the minimum value after you click the button."  
+- Min 1 + 1 = 2  
+The text of this button has the following meaning: "Min" = minimum number of nukes, 1 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 2 = "the minimum value after you click the button."  
+- Max 1 - 1 = 0  
+The text of this button has the following meaning: "Max" = maximum number of nukes, 1 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 0 = "the maximum value after you click the button."
+- Max 1 + 1 = 2   
+The text of this button has the following meaning: "Max" = maximum number of nukes, 1 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 2 = "the maximum value after you click the button."  
+#### +EMP 1-1 (range of EMPs to be provided)  
+The numbers on the text of this button represent range of the number of EMPs to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for EMPs in the custom supply drop.  
+- Min 1 - 1 = 0  
+The text of this button has the following meaning: "Min" = minimum number of EMPs, 1 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 0 = "the minimum value after you click the button."  
+- Min 1 + 1 = 2  
+The text of this button has the following meaning: "Min" = minimum number of EMPs, 1 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 2 = "the minimum value after you click the button."  
+- Max 1 - 1 = 0  
+The text of this button has the following meaning: "Max" = maximum number of EMPs, 1 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 0 = "the maximum value after you click the button."
+- Max 1 + 1 = 2   
+The text of this button has the following meaning: "Max" = maximum number of EMPs, 1 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 2 = "the maximum value after you click the button."  
+#### +Mine 2-2
+The numbers on the text of this button represent range of the number of Mines to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for Mines in the custom supply drop.  
+- Min 2 - 1 = 1  
+The text of this button has the following meaning: "Min" = minimum number of Mines, 2 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Min 2 + 1 = 3  
+The text of this button has the following meaning: "Min" = minimum number of Mines, 2 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 3 = "the minimum value after you click the button."  
+- Max 2 - 1 = 1  
+The text of this button has the following meaning: "Max" = maximum number of Mines, 2 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."
+- Max 2 + 1 = 2   
+The text of this button has the following meaning: "Max" = maximum number of Mines, 2 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 3 = "the maximum value after you click the button."  
         - Min 2 (current) - 1 (decrement) = 1 (result after click)
         - Min 2 (current) + 1 (increment) = 3 (result after click)
         - Max 2 (current) - 1 (decrement) = 1 (result after click)
