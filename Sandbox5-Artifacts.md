@@ -3,7 +3,7 @@ Artifacts sort of fill in for a variety or purposes.
 # +Drop Point  
 Drop points cover anything where the ship needs a marker to go do something.  
 ## +Escape Pod  
-An escape pod simulates a tiny containers with life forms in it that escaped from some predicament like their ship being destroyed. Clicking the +Escape Pod button brings up options associated with escape pods.  
+An escape pod simulates a tiny container with one or more life forms in it that escaped from some predicament like their ship being destroyed. Clicking the +Escape Pod button brings up options associated with escape pods.  
 ### +At Click  
 This button determines where the escape pod will be created. In older versions of Empty Epsilon, Lua did not have access to the point where the mouse is clicked. Now that a GM click is available, the most convenient method of placing an Escape pod is via the next mouse click. Clicking this button will let you choose an alternative method. The button text indicates the option selected.  
 - At Click*  
