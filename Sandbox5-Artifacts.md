@@ -99,7 +99,7 @@ The players can request the custom supply drops from stations as in most scenari
 ### Info: Scan  
 Stock EE does not tell you what's in the supply drop. This button lets you change that for the custom supply drop you're configuring. The default mode is "Scan" which means that the player won't know what's in the supply drop until the science officer scans it, after which the contents are in the description available to Science. "Stock" sets the supply drop to be information opaque just like stock Empty Epsilon. "Label" sets the supply drop to have the call sign provide the details of the supply drop as well as the description field for Science. The text of the button after the Info: portion indicates the selected informational option.
 ### +Missiles N1E1M2H4  
-This button takes you to the section where you configure the missile quantity and type in the custom supply drop. The text of the button  after the +Missiles part tells the maximum number for each type of missile. When the custom supply function was first added, the GM would simply set the number of missiles. Later a range feature was added to make it easy to randomize what goes into the custom supply drop. So, the meaning of the numbers went from being the configured missile quantity to being the maximum possible quantity. The default values still match stock Empty Epsilon supply drops.
+This button takes you to the section where you configure the missile quantity and type in the custom supply drop. The text of the button  after the +Missiles part tells the maximum number for each type of missile. When the custom supply function was first added, the GM would simply set the number of missiles. Later a range feature was added to make it easy to randomize what goes into the custom supply drop. So, the meaning of the numbers went from being the configured missile quantity to being the maximum possible quantity. The default values still match stock Empty Epsilon supply drops.  
 N = Nuke  
 E = EMP  
 M = Mine  
@@ -163,23 +163,23 @@ The text of this button has the following meaning: "Max" = maximum energy for th
 The text of this button has the following meaning: "Max" = maximum energy for the custom supply drop, 500 = the current maximum number, "+" = plus, 100 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 600 = "the minimum amount after you click the button."  
 ### +Repair Crew 0-0  
 The numbers on this button = range of robotic repair crew on supply drop. Yes, it is possible to have more repair crew than your normal complement. Since the robotic and the non-robotic repair crew look and act alike, there's no need to distinguish the two types. Besides, the robotic repair crew gives us justification for inclusion in a supply drop. The first number is the minimum and the second number is the maximum.  
-- Min 0 + 1 = 1
+- Min 0 + 1 = 1  
 The text of this button has the following meaning: "Min" = minimum number of robotic repair crew, 0 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum number of robotic repair crew, 0 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
 ### +Coolant 0-0  
 The numbers on this button = range of coolant on supply drop. The first number is the minimum and the second number is the maximum. Remember the standard coolant for all ships is 10. Thus, the numbers represent 10% per increment.
-- Min 0 + 1 = 1
+- Min 0 + 1 = 1  
 The text of this button has the following meaning: "Min" = minimum amount of coolant, 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum amount of coolant, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
 ### +Probes  
 The numbers on this button = range of probes on supply drop. The first number is the minimum and the second number is the maximum.  
-- Min 0 + 1 = 1
+- Min 0 + 1 = 1  
 The text of this button has the following meaning: "Min" = minimum number of probes, 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum number of probes, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
-## +Armor  
+### +Armor  
 The numbers on this button = range of hull repair on supply drop. The first number is the minimum and the second number is the maximum. There is a check to be sure you don't exceed your maximum hull. The number adds to the player ship's hull value. Typical hull maximums:  
 |Ship Type|Hull Max|Stock?|
 |---|---|---|
@@ -191,7 +191,7 @@ The numbers on this button = range of hull repair on supply drop. The first numb
 |Phobos M3P| 200|Y  |
 |Yorik|200|N|
 |Atlantis| 250  |Y|  
-- Min 0 + 1 = 1
+- Min 0 + 1 = 1  
 The text of this button has the following meaning: "Min" = minimum hull repair value (not percentage), 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum hull repair value, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
