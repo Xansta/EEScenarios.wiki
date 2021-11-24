@@ -115,7 +115,7 @@ The text of this button has the following meaning: "Min" = minimum number of nuk
 The text of this button has the following meaning: "Max" = maximum number of nukes, 1 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 0 = "the maximum value after you click the button."
 - Max 1 + 1 = 2   
 The text of this button has the following meaning: "Max" = maximum number of nukes, 1 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 2 = "the maximum value after you click the button."  
-#### +EMP 1-1 (range of EMPs to be provided)  
+#### +EMP 1-1  
 The numbers on the text of this button represent range of the number of EMPs to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for EMPs in the custom supply drop.  
 - Min 1 - 1 = 0  
 The text of this button has the following meaning: "Min" = minimum number of EMPs, 1 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 0 = "the minimum value after you click the button."  
@@ -125,7 +125,7 @@ The text of this button has the following meaning: "Min" = minimum number of EMP
 The text of this button has the following meaning: "Max" = maximum number of EMPs, 1 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 0 = "the maximum value after you click the button."
 - Max 1 + 1 = 2   
 The text of this button has the following meaning: "Max" = maximum number of EMPs, 1 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 2 = "the maximum value after you click the button."  
-#### +Mine 2-2
+#### +Mine 2-2  
 The numbers on the text of this button represent range of the number of Mines to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for Mines in the custom supply drop.  
 - Min 2 - 1 = 1  
 The text of this button has the following meaning: "Min" = minimum number of Mines, 2 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
@@ -133,37 +133,68 @@ The text of this button has the following meaning: "Min" = minimum number of Min
 The text of this button has the following meaning: "Min" = minimum number of Mines, 2 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 3 = "the minimum value after you click the button."  
 - Max 2 - 1 = 1  
 The text of this button has the following meaning: "Max" = maximum number of Mines, 2 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."
-- Max 2 + 1 = 2   
+- Max 2 + 1 = 3   
 The text of this button has the following meaning: "Max" = maximum number of Mines, 2 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 3 = "the maximum value after you click the button."  
-        - Min 2 (current) - 1 (decrement) = 1 (result after click)
-        - Min 2 (current) + 1 (increment) = 3 (result after click)
-        - Max 2 (current) - 1 (decrement) = 1 (result after click)
-        - Max 2 (current) + 1 (increment) = 3 (result after click)
-      - +Homing 4-4 (range of homing missiles)
-        - Min 4 (current) - 1 (decrement) = 3 (result after click)
-        - Min 4 (current) + 1 (increment) = 5 (result after click)
-        - Max 4 (current) - 1 (decrement) = 3 (result after click)
-        - Max 4 (current) + 1 (increment) = 5 (result after click)
-      - +HVLI 0-0 (range of HVLI)
-        - Min 0 (current) + 1 (increment) = 1 (result after click)
-        - Max 0 (current) + 1 (increment) = 1 (result after click)
-    - +Energy 500-500 (numbers represent the range of energy to be put in the supply drop)
-      - Min 500 (current) - 100 (decrement) = 400 (result after click)
-      - Min 500 (current) + 100 (increment) = 600 (result after click)
-      - Max 500 (current) - 100 (decrement) = 400 (result after click)
-      - Max 500 (current) + 100 (increment) = 600 (result after click)
-    - +Repair Crew 0-0 (numbers = range of robotic repair crew on supply drop)
-      - Min 0 (current) + 1 (increment) = 1 (result after click)
-      - Max 0 (current) + 1 (increment) = 1 (result after click)
-    - +Coolant 0-0 (range of coolant)
-      - Min 0 (current) + 1 (increment) = 1 (result after click)
-      - Max 0 (current) + 1 (increment) = 1 (result after click)
-    - +Probes (range of probes)
-      - Min 0 (current) + 1 (increment) = 1 (result after click)
-      - Max 0 (current) + 1 (increment) = 1 (result after click)
-    - +Armor (range of hull repair)
-      - Min 0 (current) + 1 (increment) = 1 (result after click)
-      - Max 0 (current) + 1 (increment) = 1 (result after click)
+#### +Homing 4-4  
+The numbers on the text of this button represent range of the number of Homing missiles to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for Homing missiles in the custom supply drop.  
+- Min 4 - 1 = 3  
+The text of this button has the following meaning: "Min" = minimum number of Homing missiles, 4 = the current minimum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 3 = "the minimum value after you click the button."  
+- Min 4 + 1 = 5  
+The text of this button has the following meaning: "Min" = minimum number of Homing missiles, 4 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 5 = "the minimum value after you click the button."  
+- Max 4 - 1 = 3  
+The text of this button has the following meaning: "Max" = maximum number of Homing missiles, 4 = the current maximum number, "-" = minus, 1 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 3 = "the maximum value after you click the button."
+- Max 4 + 1 = 5   
+The text of this button has the following meaning: "Max" = maximum number of Homing missiles, 4 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 5 = "the maximum value after you click the button."  
+#### +HVLI 0-0  
+The numbers on the text of this button represent range of the number of High Velocity Lead Impactors (HVLIs) to be placed in the custom supply drop. Since there is a random range, the first number is the minimum number and the second number is the maximum number. Clicking this button takes you to the buttons where you set the minimum and maximum for High Velocity Lead Impactors (HVLIs) in the custom supply drop.  
+- Min 0 + 1 = 1  
+The text of this button has the following meaning: "Min" = minimum number of High Velocity Lead Impactors (HVLIs), 0 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Max 0 + 1 = 1   
+The text of this button has the following meaning: "Max" = maximum number of High Velocity Lead Impactors (HVLIs), 0 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
+### +Energy 500-500  
+The numbers on this button represent the range of energy to be put in the supply drop, the first is the minimum and the second is the maximum.  
+- Min 500 - 100 = 400  
+The text of this button has the following meaning: "Min" = minimum energy for the custom supply drop, 500 = the current minimum amount, "-" = minus, 100 = the decrement value, "=" = "the following value will be the minimum after you click and the math has been completed" and 400 = "the minimum amount after you click the button."  
+- Min 500 + 100 = 600  
+The text of this button has the following meaning: "Min" = minimum energy for the custom supply drop, 500 = the current minimum amoun, "+" = plus, 100 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 600 = "the minimum amount after you click the button."  
+- Max 500 - 100 = 400  
+The text of this button has the following meaning: "Max" = maximum energy for the custom supply drop, 500 = the current maximum amount, "-" = minus, 100 = the decrement value, "=" = "the following value will be the maximum after you click and the math has been completed" and 400 = "the maximum amount after you click the button."  
+- Max 500 + 100 = 600  
+The text of this button has the following meaning: "Max" = maximum energy for the custom supply drop, 500 = the current maximum number, "+" = plus, 100 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 600 = "the minimum amount after you click the button."  
+### +Repair Crew 0-0  
+The numbers on this button = range of robotic repair crew on supply drop. Yes, it is possible to have more repair crew than your normal complement. Since the robotic and the non-robotic repair crew look and act alike, there's no need to distinguish the two types. Besides, the robotic repair crew gives us justification for inclusion in a supply drop. The first number is the minimum and the second number is the maximum.  
+- Min 0 + 1 = 1
+The text of this button has the following meaning: "Min" = minimum number of robotic repair crew, 0 = the current minimum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Max 0 + 1 = 1   
+The text of this button has the following meaning: "Max" = maximum number of robotic repair crew, 0 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
+### +Coolant 0-0  
+The numbers on this button = range of coolant on supply drop. The first number is the minimum and the second number is the maximum. Remember the standard coolant for all ships is 10. Thus, the numbers represent 10% per increment.
+- Min 0 + 1 = 1
+The text of this button has the following meaning: "Min" = minimum amount of coolant, 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Max 0 + 1 = 1   
+The text of this button has the following meaning: "Max" = maximum amount of coolant, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
+### +Probes  
+The numbers on this button = range of probes on supply drop. The first number is the minimum and the second number is the maximum.  
+- Min 0 + 1 = 1
+The text of this button has the following meaning: "Min" = minimum number of probes, 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Max 0 + 1 = 1   
+The text of this button has the following meaning: "Max" = maximum number of probes, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
+## +Armor  
+The numbers on this button = range of hull repair on supply drop. The first number is the minimum and the second number is the maximum. There is a check to be sure you don't exceed your maximum hull. The number adds to the player ship's hull value. Typical hull maximums:  
+|Ship Type|Hull Max|Stock?|
+|---|---|---|
+|MP52 Hornet| 70  |Y|
+|ZX-Lindworm| 75  |Y|
+|XR-Lindworm| 120  |N|
+|Raven| 150  |N|
+|Holmes| 160  |N|
+|Phobos M3P| 200|Y  |
+|Yorik|200|N|
+|Atlantis| 250  |Y|  
+- Min 0 + 1 = 1
+The text of this button has the following meaning: "Min" = minimum hull repair value (not percentage), 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
+- Max 0 + 1 = 1   
+The text of this button has the following meaning: "Max" = maximum hull repair value, 0 = the current maximum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
     - +At Click
       - At Click*
       - Near To
