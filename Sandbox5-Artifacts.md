@@ -48,21 +48,29 @@ This button lets you specify the distance from the selected object where you wan
 The text on this button indicates the selections made on the previous two buttons. Deg is short for degrees and U means units. Clicking this button will create the artifact (escape pod in this case) at the designated position relative to the object selected.  
 ## +Marine Point  
 Setting a marine point simulates the coordination necessary to transport a team of marines. The two options are to drop marines or extract marines. The idea is to role play getting close to a target at the designated artifact location to transport marines on or from a nearby object. You should also know that crew are cross trained. This means that one of the repair crew in Engineering will be on the marine team when they are dropped, so the engineer will notice that he has one fewer repair crew when the marines are deployed. Similarly, when the marines are extracted, the repair crew count will go up by one. 
-### Drop marines*
-### Extract marines
+### Drop marines*  
+Clicking this button sets the drop point action of the drop point to be placed to drop marines. An asterisk at the end of the text indicates the selection.  
+### Extract marines  
+Clicking this button sets the drop point action of the drop point to be placed to extract marines. An asterisk at the end of the text would indicate the selection.  
+### +At Click  
+This button determines where the marine drop point will be created. In older versions of Empty Epsilon, Lua did not have access to the point where the mouse is clicked. Now that a GM click is available, the most convenient method of placing a marine drop point is via the next mouse click. Clicking this button will let you choose an alternative method. The button text indicates the option selected.  
+- At Click*
+The default. Marine drop point will be placed where you click the mouse after entering the GM click mode via the Set Marine Point button.  
+- Associated  
+The escape pod will be placed relative to the object selected. Additionally, if the object selected is a station or a ship, the station or ship call sign will be in the Science scan of the drop point. Also, when the drop action occurs, the station or ship call sign will be part of the successful completion message in the ship's log.
+- Near To  
+You can set the angle and the distance from the selected object via buttons after the Place Pod button.  
+### Set Marine Point  
+If you've selected the At Click placement method, clicking this button will enter the GM click mode. The next click will place the marine point at that location. Exit the GM click mode by clicking the button again. If you forget to exit, you may accidentally end up with an extra marine drop point. If you chose an alternative placement method, clicking this button will place the marine drop point as configured.
+## +Engineer Point  
+Setting an engineer point simulates the coordination necessary to transport a team of engineers. The two options are to drop engineers or extract engineers. The idea is to role play getting close to a target at the designated artifact location to transport engineers on or from a nearby object. You should also know that crew are cross trained. This means that one of the repair crew in Engineering will be on the engineering team when they are dropped, so the engineer will notice that he has one fewer repair crew when the engineers are deployed. Similarly, when the engineers are extracted, the repair crew count will go up by one. 
+### Drop engineers*
+### Extract engineers
 ### +At Click
       - At Click*
       - Associated
       - Near To
-### Set Marine Point
-  - +Engineer Point
-    - Drop engineers*
-    - Extract engineers
-    - +At Click
-      - At Click*
-      - Associated
-      - Near To
-    - Set Engineer Point
+### Set Engineer Point
   - +Medical Team Point
     - Drop Medical Team*
     - Extract medical team
