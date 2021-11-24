@@ -469,13 +469,13 @@ Buttons with an asterisk at the end of the label indicate a selected option.
       - Near To
     - Set Engineer Point
   - +Medical Team Point
-    - Drop Medical Team*
-    - Extract medical team
-    +At Click
-      - At Click*
-      - Associated
-      - Near To
-    Set Medic Point
+    - Drop Medical Team*  
+    - Extract medical team  
+    - +At Click  
+      - At Click*  
+      - Associated  
+      - Near To  
+    - Set Medic Point  
   - +Custom Supply
     - Info: Label (switches between Label, Stock and Scan)
     - +Missiles N1E1M2H4 (the information after the missiles part of the label tells the maximum number for each type of missile)
