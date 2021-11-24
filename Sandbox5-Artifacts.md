@@ -12,7 +12,8 @@ The default. Escape pod will be placed where you click the mouse after entering 
 The escape pod will be placed relative to the object selected. If you've selected a black hole, you'll get two additional buttons: Near radius but safe and Edge but in danger. If you select a wormhole, you'll get two additional buttons under the Place Pod button: Near radius but outside and Edge but inside. For other object types, it will simply be placed an appropriate distance from the selected object.
 - Near To  
 You can set the angle and the distance from the selected object via buttons after the Place Pod button
-### Place Pod
+### Place Pod  
+If you've selected the "At Click" method for placing the escape pod (which is the default), you will enter the GM click mode. The text of the button changes to >Place Pod<. The next click will place an escape pod. Clicking the button again exits the GM click mode. Don't forget to exit or you may end up with more escape pods than you want.
 - Near radius but safe  
 This button only appears if associated to a black hole. The pod will be close to the edge of the black hole but not within the influence of the gravity well.  
 - Edge but in danger  
