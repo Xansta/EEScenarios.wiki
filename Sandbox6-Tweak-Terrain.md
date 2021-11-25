@@ -1,4 +1,4 @@
-[[images/TweaKTERRAIN.png]]
+[[images/TweaKTerrain.png]]
 # +Update Editor  
 Certain objects in the sandbox have specifically been designed to be edited on the fly. This button takes you to the options to edit the objects. Select the object and click the +Edit Selected button. 
 ## +Edit Selected  
