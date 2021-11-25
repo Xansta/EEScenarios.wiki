@@ -268,7 +268,7 @@ The text of this button has the following meaning: 60 = the current jam range va
 The text of this button has the following meaning: 60 = the current jam range value, "V" = decrease, "->" = "will yield the following value for jam range after clicking the button" and 59 = the jam range value after the button is clicked.  
 - 60 Jam Power ^ -> 61  
 The text of this button has the following meaning: 60 = the current jam power value, "^" = increase, "->" = "will yield the following value for jam power after clicking the button" and 61 = the jam power value after the button is clicked.  
-- 60 (current) Jam Power V -> 59 (result after click)
+- 60 Jam Power V -> 59  
 The text of this button has the following meaning: 60 = the current jam power value, "V" = decrease, "->" = "will yield the following value for jam power after clicking the button" and 59 = the jam power value after the button is clicked.  
 - +Scan Complex: 3  
 This button brings up the options to increase or decrease the scan complexity (number of sliders for Science to twiddle) of the sensor jammer. The number at the end of the button represents the current setting.  
@@ -285,162 +285,162 @@ This button will take the current depth value from 3 to 2. The text and/or the b
 - Jam Power Percentage  
 This button toggles between the meaning of the power and range numbers between percentage and units. Percentage may not work as well when there are either multiple players or multiple sensor jammers. This behavior is under investigation.
 - Place Sensor Jammer  
-This button puts you in the GM click mode to place the sensor jammer. The text of the button will change to >Place Sensor Jammer< to indicate the GM click mode. Click teh button again to exit GM click mode.
-# +Select Artifact 
-This button appears if there is no artifact selected. If there is an artifact selected, or an artifact is selected and this button is clicked, then the buttons below appear.
+This button puts you in the GM click mode to place the sensor jammer. The text of the button will change to >Place Sensor Jammer< to indicate the GM click mode. Click the button again to exit GM click mode.  
+# +Select Artifact  
+This button appears if there is no artifact selected. If there is an artifact selected, or an artifact is selected and this button is clicked, then the buttons below appear.  
 # +Set Model  
 This button lets you set the model for the artifact. The model determines what the artifact looks like in the 3D view (main screen).
 ## +Normal  
 These are the typical models used for artifacts.  
-- artifact1
-- artifact2
-- artifact3
-- artifact4
-- artifact5
-- artifact6
-- artifact7
-- artifact8
+- artifact1  
+- artifact2  
+- artifact3  
+- artifact4  
+- artifact5  
+- artifact6  
+- artifact7  
+- artifact8  
 ## +Utility  
 These are various models that don't look too alien.  
-- SensorBuoyMKI
-- SensorBuoyMKII
-- SensorBuoyMKIII
-- ammo_box
-- shield_generator
+- SensorBuoyMKI  
+- SensorBuoyMKII  
+- SensorBuoyMKIII  
+- ammo_box  
+- shield_generator  
 ## +Station  
 These are the station models.  
-- space_station_4
-- space_station_3
-- space_station_2
-- space_station_1
+- space_station_4 (small)  
+- space_station_3 (medium)  
+- space_station_2 (large)  
+- space_station_1 (huge)  
 ## +Ship  
-These are the ship models. There are lots of them, so there are several categories and subcategories. Many of these models are not in use and thus will likely be surprising to the players. Where possible, I used the template name to identify the model in the button text. If there is no template model, I used the model name in the button text.
-- +Misc
-  - Player Fighter
-  - Adv. Striker
-  - Tug
-  - space_frigate_6
-  - Missile Cruiser
-- +Battleships
-  - Atlantis X23
-  - battleship_destroyer_2_upgraded
-  - Blockade Runner
-  - Gunship
-  - Player Cruiser
-  - Battlestation
-- +Ktlitans
-  - Ktlitan Fighter
-  - Ktlitan Breaker
-  - Ktlitan Worker
-  - Ktlitan Drone
-  - Ktlitan Feeder
-  - Ktlitan Scout
-  - Ktlitan Destroyer
-  - Ktlitan Queen
-- +Small Frigates
-  - small_frigate_1
-  - small_frigate_2
-  - Strikeship
-  - Karnack
-  - Nirvana R5
-- +Color Groups
-  - +Adlers
-    - Adder MK4
-    - Adder MK7
-    - AdlerLongRangeScoutGrey
-    - Adder MK6
-    - AdlerLongRangeScoutWhite
-    - Adder MK5
-  - +Atlas
-    - AtlasHeavyFighterBlue
-    - AtlasHeavyFighterGreen
-    - AtlasHeavyFighterGrey
-    - Phobos M3
-    - AtlasHeavyFighterWhite
-    - Phobos T3
-  - +Lindworms
-    - ZX-Lindworm
-    - LindwurmFighterGreen
-    - LindwurmFighterGrey
-    - LindwurnFighterRed
-    - LindwurmFighterWhite
-    - WX-Lindworm
-  - +Wespe Scouts
-    - WespeScoutBlue
-    - WespeScoutGreen
-    - WespeScoutGrey
-    - MU52 Hornet
-    - WespeScoutWhite
-    - MT52 Hornet
-  - +Corvettes
-    - +Heavy
-      - HeavyCorvetteBlue
-      - Hathcock
-      - HeavyCorvetteGrey
-      - Piranha F12
-      - HeavyCorvetteWhite
-      - Storm
-    - +Laser
-      - LaserCorvetteBlue
-      - Maverick
-      - LaserCorvetteGrey
-      - Crucible
-      - LaserCorvetteWhite
-      - LaserCorvetteYellow
-    - +Light
-      - LightCorvetteBlue
-      - LightCorvetteGreen
-      - Flavia
-      - Repulse
-      - LightCorvetteWhite
-      - LightCorvetteYellow
-    - +Mine Layer
-      - MineLayerCorvetteBlue
-      - MineLayerCorvetteGreen
-      - MineLayerCorvetteGrey
-      - MineLayerCorvetteRed
-      - MineLayerCorvetteWhite
-      - MineLayerCorvetteYellow
-    - +Missile
-      - MissileCorvetteBlue
-      - Ranus U
-      - MissileCorvetteGrey
-      - MissileCorvetteRed
-      - MissileCorvetteWhite
-      - MissileCorvetteYellow
-    - +Multigun
-      - MultiGunCorvetteBlue
-      - MultiGunCorvetteGreen
-      - MultiGunCorvetteGrey
-      - MultiGunCorvetteRed
-      - MultiGunCorvetteWhite
-      - MultiGunCorvetteYellow
-- +Transports
-  - Personnel Freighter 1
-  - Personnel Freighter 2
-  - Personnel Freighter 3
-  - Personnel Freighter 4
-  - Personnel Freighter 5
-  - Goods Freighter 1
-  - Goods Freighter 2
-  - Goods Freighter 3
-  - Goods Freighter 4
-  - Goods Freighter 5
-  - Garbage Freighter 1
-  - Garbage Freighter 2
-  - Garbage Freighter 3
-  - Garbage Freighter 4
-  - Garbage Freighter 5
-  - Equipment Freighter 1
-  - Equipment Freighter 2
-  - Equipment Freighter 3
-  - Equipment Freighter 4
-  - Equipment Freighter 5
-  - Fuel Freighter 1
-  - Fuel Freighter 2
-  - Fuel Freighter 3
-  - Fuel Freighter 4
-  - Fuel Freighter 5
+These are the ship models. There are lots of them, so there are several categories and subcategories. Many of these models are not in use and thus will likely be surprising to the players. Where possible, I used the template name to identify the model in the button text. If there is no template model, I used the model name in the button text.  
+- +Misc  
+  - Player Fighter  
+  - Adv. Striker  
+  - Tug  
+  - space_frigate_6  
+  - Missile Cruiser  
+- +Battleships  
+  - Atlantis X23  
+  - battleship_destroyer_2_upgraded  
+  - Blockade Runner  
+  - Gunship  
+  - Player Cruiser  
+  - Battlestation  
+- +Ktlitans  
+  - Ktlitan Fighter  
+  - Ktlitan Breaker  
+  - Ktlitan Worker  
+  - Ktlitan Drone  
+  - Ktlitan Feeder  
+  - Ktlitan Scout  
+  - Ktlitan Destroyer  
+  - Ktlitan Queen  
+- +Small Frigates  
+  - small_frigate_1  
+  - small_frigate_2  
+  - Strikeship  
+  - Karnack  
+  - Nirvana R5  
+- +Color Groups  
+  - +Adlers  
+    - Adder MK4  
+    - Adder MK7  
+    - AdlerLongRangeScoutGrey  
+    - Adder MK6  
+    - AdlerLongRangeScoutWhite  
+    - Adder MK5  
+  - +Atlas  
+    - AtlasHeavyFighterBlue  
+    - AtlasHeavyFighterGreen  
+    - AtlasHeavyFighterGrey  
+    - Phobos M3  
+    - AtlasHeavyFighterWhite  
+    - Phobos T3  
+  - +Lindworms  
+    - ZX-Lindworm  
+    - LindwurmFighterGreen  
+    - LindwurmFighterGrey  
+    - LindwurnFighterRed  
+    - LindwurmFighterWhite  
+    - WX-Lindworm  
+  - +Wespe Scouts  
+    - WespeScoutBlue  
+    - WespeScoutGreen  
+    - WespeScoutGrey  
+    - MU52 Hornet  
+    - WespeScoutWhite  
+    - MT52 Hornet  
+  - +Corvettes  
+    - +Heavy  
+      - HeavyCorvetteBlue  
+      - Hathcock  
+      - HeavyCorvetteGrey  
+      - Piranha F12  
+      - HeavyCorvetteWhite  
+      - Storm  
+    - +Laser  
+      - LaserCorvetteBlue  
+      - Maverick  
+      - LaserCorvetteGrey  
+      - Crucible  
+      - LaserCorvetteWhite  
+      - LaserCorvetteYellow  
+    - +Light  
+      - LightCorvetteBlue  
+      - LightCorvetteGreen  
+      - Flavia  
+      - Repulse  
+      - LightCorvetteWhite  
+      - LightCorvetteYellow  
+    - +Mine Layer  
+      - MineLayerCorvetteBlue  
+      - MineLayerCorvetteGreen  
+      - MineLayerCorvetteGrey  
+      - MineLayerCorvetteRed  
+      - MineLayerCorvetteWhite  
+      - MineLayerCorvetteYellow  
+    - +Missile  
+      - MissileCorvetteBlue  
+      - Ranus U  
+      - MissileCorvetteGrey  
+      - MissileCorvetteRed  
+      - MissileCorvetteWhite  
+      - MissileCorvetteYellow  
+    - +Multigun  
+      - MultiGunCorvetteBlue  
+      - MultiGunCorvetteGreen  
+      - MultiGunCorvetteGrey  
+      - MultiGunCorvetteRed  
+      - MultiGunCorvetteWhite  
+      - MultiGunCorvetteYellow  
+- +Transports  
+  - Personnel Freighter 1  
+  - Personnel Freighter 2  
+  - Personnel Freighter 3  
+  - Personnel Freighter 4  
+  - Personnel Freighter 5  
+  - Goods Freighter 1  
+  - Goods Freighter 2  
+  - Goods Freighter 3  
+  - Goods Freighter 4  
+  - Goods Freighter 5  
+  - Garbage Freighter 1  
+  - Garbage Freighter 2  
+  - Garbage Freighter 3  
+  - Garbage Freighter 4  
+  - Garbage Freighter 5  
+  - Equipment Freighter 1  
+  - Equipment Freighter 2  
+  - Equipment Freighter 3  
+  - Equipment Freighter 4  
+  - Equipment Freighter 5  
+  - Fuel Freighter 1  
+  - Fuel Freighter 2  
+  - Fuel Freighter 3  
+  - Fuel Freighter 4  
+  - Fuel Freighter 5  
 # +Set Spin  
 Sets the speed at which the artifact spins. As an example, asteroids spin at 0.8 by default.  
 - Spin 0.5  
@@ -460,12 +460,21 @@ The text of this button has the following meaning: 0.00 = the current value, .01
 ## +Electrical 0.50  
 The number portion of the text of the button indicates the current value. Click this button to change the biological value.  
 - 0.50 add .1 -> 0.60  
-- 0.50 add .01 -> 0.61  
+The text of this button has the following meaning: 0.50 = the current value, .1 = the increment value, "->" = "will yield the following value after the button is clicked" and 0.60 = the new value after click.  
+- 0.50 add .01 -> 0.51  
+The text of this button has the following meaning: 0.50 = the current value, .01 = the increment value, "->" = "will yield the following value after the button is clicked" and 0.51 = the new value after click.  
 - 0.50 del .1 -> 0.40  
+The text of this button has the following meaning: 0.50 = the current value, .1 = the decrement value, "->" = "will yield the following value after the button is clicked" and 0.40 = the new value after click.  
 - 0.50 del .01 -> 0.49  
-## +Gravitational 1.00
-    - 1.00 (current) del .1 (decrement) -> 0.90 (result after click)
-    - 1.00 (current) del .01 (decrement) -> 0.99 (result after click)
-# Make retrievable
-# Make unretrievable
-# Explode Sel Artifact
+The text of this button has the following meaning: 0.50 = the current value, .01 = the decrement value, "->" = "will yield the following value after the button is clicked" and 0.49 = the new value after click.  
+## +Gravitational 1.00  
+- 1.00 del .1 -> 0.90  
+The text of this button has the following meaning: 1.00 = the current value, .1 = the decrement value, "->" = "will yield the following value after the button is clicked" and 0.90 = the new value after click.  
+- 1.00 del .01 -> 0.99  
+The text of this button has the following meaning: 1.00 = the current value, .01 = the decrement value, "->" = "will yield the following value after the button is clicked" and 0.99 = the new value after click.  
+# Make retrievable  
+This button makes the selected artifact retrievable, that is, if the player ship intersects it, it will disappear ostensibly into the ship.  
+# Make unretrievable  
+This button makes the selected artifact unretrievable, that is, nothing happens if the player ship intersects it.  
+# Explode Sel Artifact  
+Clicking this button causes the selected artifact to explode. This action will also delete the artifact.  
