@@ -218,7 +218,7 @@ This button only appears if drop point not already selected. The selected artifa
 ## Artifact To Pod  
 This button lets you take an artifact created in some other fashion (like the stock Create... button) and convert it into an escape pod.  
 # +Scan Clue  
-Before the tweak menus were added that let you type in unscanned descriptions and scanned descriptions, these functions were created to generate text that might be needed to give the players a clue as to where to go or what to do next in the story. Now that an object can be tweaked and text typed in directly, the vast majority of these buttons and sub-buttons superfluous. They are strong candidates for removal.
+Before the tweak menus were added that let you type in unscanned descriptions and scanned descriptions, these functions were created to generate text that might be needed to give the players a clue as to where to go or what to do next in the story. The buttons also let you set the scan complexity and depth. Now that an object can be tweaked and text typed in directly as well as letting you set the scan complexity and depth, the vast majority of these buttons and sub-buttons superfluous. They are strong candidates for removal.  
 - +Unscanned Desc  
   - List of buttons providing unscanned description options  
 - +Scanned Desc  
