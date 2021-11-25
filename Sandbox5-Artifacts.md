@@ -170,7 +170,7 @@ The text of this button has the following meaning: "Min" = minimum number of rob
 - Max 0 + 1 = 1   
 The text of this button has the following meaning: "Max" = maximum number of robotic repair crew, 0 = the current maximum number, "+" = plus, 1 = the increment value, "=" = "the following value will be the maximum after you click and the math has been completed" and 1 = "the maximum value after you click the button."  
 ### +Coolant 0-0  
-The numbers on this button = range of coolant on supply drop. The first number is the minimum and the second number is the maximum. Remember the standard coolant for all ships is 10. Thus, the numbers represent 10% per increment.
+The numbers on this button = range of coolant on supply drop. The first number is the minimum and the second number is the maximum. The standard coolant for all ships is 10. Thus, the numbers represent 10% per increment.
 - Min 0 + 1 = 1  
 The text of this button has the following meaning: "Min" = minimum amount of coolant, 0 = the current minimum amount, "+" = plus, 1 = the increment value, "=" = "the following value will be the minimum after you click and the math has been completed" and 1 = "the minimum value after you click the button."  
 - Max 0 + 1 = 1   
