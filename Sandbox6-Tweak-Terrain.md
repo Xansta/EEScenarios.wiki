@@ -1,11 +1,18 @@
-## +Tweak Terrain
-- +Update Editor
-  - +Edit Selected
-  - --object edit--
-- Pulse Asteroid
-- Jump Corridor Off (toggles between on and off, label shows current state)
-- +Station Manipulation
-  - +Station Operations
+[[images/TweaKTERRAIN.png]]
+# +Update Editor  
+Certain objects in the sandbox have specifically been designed to be edited on the fly. This button takes you to the options to edit the objects. Select the object and click the +Edit Selected button. 
+## +Edit Selected  
+If an object has aspects that can be edited, they will show up as buttons after you click this button.  
+### --object edit--  
+List of buttons to edit aspects of the selected object. If there are not edit options for the object, no buttons will show up.  
+# Pulse Asteroid  
+This button pulses the selected asteroid. This only works for the asteroids in the Icarus region near station Speculator (sectors J4 - L8).  
+# Jump Corridor Off 
+This button toggles the Jump Corridor function between toggles between on and off. The button text shows current state. The jump corridor is set up between the skeleton stations (Icarus, Kentar, Astron, Lafrina, Teresh). All the players dock at one of these stations and then a relay officer requests that they take the jump corridor to one of the other stations. This directs the sandbox to undock the players, move them to the designated sector near the station, despawn the current region and spawn the designated region.  
+# +Station Manipulation  
+This button brings up various options to change aspects on stations in the sandbox.  
+## +Station Operations  
+This button lets you select the actions a given can or cannot take.
     - +Select Station (only shows up if station not already selected)
     - Probes On->Off
     - Repair On->Off
@@ -16,7 +23,7 @@
     - Fix C. Maneuver On->Off
     - Fix Destruct On->Off
     - Fix Slow Tube On->Off
-  - +Station Defense
+## +Station Defense
     - +Select Station (only shows up if station not already selected)
     - +Defense Fleet
       - Avg Speed off
