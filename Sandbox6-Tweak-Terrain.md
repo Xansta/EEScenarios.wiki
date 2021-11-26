@@ -135,7 +135,7 @@ This button increases the number. The text of the button has the following meani
 #### +Mines: No  
 These buttons let you set up mines in the outer defense ring. There can be up to nine outer rings of mines broken up into an inline ring of up to three rings in the middle, an inside ring of up to three rings and an outside ring of up to three rings.  
 - +Inline: 0  
-This button provides the buttons to configure the number of inline rings and the inline ring orbit configuration. The number of gaps in the inline ring corresponds to the number of defense platforms (if present). The number on the button text indicates the current setting. This ring is entitled inline because it is inline with the defense platforms. Should you configure the mines to orbit the station, the defense platforms will orbit with the mines.  
+This button provides the buttons to configure the number of inline rings and the inline ring orbit configuration. The number of gaps in the inline ring corresponds to the number of defense platforms (if present). The number on the button text indicates the current setting. This ring is entitled inline because it is in line with the defense platforms. Should you configure the mines to orbit the station, the defense platforms will orbit with the mines.  
   - ^From 0 to 1  
 This button will increase the count of mine rings from zero to one.  
   - +Orbit: No  
