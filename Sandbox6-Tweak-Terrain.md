@@ -135,32 +135,79 @@ This button increases the number. The text of the button has the following meani
 #### +Mines: No  
 These buttons let you set up mines in the outer defense ring. There can be up to nine outer rings of mines broken up into an inline ring of up to three rings in the middle, an inside ring of up to three rings and an outside ring of up to three rings.  
 - +Inline: 0  
-This button configures the number of inline rings. The number of gaps in the inline ring corresponds to the number of defense platforms.
-- +Inside: 0
-- +Outside: 0
-#### +DP Orbit: No
-#### Spawn outer defense
-### Autorotate No
-## +Station Report
-### List of buttons: one for each station in the region. Each button reports the station's characteristics when clicked.
-## +Station Goods
-### +Sell Components
-      - List of buttons: one or two (add or del) for each component good
-### +Sell Minerals
-      - List of buttons: one or two (add or del) for each mineral good
-### +Buy Components
-      - List of buttons: one for each component good (Add or Del)
-### +Buy Minerals
-      - List of buttons: one for each mineral good (Add or Del)
-### +Trade Goods
-      - food Add (or Del)
-      - medicine Add (or Del)
-      - luxury Add (or Del)
-## +Station Probes
-### +Faster Probes
-      - Mark 3:0 (current) Add
-      - Screamer:0 (current) Add
-      - Gogo:0 (current) Add
+This button provides the buttons to configure the number of inline rings and the inline ring orbit configuration. The number of gaps in the inline ring corresponds to the number of defense platforms (if present). The number on the button text indicates the current setting. This ring is entitled inline because it is inline with the defense platforms. Should you configure the mines to orbit the station, the defense platforms will orbit with the mines.  
+  - ^From 0 to 1  
+This button will increase the count of mine rings from zero to one.  
+  - +Orbit: No  
+This button brings up the orbit configuration choices for the outer inline mine ring. "No" indicates the current setting.  
+  - V Gaps from 3 to 2  
+The gap configuration buttons only appear if there are zero defense platforms configured for the outer ring. This button decreases the number of gaps in the mine ring.  
+  - ^ Gaps from 3 to 4  
+The gap configuration buttons only appear if there are zero defense platforms configured for the outer ring. This button increases the number of gaps in the mine ring.  
+- +Inside: 0  
+This button reveals the buttons to configure the outer inside mine ring. Zero to three rings are possible. 0 at the end of the button text indicates the current configuration. 
+  - ^ From 0 to 1  
+This button increases the number of outer inside mine rings.  
+  - +Orbit: No  
+This button brings up the orbit configuration choices for the outer inside mine ring. "No" indicates the current setting.  
+  - V Gaps from 3 to 2  
+This button decreases the number of gaps in the mine ring. There are no defense platforms for this ring.  
+  - ^ Gaps from 3 to 4  
+This button increases the number of gaps in the mine ring. There are no defense platforms for this ring.  
+- +Outside: 0  
+This button reveals the buttons to configure the outer outside mine ring. Zero to three rings are possible. 0 at the end of the button text indicates the current configuration. 
+  - ^ From 0 to 1  
+This button increases the number of outer outside mine rings.  
+  - +Orbit: No  
+This button brings up the orbit configuration choices for the outer outside mine ring. "No" indicates the current setting.  
+  - V Gaps from 3 to 2  
+This button decreases the number of gaps in the mine ring. There are no defense platforms for this ring.  
+  - ^ Gaps from 3 to 4  
+This button increases the number of gaps in the mine ring. There are no defense platforms for this ring.  
+#### +DP Orbit: No  
+This button brings up the orbit configuration choices for the outer ring defense platforms. "No" in the button text indicates the current setting.
+#### Spawn outer defense  
+Once you have completed the defense configuration, click this button to spawn the outer defenses. I suggest you experiment with these settings to get what you want before trying these during a gaming session. No "undo" facility has been developed for this aspect of the sandbox.  
+### Autorotate No  
+This button toggles the station's auto-rotate function. Auto-rotate is useless for small and medium bases. For large and huge bases, it makes it more challenging for attackers to destroy the base because the presented shield facing changes as the base rotates.
+## +Station Report  
+This button brings up a list of buttons for the stations in the region.
+### List of buttons: one for each station in the region.  
+Each button reports the station's characteristics when clicked. Characteristics include:  
+Sector name, Station call sign, station type, station faction, friendliness rating;  
+Whether or not it it does the following: share energy, repair hull, restock scan probes;  
+Whether or not it fixes the following: probe launch, hacking, scanners, combat maneuver, self destruct, slowed tube load;  
+For each missile type, availability, type of availability and reputation cost, cost multipliers and max refill for friends and neutrals;  
+Available services and their costs, which may include zero or more of the following: shield overcharge, reinforcements, supply drop, sensor boost (including range), fast probes (type, cost, quantity, speed), remote warp jammer (type, cost, quantity, speed, jam range);  
+Idle defense fleet information (number and type);
+Goods (sell list: type, cost, quantity; trade list; buy list: type, price)
+## +Station Goods  
+This button lets you configure what goods are available at the selected station. Note: the prices are set at random. Future planned enhancement to allow the price to be configured.
+### +Sell Components  
+This opens up the list of components so you can add or delete a component to the list of what a station has available to sell to the player.  
+- List of buttons: one or two (add or del) for each component good.  
+### +Sell Minerals  
+This opens up the list of minerals so you can add or delete a mineral to the list of what a station has available to sell to the player.  
+- List of buttons: one or two (add or del) for each mineral good.  
+### +Buy Components  
+This button lets you add a component to the list the station will buy. Buyers are fairly rare in the current universe.  
+- List of buttons: one for each component good (Add or Del)  
+### +Buy Minerals  
+This button lets you add a mineral to the list the station will buy. Buyers are fairly rare in the current universe.  
+- List of buttons: one for each mineral good (Add or Del)
+### +Trade Goods  
+This lets you identify what the station will trade for one of the goods in its sell list.
+- food Add (or Del)
+- medicine Add (or Del)
+- luxury Add (or Del)
+## +Station Probes  
+This button opens up the specialized probes configuration for the station.
+### +Faster Probes  
+These probes are purchased in kits, The player can attach these to normal probes. Each type goes faster then normal probes.
+- Mark 3:0 (current) Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only off one kind at a time, so adding a different type removes the other types.  
+- Screamer:0 (current) Add
+- Gogo:0 (current) Add
 ### +Warp Jammer Probes
       - Snag:0 (current) Add
       - Mire:0 (current) Add
