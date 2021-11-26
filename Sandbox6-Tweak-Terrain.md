@@ -229,7 +229,7 @@ The 0 in the text indicates the current amount available. There is either an add
 # +Minefield  
 This button opens up the buttons to let you place minefields of various shapes.  
 ## +Shape: Arc  
-This button lets you choose the shape of the minefield you're creating. THe word at the end of the text on the button indicates the current selection (Arc in this case).
+This button lets you choose the shape of the minefield you're creating. The word at the end of the text on the button indicates the current selection (Arc in this case).
     - Arc*
     - Line
     - Circle
