@@ -93,33 +93,51 @@ This excludes ships with jump drives.
 The letter representation for this exclusion is N.  
 This excludes ships equipped with nuclear missiles.  
 - selectivity:full  
-This button cycles through three selectivity states: full, less/heavy and more/light. After spawning fleets for a while, I noticed that as the strength number got higher and higher, the composition of the fleet would vary greatly in size since the odds were spread evenly across the possible enemy vessel selection. The selection algorithm picks a ship and compares it with the amount of enemy fleet strength remaining. If the ship selected is higher, pick again until you get something lower than the remaining strength. I wanted to bias the selection towards heavier but fewer ships, so I added some selection pool parameters. The selection pool would consist of X heavy ships at heavy end of the possible ships for the fleet strength. The pool size (X) can be modified. In other circumstances, I wanted to bias the selection towards the light end of the selection pool. In this case, the resulting fleet would consist of lighter but more ships than average. For the biased options, there are buttons provided to change the size of the selection pool:
+This button cycles through three selectivity states: full, less/heavy and more/light. The selection algorithm picks a ship and compares it with the amount of enemy fleet strength remaining. If the ship selected is higher, pick again until you get something lower than the remaining strength. For fewer but heavier ships the selection pool consists of X heavy ships at heavy end of the possible ships for the fleet strength. The pool size (X) can be modified. For the biased options, there are buttons provided to change the size of the selection pool:  
 - Increase Pool: 5  
 Use this button to increase the size of the pool by 1. The number on the button represents the size of the selection pool.  
 - Decrease Pool: 5  
 Use this button to decrease the size of the pool by 1. The number on the button represents the size of the selection pool.  
-
-### +Inner Ring
-#### +Platforms: 3
-        - v from 3 to 2
-        - ^ from 3 to 4
-#### +Orbit: No
-        - Orbit > Fast
-        - Orbit > Normal
-        - Orbit > Slow
-        - No*
-        - Orbit < Fast
-        - Orbit < Normal
-        - Orbit < Slow
-#### Spawn Def Platforms
-### +Outer Ring
-#### +Platforms: 3
-        - v from 3 to 2
-        - ^ from 3 to 4
-#### +Mines: No
-        - +Inline: 0
-        - +Inside: 0
-        - +Outside: 0
+### +Inner Ring  
+This button lets you configure and set the inner ring of defenses. Right now, that's only defense platforms.
+#### +Platforms: 3  
+This button lets you set the number of defense platforms in a circle around the station.  
+- v from 3 to 2  
+This button decreases the number. The text of the button has the following meaning: "v" = decrease, 3 is the current value and 2 will be the new value after you click the button.  
+- ^ from 3 to 4  
+This button increases the number. The text of the button has the following meaning: "^" = increase, 3 is the current value and 4 will be the new value after you click the button.  
+#### +Orbit: No  
+This button lets you set the orbit parameters of the defense platforms.  
+- Orbit > Fast  
+Orbit clockwise quickly.  
+- Orbit > Normal  
+Orbit clockwise.  
+- Orbit > Slow  
+Orbit clockwise slowly.  
+- No*  
+Don't orbit.  
+- Orbit < Fast  
+Orbit counterclockwise quickly.  
+- Orbit < Normal  
+Orbit counterclockwise.  
+- Orbit < Slow  
+Orbit counterclockwise slowly.  
+#### Spawn Def Platforms  
+Once you have configured the defense platforms, click this button to spawn them.  
+### +Outer Ring  
+This button lets you configure and set the outer ring of defenses for the station.  
+#### +Platforms: 3  
+This button lets you set the number of defense platforms in the outer ring.  
+- v from 3 to 2  
+This button decreases the number. The text of the button has the following meaning: "v" = decrease, 3 is the current value and 2 will be the new value after you click the button.  
+- ^ from 3 to 4  
+This button increases the number. The text of the button has the following meaning: "^" = increase, 3 is the current value and 4 will be the new value after you click the button.  
+#### +Mines: No  
+These buttons let you set up mines in the outer defense ring. There can be up to nine outer rings of mines broken up into an inline ring of up to three rings in the middle, an inside ring of up to three rings and an outside ring of up to three rings.  
+- +Inline: 0  
+This button configures the number of inline rings. The number of gaps in the inline ring corresponds to the number of defense platforms.
+- +Inside: 0
+- +Outside: 0
 #### +DP Orbit: No
 #### Spawn outer defense
 ### Autorotate No
