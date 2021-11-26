@@ -1,11 +1,24 @@
 [[images/CountdownTimer.png]]
-- +Display: GM,R
-  - Helm
-  - Weapons
-  - Engineer
-  - Science
-  - Relay*
-- +Length: 5
+# +Display: GM,R  
+This button brings up the choices of where the timer gets displayed. These are abbreviated by letter at the end of the button text:  
+GM = Game master. The game master gets a message at the end when the timer expires.  
+H = Helm  
+W = Weapons  
+E = Engineering  
+S = Science  
+R = Relay  
+The button(s) with an asterisk indicate where the selected consoles to see the timer displayed.  
+## Helm  
+Toggle the timer display on the Helm console. Asterisk means it's selected for display.  
+## Weapons
+Toggle the timer display on the Weapons console. Asterisk means it's selected for display.  
+## Engineer
+Toggle the timer display on the Engineering console. Asterisk means it's selected for display.  
+## Science
+Toggle the timer display on the Science console. Asterisk means it's selected for display.  
+## Relay*
+Toggle the timer display on the Relay console. Asterisk means it's selected for display.  
+# +Length: 5
   - 1 Minutes
   - 3 Minutes
   - 5 Minutes*
