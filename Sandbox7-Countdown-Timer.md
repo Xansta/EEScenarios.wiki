@@ -1,1 +1,45 @@
-urp
+## +Countdown Timer
+- +Display: GM,R
+  - Helm
+  - Weapons
+  - Engineer
+  - Science
+  - Relay*
+- +Length: 5
+  - 1 Minutes
+  - 3 Minutes
+  - 5 Minutes*
+  - 10 Minutes
+  - 15 Minutes
+  - 20 Minutes
+  - 30 Minutes
+  - 45 Minutes
+- +Purpose: Timer
+  - Timer*
+  - Death
+  - Breakdown
+  - Mission
+  - Departure
+  - Destruction
+  - Discovery
+  - Decompression
+- +Type: time
+  - time*
+  - Percent
+- Start Timer
+- +Add Seconds (this and the following buttons appear after the timer has been started)
+  - Add 1 second
+  - Add 3 seconds
+  - Add 5 seconds
+  - Add 10 seconds
+- +Delete Seconds
+  - Del 1 second
+  - Del 3 seconds
+  - Del 5 seconds
+  - Del 10 seconds
+- +Change Speed
+  - Speed up
+  - Normalize
+  - Slow down
+- Show Current
+- Stop Timer
