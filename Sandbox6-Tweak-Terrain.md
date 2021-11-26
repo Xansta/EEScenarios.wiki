@@ -263,18 +263,31 @@ After setting the end point of the line, the minefield will be created and the m
 ## Center of Circle  
 This button only appears if the Circle shape has been selected. Clicking this button takes you into GM click mode indicated by the text of the button changing to >Center of Circle<. The next click places the minefield with the center at the point where you clicked. Click the button again to exit GM click mode.  
 ## add point  
-This button only appears if shape Cubic interpolation has been selected. 
-  - finalize (appears for shape Cubic)
-  - cancel (appears for shape Cubic)
-- +Move Selected (only appears if object selected)
-  - >Click Move Pos<
-- +Probes
-  - Stop
-  - Resume
-  - Divert
-  - Create
-  - Accelerate
-  - Decelerate
-- +Commerce
-  - Skeletal Off
-  - List of buttons: one for each spawned region. Toggles commerce for the region
+This button only appears if shape Cubic interpolation has been selected. Clicking this button will take you into the GM click mode as indicated by the text of the button changing to >add point<. The next click places a point. These are temporary visual aids for the curved line you plan to make. Keep adding points until you feel your curved line mine field is ready. Click the button again to exit the GM click mode.
+## finalize  
+This button only appears if shape Cubic interpolation has been selected. Clicking this button takes the points you've placed and builds a mine field. This only works if you've added at least 4 points. As you add points, visual points will be placed showing you where the mine field will be created when you click the finalize button. Once you click this button, the visual reference points will go away and the mine field will be created.  
+## cancel  
+This button only appears if shape Cubic interpolation has been selected. Clicking this button will remove all the temporary visual points and the fill-in visual points letting you start over.  
+# +Move Selected  
+This button only appears if you have an object selected. You can click and drag objects around on the GM screen. Sometimes this is not good enough. Sometimes, you want to teleport an object or a group of objects. This button lets you do this.
+
+Once you click this button, you will enter the GM click mode as indicated by the text of the button changing to >Click Move Pos<. The next click you make will teleport the selected object(s) to the place where you click. Click the button again to exit GM click mode.
+# +Probes  
+This button presents you with various options for manipulating probes.
+## Stop  
+This stops the selected probe. It can later resume via the resume button.  
+## Resume  
+This resumes the probe towards it's destination.  
+## Divert  
+This diverts the probe to the location you specify. Clicking this button takes you into GM click mode as indicated by the text of the button changing to >Divert<. Exit the GM click mode by clicking the button again. You can have the probe resume moving to its destination by clicking the Resume button while the probe is selected.
+## Create  
+This button lets you create a probe. Clicking this button puts you in GM click mode as indicated by the button text changing to >Create<. The next click will create a probe at that location. Click the button again to exit GM click mode. The faction of teh probe is set to the faction specified in the Spawn Fleet section. You can change the faction of the probe by selecting it and using the faction widget between the pause button and the custom GM buttons in the upper left.
+## 1.0 Accelerate -> 1.1  
+This button speeds up the probe. When you click this button, the speed of the probe will increase by 10% of the probe's base speed. The text of the button has the following meaning: 1.0 = the current speed, "->" = click the button and the speed will change to the next value and 1.1 is the speed of the probe after the button is clicked.
+## 1.0 Decelerate -> 0.9  
+This button slows down the probe. When you click this button, the speed of the probe will decrease by 10% of the probe's base speed. The text of the button has the following meaning: 1.0 = the current speed, "->" = click the button and the speed will change to the next value and 0.9 is the speed of the probe after the button is clicked.  
+# +Commerce  
+The sandbox has some specialized transports that engage in commerce by traveling to various stations to simulate picking up goods, delivering goods, buying, selling, trading, providing transportation for people, etc. This button provides some control of this commerce.
+## Skeletal Off  
+This button toggles skeletal commerce. Skeletal commerce is the traveling by specialized freighters between stations that are part of the skeletal universe (eg Icarus, Kentar, Lafrina, Teresh and Astron).
+## List of buttons: one for each spawned region. Toggles commerce for the region.  
