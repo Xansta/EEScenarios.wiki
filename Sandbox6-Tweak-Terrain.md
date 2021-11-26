@@ -204,35 +204,66 @@ This lets you identify what the station will trade for one of the goods in its s
 This button opens up the specialized probes configuration for the station.
 ### +Faster Probes  
 These probes are purchased in kits, The player can attach these to normal probes. Each type goes faster then normal probes.
-- Mark 3:0 (current) Add  
-The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only off one kind at a time, so adding a different type removes the other types.  
-- Screamer:0 (current) Add
-- Gogo:0 (current) Add
-### +Warp Jammer Probes
-      - Snag:0 (current) Add
-      - Mire:0 (current) Add
-      - Swamp:0 (current) Add
-### +Sensor Boost Probes
-      - Spectacle:0 (current) Add
-      - Binoc:0 (current) Add
-      - Scope:0 (current) Add
-# +Minefield
-  - +Shape: Arc
+- Mark 3:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Mark 3 is 2x standard probe speed.
+- Screamer:0 Add
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Screamer speed is 4x standard probe speed. 
+- Gogo:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Gogo speed is 3x standard probe speed.  
+### +Warp Jammer Probes  
+These probes drop a warp jammer when they reach their destination. Players attach these probe kits to their standard probes.
+- Snag:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Snag is 2.5x faster than normal probes and drops a warp jammer with a 10 unit range.  
+- Mire:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Mire is 2x faster than normal probes and drops a warp jammer with a 15 unit range.  
+- Swamp:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Swamp is 1.5x faster than normal probes and drops a warp jammer with a 20 unit range.  
+### +Sensor Boost Probes  
+These probes boost long range sensor strength when they are in range of a player ship. Players attach these kits to their standard probes. The maximum effective range is half of the indicated range. 
+- Spectacle:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Spectacle is as fast as a normal probe and boosts sensors by up to 10 units within 30 units of the probe.  
+- Binoc:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Binoc is as fast as a normal probe and boosts sensors by up to 20 units within 40 units of the probe.  
+- Scope:0 Add  
+The 0 in the text indicates the current amount available. There is either an add or a del button. Stations only offer one kind at a time, so adding a different type removes the other types. Scope is as fast as a normal probe and boosts sensors by up to 30 units within 50 units of the probe.  
+# +Minefield  
+This button opens up the buttons to let you place minefields of various shapes.  
+## +Shape: Arc  
+This button lets you choose the shape of the minefield you're creating. THe word at the end of the text on the button indicates the current selection (Arc in this case).
     - Arc*
     - Line
     - Circle
     - Cubic interpolation
-  - +Width: 1
-    - Width 1*
-    - Width 2
-    - Width 3
-  - +Radius: 8 (only appears if circle is the shape)
-    - Radius 8 -> 7
-    - Radius 8 -> 9
-  - Center Point (appears for shape Arc)
-  - Start Point (appears for shape Line)
-  - Center of Circle (appears for shape Circle)
-  - add point (appears for shape Cubic)
+## +Width: 1  
+This button only appears for the Arc, Line and Circle shape options.  
+- Width 1*  
+Set the width of the mine field to one mine.  
+- Width 2  
+Set the width of the mine field to two mines.  
+- Width 3  
+Set the width of the mine field to three mines.  
+## +Radius: 8 
+This button only appears if circle is the selected shape option. Clicking this button brings up the buttons that let you set the radius of the circle in units.  
+- Radius 8 -> 7  
+This button reduces the radius.  
+- Radius 8 -> 9  
+This button increases the radius.  
+## Center Point  
+This button only appears if Arc is the selected shape.  Clicking this button takes you into the GM click mode indicated by the text of the button changing to >Center Point<. The next click sets the center point of the arc to be created. Click the button again to exit the GM click mode.  
+
+After setting the center point of the arc, the button will switch to >Start Arc< so that you can set the position of the start of the arc. The sandbox arc drawing routine always assumes you'll draw your arc in a clockwise direction, so keep that in mind when deciding where to start your arc. Notice that the sandbox places a visual asteroid to mark the center point. This will go away once the arc is complete or you exit the GM click mode by clicking the button again.
+
+After setting the start point of the arc, the button will switch to >End Arc< so that you can set the position of the end of the arc. The sandbox also makes the center point a bigger asteroid and places another visual asteroid at the start of the arc to help you visualize where the arc will be created. The arc will be based on a portion of a circle with the center at the first point and the edge of the circle at the second point. When you place the end arc point, the sandbox will draw the arc and get rid of the reference visual asteroids. You will be placed back in the >Center Point< mode for the next arc of mines you wish to create. If you're done, click the button again to exit GM click mode.  
+## Start Point  
+This button only appears if Line is the selected shape. Clicking this button takes you into GM click mode as indicated by the button changing into >Start Point<. The next click places the start point of the line of mines you are about to create. Click the button again to exit GM click mode.  
+
+After setting the start point, the button text will change to >End Point< so that you can set the position of the end of the line. The sandbox will also place a visual asteroid to mark the start point. This will go away once the mine field is created or you exit the GM click mode by clicking the button again (needs fixing).
+
+After setting the end point of the line, the minefield will be created and the marker asteroids will go away. You will be taken back into the >Start Point< mode for your next line shaped minefield. Click the button again to exit GM click mode.  
+## Center of Circle  
+This button only appears if the Circle shape has been selected. Clicking this button takes you into GM click mode indicated by the text of the button changing to >Center of Circle<. The next click places the minefield with the center at the point where you clicked. Click the button again to exit GM click mode.  
+## add point  
+This button only appears if shape Cubic interpolation has been selected. 
   - finalize (appears for shape Cubic)
   - cancel (appears for shape Cubic)
 - +Move Selected (only appears if object selected)
