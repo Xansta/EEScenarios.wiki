@@ -290,4 +290,4 @@ This button slows down the probe. When you click this button, the speed of the p
 The sandbox has some specialized transports that engage in commerce by traveling to various stations to simulate picking up goods, delivering goods, buying, selling, trading, providing transportation for people, etc. This button provides some control of this commerce.
 ## Skeletal Off  
 This button toggles skeletal commerce. Skeletal commerce is the traveling by specialized freighters between stations that are part of the skeletal universe (eg Icarus, Kentar, Lafrina, Teresh and Astron).
-## List of buttons: one for each spawned region. Toggles commerce for the region.  
+- List of buttons: one for each spawned region. Toggles commerce for the region.  
