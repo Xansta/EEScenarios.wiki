@@ -230,10 +230,10 @@ The 0 in the text indicates the current amount available. There is either an add
 This button opens up the buttons to let you place minefields of various shapes.  
 ## +Shape: Arc  
 This button lets you choose the shape of the minefield you're creating. The word at the end of the text on the button indicates the current selection (Arc in this case).
-    - Arc*
-    - Line
-    - Circle
-    - Cubic interpolation
+- Arc*  
+- Line  
+- Circle  
+- Cubic interpolation  
 ## +Width: 1  
 This button only appears for the Arc, Line and Circle shape options.  
 - Width 1*  
