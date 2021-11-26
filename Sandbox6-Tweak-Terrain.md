@@ -12,7 +12,7 @@ This button toggles the Jump Corridor function between on and off. The button te
 # +Station Manipulation  
 This button brings up various options to change aspects of stations in the sandbox.  
 ## +Station Operations  
-This button lets you select the actions a given can or cannot take.  
+This button lets you select the actions a selected station can or cannot take.  
 ### +Select Station 
 This button only shows up if a station is not already selected.  
 ### Probes On->Off  
