@@ -281,7 +281,7 @@ This resumes the probe towards it's destination.
 ## Divert  
 This diverts the probe to the location you specify. Clicking this button takes you into GM click mode as indicated by the text of the button changing to >Divert<. Exit the GM click mode by clicking the button again. You can have the probe resume moving to its destination by clicking the Resume button while the probe is selected.
 ## Create  
-This button lets you create a probe. Clicking this button puts you in GM click mode as indicated by the button text changing to >Create<. The next click will create a probe at that location. Click the button again to exit GM click mode. The faction of teh probe is set to the faction specified in the Spawn Fleet section. You can change the faction of the probe by selecting it and using the faction widget between the pause button and the custom GM buttons in the upper left.
+This button lets you create a probe. Clicking this button puts you in GM click mode as indicated by the button text changing to >Create<. The next click will create a probe at that location. Click the button again to exit GM click mode. The faction of the probe is set to the faction specified in the Spawn Fleet section. You can change the faction of the probe by selecting it and using the faction widget between the pause button and the custom GM buttons in the upper left.
 ## 1.0 Accelerate -> 1.1  
 This button speeds up the probe. When you click this button, the speed of the probe will increase by 10% of the probe's base speed. The text of the button has the following meaning: 1.0 = the current speed, "->" = click the button and the speed will change to the next value and 1.1 is the speed of the probe after the button is clicked.
 ## 1.0 Decelerate -> 0.9  
