@@ -92,7 +92,13 @@ This excludes ships with jump drives.
   - Nuke  
 The letter representation for this exclusion is N.  
 This excludes ships equipped with nuclear missiles.  
-- selectivity:full
+- selectivity:full  
+This button cycles through three selectivity states: full, less/heavy and more/light. After spawning fleets for a while, I noticed that as the strength number got higher and higher, the composition of the fleet would vary greatly in size since the odds were spread evenly across the possible enemy vessel selection. The selection algorithm picks a ship and compares it with the amount of enemy fleet strength remaining. If the ship selected is higher, pick again until you get something lower than the remaining strength. I wanted to bias the selection towards heavier but fewer ships, so I added some selection pool parameters. The selection pool would consist of X heavy ships at heavy end of the possible ships for the fleet strength. The pool size (X) can be modified. In other circumstances, I wanted to bias the selection towards the light end of the selection pool. In this case, the resulting fleet would consist of lighter but more ships than average. For the biased options, there are buttons provided to change the size of the selection pool:
+- Increase Pool: 5  
+Use this button to increase the size of the pool by 1. The number on the button represents the size of the selection pool.  
+- Decrease Pool: 5  
+Use this button to decrease the size of the pool by 1. The number on the button represents the size of the selection pool.  
+
 ### +Inner Ring
 #### +Platforms: 3
         - v from 3 to 2
