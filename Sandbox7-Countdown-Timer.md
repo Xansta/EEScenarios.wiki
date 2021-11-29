@@ -18,16 +18,18 @@ Toggle the timer display on the Engineering console. Asterisk means it's selecte
 Toggle the timer display on the Science console. Asterisk means it's selected for display.  
 ## Relay*
 Toggle the timer display on the Relay console. Asterisk means it's selected for display.  
-# +Length: 5
-  - 1 Minutes
-  - 3 Minutes
-  - 5 Minutes*
-  - 10 Minutes
-  - 15 Minutes
-  - 20 Minutes
-  - 30 Minutes
-  - 45 Minutes
-- +Purpose: Timer
+# +Length: 5  
+Set the length of the timer. The number at the end of the button text indicates the current length selected. An asterisk on the button text of the buttons presented indicates the currently selected length.  
+## 1 Minutes  
+## 3 Minutes  
+## 5 Minutes*  
+## 10 Minutes  
+## 15 Minutes  
+## 20 Minutes  
+## 30 Minutes  
+## 45 Minutes  
+# +Purpose: Timer  
+This button lets you identify the purpose of the timer.
   - Timer*
   - Death
   - Breakdown
