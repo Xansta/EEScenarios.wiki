@@ -1,0 +1,63 @@
+## +Custom
+- +Debug
+- +Snippet
+  - +callsign cycle
+    - setup
+    - drone
+    - fighter
+    - beam
+    - missile
+    - chaser
+    - adder
+  - Expire Selected
+  - +Science DB
+    - Traverse
+    - Dump
+  - +Tractor Sound
+    - 0.2 Power ^ -> 1.2
+    - 0.2 Power ^ -> 0.3
+    - 0.2 Power V -> -0.8
+    - 0.2 Power V -> 0.1
+    - EMP Explosion*
+    - Shield Down
+    - Explosion
+    - Engine Fighter
+    - Shield Up
+    - Laser Fire
+    - R Launch
+    - Missile Launch
+    - Button
+    - Nuke Explosion
+    - Engine
+    - Laser
+    - HVLI Fire
+- +One-Offs
+  - +MMOTM
+    - ghost setup
+    - boss battle
+  - +Starry
+    - +Christmas
+      - xmas artifact
+      - carol
+      - spawn
+      - !elf rename
+      - !sleigh rename
+    - +Kraylor
+      - O6 Research Base
+      - W22 Auto dfnd base
+      - V22 Rift Base
+      - O3 Hide@Speculator
+      - E45 Teresh Base
+    - wj around rigil
+    - sale Buoy
+    - mines in monocle orbit
+- +Gateway/Rifts
+  - subspace rift
+  - Colored Subspace Rift
+  - gateway rift
+  - set gateway exit
+  - pending gateway defences
+- Object Counts
+- 4k mine ring
+- contact gm
+- ***DANGER*** run desc
