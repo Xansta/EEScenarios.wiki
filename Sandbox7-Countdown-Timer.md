@@ -46,21 +46,25 @@ The timer will count down with minutes and seconds to the end of the designated 
 ## Percent  
 The timer will count down from 100% to 0% for the duration of the designated length.  
 # Start Timer  
-This button starts the timer
-- +Add Seconds  
-This button and the following buttons appear after the timer has been started. This button brings up buttons to let you add seconds to the timer.
-  - Add 1 second
-  - Add 3 seconds
-  - Add 5 seconds
-  - Add 10 seconds
-- +Delete Seconds
-  - Del 1 second
-  - Del 3 seconds
-  - Del 5 seconds
-  - Del 10 seconds
-- +Change Speed
-  - Speed up
-  - Normalize
-  - Slow down
-- Show Current
-- Stop Timer
+This button starts the timer.  
+## +Add Seconds  
+This button and the following buttons appear after the timer has been started. This button brings up buttons to let you add seconds to the timer.  
+- Add 1 second  
+- Add 3 seconds  
+- Add 5 seconds  
+- Add 10 seconds  
+## +Delete Seconds  
+This button brings up buttons to let you delete seconds from the timer.  
+- Del 1 second  
+- Del 3 seconds  
+- Del 5 seconds  
+- Del 10 seconds  
+## +Change Speed  
+This buttons lets you change how fast the timer runs
+- Speed up  
+- Normalize  
+- Slow down  
+## Show Current  
+This button shows you the current timer value in a GM message
+## Stop Timer  
+This button stops the timer
