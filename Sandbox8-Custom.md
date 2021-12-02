@@ -1,4 +1,4 @@
-[[images/Custom.png]]
+[[images/Custom.png]]  
 These buttons serve particular mission needs. If they graduate to general use, they'll be moved to an appropriate place among the remaining button structure.  
 # +Debug  
 This brings up some debug buttons
