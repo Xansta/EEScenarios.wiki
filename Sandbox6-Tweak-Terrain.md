@@ -291,3 +291,20 @@ The sandbox has some specialized transports that engage in commerce by traveling
 ## Skeletal Off  
 This button toggles skeletal commerce. Skeletal commerce is the traveling by specialized freighters between stations that are part of the skeletal universe (eg Icarus, Kentar, Lafrina, Teresh and Astron).
 - List of buttons: one for each spawned region. Toggles commerce for the region.  
+# +Explosion  
+This button brings up the options for configuring and placing explosions in the session.  
+## +Max Damage  
+- Degradation: Linear  
+This button toggles between linear degradation of damage and no degradation of damage. With linear degradation, the damage is lesser the further away from the center of the explosion you get. No degradation means the damage is the same inside the entire radius of the explosion.  
+- List of buttons allowing the change of the maximum damage  
+The asterisk indicates the current choice
+## +Effect Size  
+This button brings up buttons to change the visible size of the explosion on the screen. For reference, one unit = 1000.
+## +Range  
+This button brings up buttons to change the range of the explosion. For reference, one unit = 1000.
+## Type: Normal  
+This button toggles between a normal explosion and an electric explosion. An electric explosion only impacts shields (like an EMP explosion).  
+## Explode Object  
+This button destroys the currently selected object and creates an explosion as configured.  
+## Place Explosion  
+This button takes you into GM click mode. The button text changes to >Place Explosion< to indicate you are in GM click mode. The next click creates an explosion as configured. To exit GM click mode, click the button again.
