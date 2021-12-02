@@ -748,7 +748,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
 - Make retrievable
 - Make unretrievable
 - Explode Sel Artifact
-## +Tweak Terrain
+## [[ +Tweak Terrain | Sandbox6 Tweak Terrain ]]
 - +Update Editor
   - +Edit Selected
   - --object edit--
@@ -881,7 +881,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
 - +Commerce
   - Skeletal Off
   - List of buttons: one for each spawned region. Toggles commerce for the region
-## +Countdown Timer
+## [[ +Countdown Timer | Sandbox7 Countdown Timer ]]
 - +Display: GM,R
   - Helm
   - Weapons
@@ -926,7 +926,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
   - Slow down
 - Show Current
 - Stop Timer
-## +Custom
+## [[ +Custom | Sandbox8 Custom ]]  
 - +Debug
 - +Snippet
   - +callsign cycle
