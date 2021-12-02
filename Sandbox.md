@@ -989,7 +989,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
 - 4k mine ring
 - contact gm
 - ***DANGER*** run desc
-## +End Session
+## [[ +End Session | Sandbox9 End Session ]]
 - +Region Report
   - List of buttons: one for each region spawned
 - +Faction Victory
