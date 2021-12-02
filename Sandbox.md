@@ -881,6 +881,29 @@ Buttons with an asterisk at the end of the label indicate a selected option.
 - +Commerce
   - Skeletal Off
   - List of buttons: one for each spawned region. Toggles commerce for the region
+- +Explosion  
+  - +Max Damage
+    - Degradation: Linear
+    - Damage: 30
+    - Damage: 40
+    - Damage: 50*
+    - Damage: 60
+    - Damage: 70
+  - +Effect Size
+    - Size: 30
+    - Size: 40
+    - Size: 50*
+    - Size: 60
+    - Size: 70
+  - +Range
+    - Range: 500
+    - Range: 750
+    - Range: 1000
+    - Range: 1250
+    - Range: 1500
+  - Type: Normal
+  - Explode Object
+  - Place Explosion
 ## [[ +Countdown Timer | Sandbox7 Countdown Timer ]]
 - +Display: GM,R
   - Helm
