@@ -1,7 +1,7 @@
 [[images/Custom.png]]  
 These buttons serve particular mission needs. If they graduate to general use, they'll be moved to an appropriate place among the remaining button structure.  
 # +Debug  
-This brings up some debug buttons
+This brings up some debug buttons (none at the moment).  
 # +Snippet  
 Some buttons that defy categorization or don't have a good place elsewhere.  
 ## +callsign cycle  
