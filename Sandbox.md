@@ -78,7 +78,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
       - shields regen
       - bleed energy
       - restore energy
-    - +Relay
+    - [[ +Relay | Sandbox1 Initial Set Up#relay ]]
       - +Cargo
         - +Remove Cargo (requires that you select a player ship)
           - List of buttons: one for each cargo type on board the selected player ship
@@ -95,7 +95,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
           - Del ten rep 50 (current rep)
       - +Waypoint
           - Add Waypoint (uses GM click mode)
-    - +Player Message
+    - [[ +Player Message | Sandbox1 Initial Set Up#player-message ]]
       - +Console Message
         - +Select Msg Obj (select object and put message in unscanned description field, recommend using an asteroid)
         - +Change Msg Obj
@@ -142,7 +142,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - +Sensors
       - 1.0 (current) LRS ^ -> 1.1 (result after click)
       - 1.0 (current) LRS V -> 0.9 (result after click)
-  - +Spawn
+  - [[ +Spawn | Sandbox1 Initial Set Up#spawn ]]
     - Ship Button Info (explains label on ship buttons)
     - --Active Ships-- (clicking swaps to scrapped ships list)
     - List of buttons: one for each active custom player ship
@@ -155,11 +155,11 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - To Kentar
     - To Lafrina
     - To Astron
-- +Wormholes
+- [[ +Wormholes | Sandbox1 Initial Set Up#wormholes ]]  
   - +Icarus to default
     - Default*
     - Kentar
-- +Zones
+- [[ +Zones | Sandbox1 Initial Set Up#zones ]]
   - +Add Zone
     - +Red
       - List of buttons: one for each available color
@@ -179,7 +179,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
   - +Delete Zone (if a zone is present)
     - zone identifying label (click to delete identified zone)
     - Select Next Zone (click to select next zone in list for deletion)
-- +Warn (Y/N) (Ship/NoShip) (0/5/10/20/30U) (D)
+- [[ +Warn (Y/N) (Ship/NoShip) (0/5/10/20/30U) (D) | Sandbox1 Initial Set Up#warn-y-ship-30u-d ]]
   - Warning On*
   - Warning Off
   - Ship Type On*
