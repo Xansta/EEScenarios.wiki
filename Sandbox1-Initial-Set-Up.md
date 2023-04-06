@@ -115,6 +115,14 @@ This button requires that you select a player ship. Earlier version of Empty Eps
 #### +Waypoint
 This feature allows the GM to add a waypoint to a player's Relay/Helm/Science screen. Useful for storytelling when a character must give specific directions.
 - Add Waypoint (uses GM click mode)
+#### +Specialty Probes  
+Add specialized probes to the player ship. Sometimes the probe button gets stuck for a player ship where they cannot change the probe type. There's a refresh probe button to attempt to fix that problem under each of the probe types.
+##### +Fast Probes  
+These probes move faster than the standard probes. From slowest to fastest: Mark 3, Gogo, Screamer
+##### +Sensor Boost Probes  
+These probes boost sensors based on the proximity of the probe to the player ship. From smallest boost to largest: Spectacle, Binoc, Scope
+##### +Warp Jammer Probes  
+These probes drop a warp jammer at their destination. From smallest warp jammer field to largest: Snag, Mire, Swamp
 ### +Player Message
 The built in messaging system where you select a player ship then click the Hail ship button works well to initiate conversations with the Relay officer. The GM identifies them self as a station, ship, or anything else desired, then sends text messages to the Relay officer. The intercept all comms button also takes the player and the GM to this two way text messaging format. These buttons allow the GM access to the other messaging facilities normally only available via Lua script. The sandbox employs some work-around solutions to inject dynamic text into these methods.
 #### +Console Message
