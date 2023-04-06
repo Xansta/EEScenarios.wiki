@@ -43,6 +43,7 @@ Buttons with an asterisk at the end of the label indicate a selected option.
     - Add Wormhole Tour
     - Tknolg Base
   - +Dynamic
+    - Moveable Terrain
 - [[ +Player Ships (number of player ships) | Sandbox1 Initial Set Up#player-ships-0 ]]
   - [[ +Tweak Player | Sandbox1 Initial Set Up#tweak-player ]]
     - [[ +Engineering | Sandbox1 Initial Set Up#engineering ]]
