@@ -221,13 +221,35 @@ Clicking this button swaps to the scrapped ships list. This button appears at th
 Clicking this button swaps to active ships list. This button appears at the top and at the bottom of the ship list.  
 - List of buttons: one for each scrapped player ship.  
 ## +Filtered Spawn  
-Reduced selection of player ships based on filter criteria. This helps pick a ship where you have a scenario that requires a player ship with particular capabilities. Not all player ships have all enhancements. The filters help simplify the selection process.
+Reduced selection of player ships based on filter criteria. This helps pick a ship where you have a scenario that requires a player ship with particular capabilities. Not all player ships have all enhancements. The filters help simplify the selection process. Each filter button cycles you through the filter options available.
 - No FTL Filter  
-This cycles you through the following filters:
   - Warp (only ships with warp drive will be listed)  
   - Jump (only ships with jump drive will be listed)  
   - Jump & Warp (only ships with both jump and warp drive will be listed)  
   - No FTL Filter (default: no filtering based on faster than light [FTL] drive  
+- No Tractor Filter  
+  - Tractor (only ships with a tractor beam will be listed)  
+  - No Tractor (only ships without a tractor beam will be listed)  
+  - No Tractor Filter (default: no filtering based on tractor beam)  
+- No Mining Filter  
+  - Mining (only ships that have a mining beam will be listed)  
+  - No Mining (only ships that have no mining beam will be listed)  
+  - No Mining Filter (default: no filtering based on mining)  
+- No EPJAM Filter  
+  - EPJAM (only ships with EPJAM capability will be listed)  
+  - M or L EPJAM (only ships with medium or large sized EPJAM capability will be listed)  
+  - L EPJAM (only ships with large sized EPJAM capability will be listed)  
+  - No EPJAM (only ships without EPJAM capability will be listed)  
+  - No EPJAM Filter (default: no filtering based on EPJAM)  
+- No Patrol Probe Filter  
+  - Patrol Probe (only ships with patrol probe capability will be listed)  
+  - No Patrol Probe (only ships without patrol probe capability will be listed)  
+  - No Patrol Probe Filter (default: no filtering based on patrol probe)  
+- No ProxScan Filter  
+ProxScan is short for automated simple scan of ships within proximity. Proximity varies.  
+  - ProxScan (only ships with proximity scan will be listed)  
+  - No ProxScan (only ships without proximity scan will be listed)  
+  - No ProxScan Filter (default: no filtering based on proximity scan)
 ## +Teleport Players  
 This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative)
 - To Icarus
