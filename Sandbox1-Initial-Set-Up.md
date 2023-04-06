@@ -28,6 +28,10 @@ The Kentar whirlpool toggle was added to give the GM the ability to remove it. I
 These wormholes take the users through four very distant points around the map. They're supposed to be transitory in the story line, so the toggle button was added.  
   - Tknolg Base  
 T'k'nol'gut is a recurring alien character. He's been an outlaw, nuisance and savior. This buttons lets you place his research facility wherever the GM desires.  
+## +Dynamic  
+This will be where several different pre-built terrain areas will be available for placing. Right now, there's only one.
+### Moveable Terrain  
+This is a 2x2 region with Kraylor emplacements
 # +Player Ships 0  
 The number at the end of this button is the number of active player ships spawned.  
 ## +Tweak Player  
