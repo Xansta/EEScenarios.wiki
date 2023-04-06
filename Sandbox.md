@@ -4,9 +4,6 @@ Once you've put scenario_09_sandbox.lua in the scripts folder of your Empty Epsi
 
 ![Main](https://user-images.githubusercontent.com/35241832/230472371-35d1bb28-64ef-4090-938f-629e6ce99133.png)
 
-[[images/Main.png]]
-
-
 The sandbox uses the following convention for button labels: 
 * If the first character is a plus sign ("+"), then the button brings up another set of buttons.
 * If the first character is a minus sign ("-"), then the button takes you back to a previous set of buttons.
