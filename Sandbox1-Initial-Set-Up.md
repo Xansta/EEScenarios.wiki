@@ -200,6 +200,10 @@ Older versions of Empty Epsilon introduced player ship adjustable long range rad
 Click this button to increase the radar range by 10%. The "1.0" represents the current range (1 = 100% of normal), the "LRS" represents "Long Range Sensors," the "^" means "raise," the "->" means "clicking this button will take you to the following value," and "1.1" represents the long range sensor value after the button is clicked.  
 - 1.0 LRS V -> 0.9  
 Click this button to decrease the radar range by 10%. The "1.0" represents the current range (1 = 100% of normal), the "LRS" represents "Long Range Sensors," the "V" means "lower," the "->" means "clicking this button will take you to the following value," and "0.9" represents the long range sensor value after the button is clicked.  
+### +Helm  
+Tweaks for the helm officer. The only one right now is setting the base warp speed for a player ship.
+- Warp (current speed)+50=(faster speed after click)
+- Warp (current speed)-50=(slower speed after click)
 ## +Spawn
 Spawn a custom player ship. This button provides the GM with options for spawning the various custom player ships in the sandbox. You'll notice the player ships are grouped into active ships and scrapped ships. These lists frequently change as players destroy the ships they are deployed on. Feel free to choose from either list. In general, the ships are designed to be slightly weaker than the stock Empty Epsilon ships. They are also designed to have something different about them compared to the stock player ships.
 - Ship Button Info 
