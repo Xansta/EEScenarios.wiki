@@ -220,6 +220,14 @@ Clicking this button swaps to the scrapped ships list. This button appears at th
 - --Scrapped Ships--  
 Clicking this button swaps to active ships list. This button appears at the top and at the bottom of the ship list.  
 - List of buttons: one for each scrapped player ship.  
+## +Filtered Spawn  
+Reduced selection of player ships based on filter criteria. This helps pick a ship where you have a scenario that requires a player ship with particular capabilities. Not all player ships have all enhancements. The filters help simplify the selection process.
+- No FTL Filter
+This cycles you through the following filters:
+  - Warp (only ships with warp drive will be listed)  
+  - Jump (only ships with jump drive will be listed)  
+  - Jump & Warp (only ships with both jump and warp drive will be listed)  
+  - No FTL Filter (default: no filtering based on faster than light [FTL] drive  
 ## +Teleport Players  
 This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative)
 - To Icarus
