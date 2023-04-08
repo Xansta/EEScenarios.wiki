@@ -249,7 +249,21 @@ Reduced selection of player ships based on filter criteria. This helps pick a sh
 ProxScan is short for automated simple scan of ships within proximity. Proximity varies.  
   - ProxScan (only ships with proximity scan will be listed)  
   - No ProxScan (only ships without proximity scan will be listed)  
-  - No ProxScan Filter (default: no filtering based on proximity scan)
+  - No ProxScan Filter (default: no filtering based on proximity scan)  
+- +NRF NCF NSF NPF NLF  
+Instead of cycling through possible filters, this brings up numeric filters. Each numeric filter has a cutoff value that may be customized. The filter can be for ships with a value higher than or lower than the cutoff value. The default in all cases is for no filtering to occur. The button shows the filter values.  
+  - Relative Strength  
+    - NRF: No relative strength filter  
+    - R>25: List ships with a relative strength greater than a cutoff value of 25  
+    - R<25: List ships with a relative strength less than a cutoff value of 25  
+  - Cargo carrying capacity  
+    - NCF: No cargo carrying capacity filter  
+    - C>6: List ships with a cargo carrying capacity greater than a cutoff value of 6  
+    - C<6: List ships with a cargo carrying capacity less than a cutoff value of 6  
+  - Long range sensor radar range on Science console  
+    - NSF: No long range sensor radar range filter  
+    - S>30: List ships with a long range sensor radar range greater than a cutoff value of 30 units  
+    - S<30: List ships with a long range sensor radar range less than a cutoff value of 30 units  
 ## +Teleport Players  
 This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative)
 - To Icarus
