@@ -264,6 +264,14 @@ Instead of cycling through possible filters, this brings up numeric filters. Eac
     - NSF: No long range sensor radar range filter  
     - S>30: List ships with a long range sensor radar range greater than a cutoff value of 30 units  
     - S<30: List ships with a long range sensor radar range less than a cutoff value of 30 units  
+  - Sensor probe capacity  
+    - NPF: No sensor probe capacity filter  
+    - P>8: List ships with a probe capacity greater than a cutoff value of 8  
+    - P<8: List ships with a probe capacity less than a cutoff value of 8
+  - Life pod carrying capacity filter  
+    - NLF: No life pod carrying capacity filter  
+    - L>3: List ships with a life pod carrying capacity greater than a cutoff value of 3  
+    - L<3: List ships with a life pod carrying capacity less than a cutoff value of 3
 ## +Teleport Players  
 This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative)
 - To Icarus
