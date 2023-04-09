@@ -2,8 +2,8 @@
 Much of the flexibility of the sandbox is in this section. This section also reflects different philosophical approaches to providing challenges to the players through the creation of enemy ships.
 
 First, be aware of the built in GM screen ability to spawn enemy ships via the Create... button. All the stock ships can be created this way. The +Spawn a ship button is designed to be used in a similar fashion, listing the ships custom made for the Sandbox. The +Spawn Fleet button is set up to provide a variety of groups of ships for the players with random elements combined with various configurable parameters.
-# +Spawn Fleet  
-[[images/SpawnFleet.png]]  
+# +Spawn Fleet   
+![Screen Shot 2023-04-09 at 4 53 26 PM](https://user-images.githubusercontent.com/35241832/230798313-d6c6842f-56e3-45ab-96ae-41fd437ba287.png)
 Generally, a fleet is multiple ships. However, the random nature combined with the configurable parameters can easily make a fleet consist of one ship. Right now, the fleets are largely randomly generated with this section controlling the parameters around what gets generated. I have not set up predefined sets of fleets. I may go back and do that, but I like the variability of randomly created fleets. 
 ## +Exuari
 This button set the faction of the fleet. It is also used to set the faction of the ship spawned under the +Spawn a ship button. You can also spawn friendly fleets by setting the faction appropriately here. The text of the button indicates the faction selected.  
