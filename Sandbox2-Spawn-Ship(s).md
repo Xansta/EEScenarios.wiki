@@ -9,7 +9,7 @@ Generally, a fleet is multiple ships. However, the random nature combined with t
 This button set the faction of the fleet. It is also used to set the faction of the ship spawned under the +Spawn a ship button. You can also spawn friendly fleets by setting the faction appropriately here. The text of the button indicates the faction selected. Some factions that are not part of the basic EE game were added as part of a mirror universe session.  
 - List of buttons: one for each faction, asterisk indicates selected faction.  
 ## +1 player strength: 19*
-The text on this button has the following meaning: 1 = the current strength ratio, 19 = the calculated relative fleet value (total player ship strength multiplied by the strength ratio) and the asterisk indicates that the system will use this relative strength rather than a fixed strength when constructing the fleet. Basing the strength of the enemy fleet on the strength of the deployed player ships simplifies the task of presenting a balanced challenge for the players.
+The text on this button has the following meaning: 1 = the current strength ratio, 19 = the calculated relative fleet value (total player ship strength multiplied by the strength ratio). Basing the strength of the enemy fleet on the strength of the deployed player ships simplifies the task of presenting a balanced challenge for the players.
 
 Additional relative strength examples: If 3 were the ratio value selected, the calculated strength value would be 57 (3 * 19 = 57 in this example). If the total player strength were 40 and the ratio selected was 1/2, then the calculated strength value would be 20 (1/2 * 40 = 20).  
 - 1/4  
@@ -19,8 +19,10 @@ Additional relative strength examples: If 3 were the ratio value selected, the c
 - 3  
 - 5  
 - 8  
+
+Clicking this button allows you to choose between relative strength, fixed strength and prebuilt formation flying fleets. The buttons under these choices change to reflect the options available. When you first click this button, you see the option to switch to fixed strength fleet, switch to prebuilt formation fleet then three buttons that allow you to change the relative strength ratio. THe ratio buttons have an asterisk showing the current selected ratio. The default starting ratio is 1.
 ## +Set Fixed Strength  
-This button lets the GM determine the numerical strength of the enemy fleet rather than using a relative strength. If this option has been selected, the numerical value will appear as part of the button text along with an asterisk. Clicking this button lets you raise or lower the fixed strength by 50.  
+This button lets the GM determine the numerical strength of the enemy fleet rather than using a relative strength. If this option has been selected, the numerical value will appear as part of the button text along with an asterisk. Clicking this button allows to switch to relative strength, switch to prebuilt formation fleets or lets you raise or lower the fixed strength by 50.  
 - 250 - 50 = 200  
 The text on this button has the following meaning: 250 = the current fixed strength value, "-" = minus, 50 = the decrement value, "=" = "after clicking and applying the math, the fixed strength value will be the following value" and 200 is the value after the click.  
 - 250 (current) + 50 (increment) = 300 (result after click)
@@ -28,7 +30,7 @@ The text on this button has the following meaning: 250 = the current fixed stren
 ## +Random-U  
 This button brings you to the grouping, filtering and strength biasing options. The text on the button has the following meaning: Random = the selected group of enemy vessel types (random meaning all types) and "U" = the Unusual filter exclusion is in place. There is currently no indication of bias in the button label text, but that may be added soon (F = Full, L = Light, H = Heavy)
 ### +Group Random  
-This button lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox. The strength values are subjective. There's no calculation made to determine the player strength or the strength of the ship template vessel.
+This button applies to relative and fixed strength fleets. It lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox. The strength values are subjective. There's no calculation made to determine the player strength or the strength of the ship template vessel.
 |Template|Str.|Adder|Missiler|Beamer|Frigate|Chaser|Fighter|Drone|SRS|
 |---|---|---|---|---|---|---|---|---|---|
 |Gnat|2|FALSE|FALSE|TRUE|FALSE|FALSE|TRUE|TRUE|4500|
@@ -178,7 +180,7 @@ Set the chance of change to 10.
 - Set to 30  
 Set the chance of change to 30.  
 ## +Stand Ground  
-This button lets you set the default orders for the spawned fleet. Allow me to remind you of the capabilities built in to the GM screen for giving orders. First, select the ship or ships you wish to order around. Then you can use the buttons to order them to be idle, go roaming, stand their ground or defend their current location. There are a number of mouse click orders also available:  
+This button applies to relative and fixed strength fleets. It lets you set the default orders for the spawned fleet. Allow me to remind you of the capabilities built in to the GM screen for giving orders. First, select the ship or ships you wish to order around. Then you can use the buttons to order them to be idle, go roaming, stand their ground or defend their current location. There are a number of mouse click orders also available:  
 Right click empty space = fly towards that point, attacking any enemies discovered along the way, defend the point upon arrival.    
 Right click friendly station = dock with station.  
 Right click friendly vessel = defend that vessel.  
