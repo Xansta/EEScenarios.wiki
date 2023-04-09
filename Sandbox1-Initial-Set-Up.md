@@ -271,9 +271,11 @@ Instead of cycling through possible filters, this brings up numeric filters. Eac
   - Life pod carrying capacity filter  
     - NLF: No life pod carrying capacity filter  
     - L>3: List ships with a life pod carrying capacity greater than a cutoff value of 3  
-    - L<3: List ships with a life pod carrying capacity less than a cutoff value of 3
+    - L<3: List ships with a life pod carrying capacity less than a cutoff value of 3  
+- List 0 matches  
+This is where you actually list the player ships that match. No filters gives you zero matches rather than listing every ship which you can get without filters in the scrapped and available ship lists. The zero changes to match how many ships match the filter criteria. It's easy to filter your way to zero ships. If you do this, you'll be taken back to the available and scrapped lists.
 ## +Teleport Players  
-This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative)
+This set of buttons let you instantly put the players at the start point of the region identified in the button. Reasons: you might have put them in the wrong place to start with, they're spread out all over the place and you need to bring them back together (you'll have to justify that in the story somehow - be creative). Note: This does not create the nearby regional territory. You'll have to do that yourself: Initial Set Up > Start Region > Terrain  
 - To Icarus
 - To Kentar
 - To Lafrina
