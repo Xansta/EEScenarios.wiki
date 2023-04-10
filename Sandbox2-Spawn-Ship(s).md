@@ -291,7 +291,11 @@ Acute angle, one ship per arm.
 - \|  
 One arm at zero degrees, one at 180 degrees.  
 - \|4  
-Two ships per arm.
+Two ships per arm.  
+#### +M  
+The M shape has two followers leading at an angle and two more at 90 degrees on each side. 
+![Screen Shot 2023-04-10 at 10 00 59 AM](https://user-images.githubusercontent.com/35241832/230928251-efa6b655-d984-443c-aa91-611ab605ee76.png)  
+
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
