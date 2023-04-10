@@ -252,36 +252,46 @@ This button appears by itself when selected between the three fleet spawn method
 Empty Epsilon has a feature that allows ships to fly in formation. One ship is the leader and one or more ships are given the order to fly in formation. The followers will stay in formation until they detect an enemy at which point they will break formation to attack. This option is called prebuilt because I limit the leaders and the followers based on experimentation. Ships with warp or jump drive make poor leaders because the followers cannot maintain formation. Similarly, lead ships with faster impulse speeds than the followers don't work well either. I put this option in because it simply looks cool to have ships fly in formation.  
 ### +Shape  
 This button lets you select the formation shape. They are described as letters on the page where the ships are flying to the top of the page. You get several general shape categories to choose from. Once a shape is selected, the +Shape button text is modified to show the shape selected as well as the strength value of the fleet. A default lead ship and followers are determined. They can be changed using the +Composition button. 
+
+The shapes angle at 60 degrees unless "ac" appears in the name. In that case (acute angle), the shape angles at 30 degrees. Numbers that appear in the shape name indicate the number of followers in the shape.
 #### +V  
 In this shape category, the leader is at the point of the V and the followers precede the leader along the arms.  
 - V  
-The default V shape has the arms at 60 degrees from the point. Each arm consists of one ship.  
+Each arm consists of one ship.  
 - V4  
 The V4 shape has 4 ships in the arms, two on each side.  
 - Vac  
-"ac" = acute angle: the arms are at 30 degrees instead of 60. One ship per arm.  
+One ship per arm.  
 - Vac4  
-"ac" = acute angle: the arms are at 30 degrees instead of 60. Two ships per arm.  
+Two ships per arm.  
 #### +A  
 In this shape category, the leader is at the point of the A and the followers trail behind along the arms. There are no ships at the cross bar.  
 - A  
-The default A shape has the arms at 60 degrees from the point. Each arm consists of one ship.  
+Each arm consists of one ship.  
 - A4  
 The A4 shape has 4 ships in the arms, two on each arm.  
 - Aac  
-"ac" = acute angle: the arms are at 30 degrees instead of 60. One ship per arm.  
+One ship per arm.  
 - Aac4  
-"ac" = acute angle: the arms are at 30 degrees instead of 60. Two ships per arm.  
+Two ships per arm.  
 #### +Line  
 In this shape category the ships are in a line. It could be two kinds of diagonal, horizontal or vertical. The leader is in the middle. This formation is particularly difficult to maintain, so don't be surprised if the line is bent.  
 - /  
-The right arm leads, the left arm trails, both at 60 degrees. One ship per arm.  
+The right arm leads, the left arm trails. One ship per arm.  
 - /ac  
-"ac" = acute angle: the arms are 30 degrees instead of 60.  
+Acute angle, one ship per arm.  
 - \-  
 Each ship is 90 degrees from the lead. One ship in each arm. 
 - -4  
-Each ship is 90 degrees from the lead. Two ships in each arm.  
+Two ships in each arm.  
+- \\  
+The left arm leads, the right arm trails. One ship per arm.  
+- \\ac  
+Acute angle, one ship per arm.  
+- \|  
+One arm at zero degrees, one at 180 degrees.  
+- \|4  
+Two ships per arm.
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
