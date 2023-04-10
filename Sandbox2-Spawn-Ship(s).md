@@ -28,9 +28,9 @@ The text on this button has the following meaning: 250 = the current fixed stren
 - 250 (current) + 50 (increment) = 300 (result after click)
 The text on this button has the following meaning: 250 = the current fixed strength value, "+" = plus, 50 = the increment value, "=" = "after clicking and applying the math, the fixed strength value will be the following value" and 300 is the value after the click.  
 ## +Random-U  
-This button brings you to the grouping, filtering and strength biasing options. The text on the button has the following meaning: Random = the selected group of enemy vessel types (random meaning all types) and "U" = the Unusual filter exclusion is in place. There is currently no indication of bias in the button label text, but that may be added soon (F = Full, L = Light, H = Heavy)
+This button is available for relative and fixed strength options. It brings you to the grouping, filtering and strength biasing options. The text on the button has the following meaning: Random = the selected group of enemy vessel types (random meaning all types) and "U" = the Unusual filter exclusion is in place. There is currently no indication of bias in the button label text, but that may be added soon (F = Full, L = Light, H = Heavy)
 ### +Group Random  
-This button applies to relative and fixed strength fleets. It lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox. The strength values are subjective. There's no calculation made to determine the player strength or the strength of the ship template vessel.
+This button lets you determine the selection group for the fleet. The second word in the button text identifies the group currently selected. There is overlap between the groups. In the table below, Str. is the relative strength, SRS = Short Range Sensor range, unusual ships are not included. If you want more information, see the ship_template table in the sandbox. The strength values are subjective. There's no calculation made to determine the player strength or the strength of the ship template vessel.
 |Template|Str.|Adder|Missiler|Beamer|Frigate|Chaser|Fighter|Drone|SRS|
 |---|---|---|---|---|---|---|---|---|---|
 |Gnat|2|FALSE|FALSE|TRUE|FALSE|FALSE|TRUE|TRUE|4500|
@@ -194,7 +194,7 @@ Do nothing.
 - Stand Ground*  
 Shoot any enemy that approaches, but stay immobile.  
 ## +At Click  
-This button lets you, the GM, choose how to determine the spawn location of the fleet. When the sandbox was first written, there was no way to access a click point in Lua. Consequently, there were several creative ways added to the sandbox to allow you to specify the spawn point for the fleet. Once the `onGMClick()` function was added, these creative methods became largely superfluous. I have not removed them yet, but they are candidates for removal (except maybe for Ambush).
+This button is available for the relative and fixed strength options. It lets you, the GM, choose how to determine the spawn location of the fleet. When the sandbox was first written, there was no way to access a click point in Lua. Consequently, there were several creative ways added to the sandbox to allow you to specify the spawn point for the fleet. Once the `onGMClick()` function was added, these creative methods became largely superfluous. I have not removed them yet, but they are candidates for removal (except maybe for Ambush).
 - At Selection  
 Selecting this spawn location method will spawn the fleet at the point where you the GM have selected something. Useful to simulate defensive fleets around stations.  
 - Sensor Edge  
@@ -244,7 +244,7 @@ This button lets you set the fleet in a circle around the player ship. The numbe
 - At Click*  
 This is the recommended default, now that we can access the click in the sandbox.  
 ## Spawn  
-This is the last step in spawning your fleet. If you have configured the spawn position method to be at the next click, then when you click the Spawn button, it will change to >Spawn< indicating you are in the GM click mode and the next place you click will be where the fleet spawns. Don't forget to exit this mode by clicking the button again or you may accidentally end up with an extra fleet.  
+This button is part of the relative and fixed strength options. It's the last step in spawning your fleet. If you have configured the spawn position method to be at the next click, then when you click the Spawn button, it will change to >Spawn< indicating you are in the GM click mode and the next place you click will be where the fleet spawns. Don't forget to exit this mode by clicking the button again or you may accidentally end up with an extra fleet.  
 
 If you chose some other method to position your fleet, then the fleet will spawn at the location configured when you click the Spawn button.  
 # +Spawn a Ship  
