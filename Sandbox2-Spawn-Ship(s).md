@@ -247,6 +247,41 @@ This is the recommended default, now that we can access the click in the sandbox
 This button is part of the relative and fixed strength options. It's the last step in spawning your fleet. If you have configured the spawn position method to be at the next click, then when you click the Spawn button, it will change to >Spawn< indicating you are in the GM click mode and the next place you click will be where the fleet spawns. Don't forget to exit this mode by clicking the button again or you may accidentally end up with an extra fleet.  
 
 If you chose some other method to position your fleet, then the fleet will spawn at the location configured when you click the Spawn button.  
+## +Prebuilt  
+This button appears by itself when selected between the three fleet spawn methods: relative strength, fixed strength and prebuilt fleet flying formations. Click it to see the other two fleet options followed by the options specific to prebuilt fleet formations.  
+Empty Epsilon has a feature that allows ships to fly in formation. One ship is the leader and one or more ships are given the order to fly in formation. The followers will stay in formation until they detect an enemy at which point they will break formation to attack. This option is called prebuilt because I limit the leaders and the followers based on experimentation. Ships with warp or jump drive make poor leaders because the followers cannot maintain formation. Similarly, lead ships with faster impulse speeds than the followers don't work well either. I put this option in because it simply looks cool to have ships fly in formation.  
+### +Shape  
+This button lets you select the formation shape. They are described as letters on the page where the ships are flying to the top of the page. You get several general shape categories to choose from. Once a shape is selected, the +Shape button text is modified to show the shape selected as well as the strength value of the fleet. A default lead ship and followers are determined. They can be changed using the +Composition button. 
+#### +V  
+In this shape category, the leader is at the point of the V and the followers precede the leader along the arms.  
+- V  
+The default V shape has the arms at 60 degrees from the point. Each arm consists of one ship.  
+- V4  
+The V4 shape has 4 ships in the arms, two on each side.  
+- Vac  
+"ac" = acute angle: the arms are at 30 degrees instead of 60. One ship per arm.  
+- Vac4  
+"ac" = acute angle: the arms are at 30 degrees instead of 60. Two ships per arm.  
+#### +A  
+In this shape category, the leader is at the point of the A and the followers trail behind along the arms. There are no ships at the cross bar.  
+- A  
+The default A shape has the arms at 60 degrees from the point. Each arm consists of one ship.  
+- A4  
+The A4 shape has 4 ships in the arms, two on each arm.  
+- Aac  
+"ac" = acute angle: the arms are at 30 degrees instead of 60. One ship per arm.  
+- Aac4  
+"ac" = acute angle: the arms are at 30 degrees instead of 60. Two ships per arm.  
+#### +Line  
+In this shape category the ships are in a line. It could be two kinds of diagonal, horizontal or vertical. The leader is in the middle. This formation is particularly difficult to maintain, so don't be surprised if the line is bent.  
+- /  
+The right arm leads, the left arm trails, both at 60 degrees. One ship per arm.  
+- /ac  
+"ac" = acute angle: the arms are 30 degrees instead of 60.  
+- -  
+Each ship is 90 degrees from the lead. One ship in each arm. 
+- -4  
+Each ship is 90 degrees from the lead. Two ships in each arm.  
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
