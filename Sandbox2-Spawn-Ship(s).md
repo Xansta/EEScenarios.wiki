@@ -258,12 +258,14 @@ The shapes angle at 60 degrees unless "ac" appears in the name. In that case (ac
 In this shape category, the leader is at the point of the V and the followers precede the leader along the arms.  
 - V  
 Each arm consists of one ship.  
+![Screen Shot 2023-04-10 at 10 38 48 AM](https://user-images.githubusercontent.com/35241832/230936505-da0dd58c-cf7d-493e-ac69-d102c651a38c.png)  
 - V4  
 The V4 shape has 4 ships in the arms, two on each side.  
 - Vac  
 One ship per arm.  
 - Vac4  
 Two ships per arm.  
+![Screen Shot 2023-04-10 at 10 40 51 AM](https://user-images.githubusercontent.com/35241832/230937227-ef42ca17-ca98-432b-a8e3-a158d0f7a5fb.png)  
 #### +A  
 In this shape category, the leader is at the point of the A and the followers trail behind along the arms. There are no ships at the cross bar.  
 - A  
