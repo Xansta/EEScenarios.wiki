@@ -333,6 +333,20 @@ Four arms, acute angle, one ship per arm.
 - Xac8  
 Four arms, two ships per arm, acute angle:  
 ![Screen Shot 2023-04-10 at 11 13 03 AM](https://user-images.githubusercontent.com/35241832/230943739-97c1e4c1-c4ad-446a-b7eb-2dcaddaa087d.png)  
+### +Curated Formation  
+These are fleet formations that have been placed in order of strength value. When you click the button, the 5-button list presented puts the fleet that matches the player's strength in the middle with two lower valued ones above it in the list and two higher valued ones above it. The selected fleet has periods surrounding the fleet strength number. The text in the button is: the leader type, the strength value and the follower type. Clicking a lower or higher fleet selects that fleet and puts the selected fleet in the middle with two lower valued fleets above it and two higher valued fleets below it. If you reach the bottom or the top of the curated fleet list, the selected fleet will be at the bottom or the top of the 5-button list with the periods surrounding the selected fleet.  
+
+The value used to determine the default curated fleet is the player's relative strength combined with whatever ratio was last set on the relative player strength option.  
+### +Composition  
+This is where you can select the leader type and follower type of the fleet formation.  
+#### +Lead  
+Select the lead type ship. The ships listed with an asterisk are the ones recommended for the current follower type. The one with two asterisks is the current lead type. If you select a non-asterisked type ship, the follower type will change to one of the recommended follower type ships.  
+#### +Follow  
+Select the follower type ship. The ships listed with an asterisk are the ones recommended for the current lead type. The one with two asterisks is the current follow type. If you select a non-asterisked type ship, the lead type will change to one of the recommended lead type ships.  
+### +Spacing 1.0  
+This allows you to change the spacing in the fleet formation. It starts at 1.0. The samples in the shape section above used a spacing value of 1.6. There are 5 choices in order. The selected value will have an asterisk in the button text. You can space them as closely together as 0.8 and as far apart as 3.0. The buttons reorder themselves when clicked to put the current selection in the middle where possible.  
+### Spawn Fleet  
+This is the penultimate step. Clicking this button changes the button text to >Spawn Fleet< so you can click where the fleet is supposed to be spawned. Then the button will change to >Set Fleet Target< so that you can click where it is supposed to go. Creation of the fleet with the ships in the proper position requires a fleet travel direction. After you set the fleet target, the button will return to the Spawn Fleet state. If you don't really want the fleet to move yet, select the leader and click the Idle button in the lower right of the GM screen. If you tell the whole fleet to go idle, they won't fly in formation when you activate the leader. Once you're ready for the leader to start leading the fleet, select the leader (and only the leader) and right click the destination point on the map.  
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
