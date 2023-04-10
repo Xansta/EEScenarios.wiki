@@ -293,8 +293,13 @@ One arm at zero degrees, one at 180 degrees.
 - \|4  
 Two ships per arm.  
 #### +M  
-The M shape has two followers leading at an angle and two more at 90 degrees on each side. 
+The M shape category roughly resembles the letter M.  
+- M  
+Two followers leading at an angle and two more at 90 degrees on each side. 
 ![Screen Shot 2023-04-10 at 10 00 59 AM](https://user-images.githubusercontent.com/35241832/230928251-efa6b655-d984-443c-aa91-611ab605ee76.png)  
+- M6  
+Three followers per arm:  
+![Screen Shot 2023-04-10 at 10 30 46 AM](https://user-images.githubusercontent.com/35241832/230934281-40eae2cc-d172-43b6-bb8b-fd1fa989d4f9.png)  
 
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
