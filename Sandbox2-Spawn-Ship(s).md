@@ -270,12 +270,14 @@ Two ships per arm.
 In this shape category, the leader is at the point of the A and the followers trail behind along the arms. There are no ships at the cross bar.  
 - A  
 Each arm consists of one ship.  
+![Screen Shot 2023-04-10 at 10 43 05 AM](https://user-images.githubusercontent.com/35241832/230938158-6a4d8530-c09c-4bcc-bd66-af546b8ae214.png)  
 - A4  
 The A4 shape has 4 ships in the arms, two on each arm.  
 - Aac  
 One ship per arm.  
 - Aac4  
 Two ships per arm.  
+![Screen Shot 2023-04-10 at 10 45 07 AM](https://user-images.githubusercontent.com/35241832/230938716-be5f8e7a-dd16-40f1-ae3d-5cdd9d072475.png)  
 #### +Line  
 In this shape category the ships are in a line. It could be two kinds of diagonal, horizontal or vertical. The leader is in the middle. This formation is particularly difficult to maintain, so don't be surprised if the line is bent.  
 - /  
