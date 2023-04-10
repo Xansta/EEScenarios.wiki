@@ -384,4 +384,16 @@ This button determines the distance from the selected object. The text of the bu
 This is the recommended default, now that we can access the click in the sandbox.  
 - Spawn Gnat 
 This button spawns the selected ship (Gnat in this example). If you chose to spawn your ship at the next click, you'll see this button change to >Spawn Gnat< (or whatever ship type you selected). This indicates that you are in the GM click mode and the next click will spawn the ship. Don't forget to turn off the GM click mode by clicking the button again or you may accidentally end up with another ship out there.  
-- List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection
+- List of buttons: custom enemy ships, unusual ships first followed by normal ships, alphabetic order; * indicates selection  
+# +Spawn Fighter Wing  
+![Screen Shot 2023-04-10 at 11 54 51 AM](https://user-images.githubusercontent.com/35241832/230951278-97907e1f-0570-43d4-848e-aee5ce157f09.png)  
+This is how you turn any CPU ship into a carrier. This button only appears if you already have a ship selected. So, if you don't see it, select a ship, go back a menu and return to +Spawn Ship(s). Once you click this button, you will see some additional buttons:  
+![Screen Shot 2023-04-10 at 11 57 03 AM](https://user-images.githubusercontent.com/35241832/230951802-34dd83e5-38e7-4ab7-84f6-93fbc17f7fed.png)  
+The default ship type for a fighter wing is the MT52 Hornet and the default wing size is 3. The bottom button spawns the wing. I recommend you reserve fighter wings for ships that don't warp or jump and ships that are heavier in nature (Atlantis, Starhammer, etc.)  
+## +Type  
+Set the fighter wing ship type here. The ship types available are primarily light beam type ships. I may add more later. The button with the asterisk shows which type has been selected.  
+## +Count  
+Set the number of ships in the fighter wing here. You can put between 2 and 9 fighters in your fighter wing. The current selection has an asterisk in the text of the button.  
+## Spawn Wing:Carrier Call Sign  
+This button spawns the fighter wing. The text after the colon (Carrier Call Sign) tells you what ship the fighter wing will appear from. The wing that is spawned will be given the order to defend the carrier. 
+
