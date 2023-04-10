@@ -304,7 +304,11 @@ Two followers leading at an angle and two more at 90 degrees on each side.
 - M6  
 Three followers per arm:  
 ![Screen Shot 2023-04-10 at 10 30 46 AM](https://user-images.githubusercontent.com/35241832/230934281-40eae2cc-d172-43b6-bb8b-fd1fa989d4f9.png)  
-
+- Mac  
+Two ships per arm, acute angle.  
+- Mac6  
+Three ships per arm, acute angle:  
+![Screen Shot 2023-04-10 at 10 50 10 AM](https://user-images.githubusercontent.com/35241832/230939607-1d3ac9e7-6a7e-47c6-9be6-e7d51793887b.png)  
 # +Spawn a Ship  
 [[images/SpawnAShip.png]]  
 This button lets you spawn a single sandbox custom ship. If you need a stock ship, use the Create... button near the lower left of the GM screen. The faction of the ship spawned is determined under the +Spawn Fleet button. Notice that there is a scroll bar to the right of the buttons. I generally try to avoid the scroll bar if possible for the button groups that appear. In this case, though, it should not be too bad. The unusual ships are at the top of the list, the rest are below. Beyond that grouping, the ship types are sorted alphabetically.
