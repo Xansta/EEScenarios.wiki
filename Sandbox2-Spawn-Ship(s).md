@@ -20,7 +20,7 @@ Additional relative strength examples: If 3 were the ratio value selected, the c
 - 5  
 - 8  
 
-Clicking this button allows you to choose between relative strength, fixed strength and prebuilt formation flying fleets. The buttons under these choices change to reflect the options available. When you first click this button, you see the option to switch to fixed strength fleet, switch to prebuilt formation fleet then three buttons that allow you to change the relative strength ratio. THe ratio buttons have an asterisk showing the current selected ratio. The default starting ratio is 1.
+Clicking this button allows you to choose between relative strength, fixed strength and prebuilt formation flying fleets. The buttons under these choices change to reflect the options available. When you first click this button, you see the option to switch to fixed strength fleet, switch to prebuilt formation fleet then three buttons that allow you to change the relative strength ratio. The ratio buttons have an asterisk showing the current selected ratio. The default starting ratio is 1.
 ## +Set Fixed Strength  
 This button lets the GM determine the numerical strength of the enemy fleet rather than using a relative strength. If this option has been selected, the numerical value will appear as part of the button text along with an asterisk. Clicking this button allows to switch to relative strength, switch to prebuilt formation fleets or lets you raise or lower the fixed strength by 50.  
 - 250 - 50 = 200  
