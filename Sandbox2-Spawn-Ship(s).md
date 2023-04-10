@@ -278,7 +278,7 @@ In this shape category the ships are in a line. It could be two kinds of diagona
 The right arm leads, the left arm trails, both at 60 degrees. One ship per arm.  
 - /ac  
 "ac" = acute angle: the arms are 30 degrees instead of 60.  
-- -  
+- \-  
 Each ship is 90 degrees from the lead. One ship in each arm. 
 - -4  
 Each ship is 90 degrees from the lead. Two ships in each arm.  
