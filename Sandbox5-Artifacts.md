@@ -1,4 +1,4 @@
-[[images/OrderShip.png]]  
+[[images/Artifacts.png]]  
 Artifacts sort of fill in for a variety or purposes.
 # +Drop Point  
 Drop points cover anything where the ship needs a marker to go do something.  
