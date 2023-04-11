@@ -1,4 +1,4 @@
-[[images/TweakTerrain.png]]
+![Screen Shot 2023-04-11 at 6 38 09 PM](https://user-images.githubusercontent.com/35241832/231311469-6ca5a1c9-7091-48e7-a445-ca2dfc0dbf9b.png)  
 # +Update Editor  
 Certain objects in the sandbox have specifically been designed to be edited on the fly. This button takes you to the options to edit the objects. Select the object and click the +Edit Selected button. 
 ## +Edit Selected  
