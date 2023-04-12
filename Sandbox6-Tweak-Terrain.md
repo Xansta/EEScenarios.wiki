@@ -8,6 +8,7 @@ List of buttons to edit aspects of the selected object. If there are not edit op
 # +Bodies/Nebulae  
 This opens up buttons to handle asteroids, planets and nebulae.
 ![Screen Shot 2023-04-11 at 6 41 25 PM](https://user-images.githubusercontent.com/35241832/231311751-1fb79cb7-8767-4ae3-9b47-f41172fb2092.png)  
+You'll see the +Select Asteroid/Nebula button if you don't have an asteroid or a nebula selected. You'll see the Pulse Asteroid button if you have an asteroid selected. You'll see the Tweak Neb button if you have a nebula selected.
 ## Planet+  
 This is where you can add or tweak planets
 ![Screen Shot 2023-04-11 at 6 43 59 PM](https://user-images.githubusercontent.com/35241832/231312030-efee3d07-4073-48fe-badb-fde393c6157a.png)  
@@ -26,8 +27,159 @@ Decrease the size by 5U, Current size is at the end of the text of the button
   - v1U from 5.0U  
 Decrease the size by 1U, Current size is at the end of the text of the button  
 - +Plane 0.0U  
-This allows you to set the distance of the planet from the movement plane. Between the planet radius and the distance from the movement plane, the collision radius is determined. Once the planet is created, the collision radius is set and can't be changed. This is why I want to set these things prior to planet creation. I understand that future EE versions will have this limitation addressed, but for now, it's a problem.  
+This allows you to set the distance of the planet from the movement plane of the planet you're about to add. Positive values are above the plane, negative values are below the plane. Between the planet radius and the distance from the movement plane, the collision radius is determined. Once the planet is created, the collision radius is set and can't be changed. This is why I want to set these things prior to planet creation. I understand that future EE versions will have this limitation addressed, but for now, it's a problem.  
   - ^1U from 0.0U  
+Increase the distance from the movement plane by 1U, current distance is at the end of the text of the button  
+  - ^5U from 0.0U  
+Increase the distance from the movement plane by 5U, current distance is at the end of the text of the button  
+  - v5U from 0.0U  
+Decrease the distance from the movement plane by 5U, current distance is at the end of the text of the button  
+  - v1U from 0.0U  
+Decrease the distance from the movement plane by 1U, current distance is at the end of the text of the button  
+- + Surface P1 Lush
+This lets you select a surface texture for the planet you are about to add. The P1 Lush part of the text on the button represents the selected surface texture. Names given are made up and not necessarily completely representative. They're there to enhance the numbers. P = Planet, G = Gas giant, M = Moon, S = Star
+  - P1 Lush  
+  - P2 Mercury  
+  - P3 Mars  
+  - P4 Dagobah  
+  - P5 Venus  
+  - P Earth  
+  - G1 Jupiter  
+  - G2 Saturn  
+  - G3 Uranus  
+  - M1 Standard  
+  - M2 Ganymede  
+  - M3 Antique  
+  - S1 Star  
+- Add Planet  
+Once you've got all the parameters set to your liking, click this button to go into add planet mode. The button text will change to >Add Planet< meaning the next click on the screen will add the planet based on the parameters you've selected. Click the button again to exit the Add Planet mode. If you forget, you might accidentally add another planet.
+### +Surface  
+This button lets you change the surface texture of a planet you've selected.  
+- G1 Jupiter  
+- G2 Saturn  
+- G3 Uranus  
+- M1 Standard  
+- M2 Ganymede  
+- M3 Antique  
+- P1 Lush  
+- P2 Mercury  
+- P3 Mars  
+- P4 Dagobah  
+- P5 Venus  
+- P Earth  
+- S1 Star  
+### +Size  
+This button lets you change the size or radius of a planet that you have selected. 1000 = 1 unit, 500 = 1/2 unit, 100 = 1/10 unit. 
+- ^100 from 750.0  
+Increase radius by 100, current radius is at the end of the text on the button  
+- ^500 from 750.0  
+Increase radius by 500, current radius is at the end of the text on the button  
+- v500 from 750.0  
+Decrease radius by 500, current radius is at the end of the text on the button  
+- v100 from 750.0  
+Decrease radius by 100, current radius is at the end of the text on the button  
+### +Plane  
+This button lets you change the distance from the movement plane of a planet that you have selected. 1000 = 1 unit, 500 = 1/2 unit, 100 = 1/10 unit. Currently, this does not change the collision radius even though it should. Positive numbers are above the moving plane, negative numbers are below the moving plane.  
+- ^100 from 0  
+Increase distance from moving plane by 100, current distance is at the end of the text on the button  
+- ^500 from 0  
+Increase distance from moving plane by 500, current distance is at the end of the text on the button  
+- v500 from 0  
+Decrease distance from moving plane by 500, current distance is at the end of the text on the button  
+- v100 from 0  
+Decrease distance from moving plane by 100, current distance is at the end of the text on the button  
+### +Axial Rotation  
+This lets you determine how many seconds it takes for the planet to complete one rotation. The smaller the number, the faster the rotation.  
+- ^10 from 0  
+Increase the axial rotation seconds by 10, the current number of seconds is at the end of the text on the button  
+- ^100 from 0  
+Increase the axial rotation seconds by 100, the current number of seconds is at the end of the text on the button  
+- ^500 from 0  
+Increase the axial rotation seconds by 500, the current number of seconds is at the end of the text on the button  
+- v500 from 0  
+Decrease the axial rotation seconds by 500, the current number of seconds is at the end of the text on the button  
+- v100 from 0  
+Decrease the axial rotation seconds by 100, the current number of seconds is at the end of the text on the button  
+- v10 from 0  
+Decrease the axial rotation seconds by 10, the current number of seconds is at the end of the text on the button  
+### +Atmosphere  
+This lets you set the parameters related to the planet atmosphere  
+#### Atmos-texture No  
+This toggles between having an atmosphere texture and not having an atmosphere texture. There's only one to choose from.
+#### +Atmos-color  
+This lets you set the numeric color value for the atmosphere. There's a red green and blue value.
+- +Red  
+  - ^.01 from 0.00  
+Increase the color value by .01, the current color value is at the end of the text on the button  
+  - ^.1 from 0.00  
+Increase the color value by .1, the current color value is at the end of the text on the button  
+  - v.1 from 0.00  
+Decrease the color value by .1, the current color value is at the end of the text on the button  
+  - v.01 from 0.00  
+Decrease the color value by .01, the current color value is at the end of the text on the button  
+- +Green  
+  - ^.01 from 0.00  
+Increase the color value by .01, the current color value is at the end of the text on the button  
+  - ^.1 from 0.00  
+Increase the color value by .1, the current color value is at the end of the text on the button  
+  - v.1 from 0.00  
+Decrease the color value by .1, the current color value is at the end of the text on the button  
+  - v.01 from 0.00  
+Decrease the color value by .01, the current color value is at the end of the text on the button  
+- +Blue  
+  - ^.01 from 0.00  
+Increase the color value by .01, the current color value is at the end of the text on the button  
+  - ^.1 from 0.00  
+Increase the color value by .1, the current color value is at the end of the text on the button  
+  - v.1 from 0.00  
+Decrease the color value by .1, the current color value is at the end of the text on the button  
+  - v.01 from 0.00  
+Decrease the color value by .01, the current color value is at the end of the text on the button  
+#### +Cloud Texture  
+This lets you select the texture to be used as clouds for the planet. The names are arbitrary and not necessarily representative. The button with the asterisk indicates the cloud texture currently selected.  
+- C1 Standard  
+- C2 Light  
+- C3 Heavy  
+- None  
+#### +Cloud Radius  
+This lets you set the radius of the clouds from the planet. This gives the clouds a more three dimensional look. Changing the planet radius automatically sets the cloud radius to some EE default that's relative to the planet radius.
+- ^10 from 850.0  
+Increase the cloud radius by 10, the current value is at the end of the text on the button  
+- ^100 from 850.0  
+Increase the cloud radius by 100, the current value is at the end of the text on the button  
+- v100 from 850.0  
+Decrease the cloud radius by 100, the current value is at the end of the text on the button  
+- v10 from 850.0  
+Decrease the cloud radius by 10, the current value is at the end of the text on the button  
+### +Orbiter  
+This lets you set one planet to orbit another planet. Make sure you have a planet selected. Then you select another planet to orbit the first selected planet. The orbiting planet is called the orbiter.
+- Select Orbiter  
+Click this button once you have selected the orbiter. Once an orbiter is determined, other buttons will appear to change information about the orbit of the orbiter.
+  - +Time  
+This is where you set how many seconds it takes to orbit. The smaller the number, the faster the orbit.
+    - ^10 from 0  
+Increase orbit time by 10 seconds, the current orbit time is shown at the end of the text on the button  
+    - ^100 from 0  
+Increase orbit time by 100 seconds, the current orbit time is shown at the end of the text on the button  
+    - v100 from 0
+Decrease orbit time by 100 seconds, the current orbit time is shown at the end of the text on the button  
+    - v10 from 0
+Decrease orbit time by 10 seconds, the current orbit time is shown at the end of the text on the button  
+  - +Distance  
+This is where you set how far away the orbiter is from the planet it is orbiting. The distance is measured in units from the center of each.
+    - ^.1U from 45.000U  
+Increase distance by .1U, the current distance is shown at the end of the text on the button  
+    - ^1U from 45.000U  
+Increase distance by 1U, the current distance is shown at the end of the text on the button  
+    - v1U from 45.000U
+Decrease distance by 1U, the current distance is shown at the end of the text on the button  
+    - v.1U from 45.000U  
+Decrease distance by .1U, the current distance is shown at the end of the text on the button  
+- +Add Orbiter  
+Like Add Planet, this lets you add an orbiter.
+## +Asteroid Contents  
+This allows you to set the minerals for an asteroid. Useful for those times when a player has a ship capable of mining.  
+
 # Pulse Asteroid  
 This button pulses the selected asteroid. This only works for the asteroids in the Icarus region near station Speculator (sectors J4 - L8).  
 # Jump Corridor Off 
