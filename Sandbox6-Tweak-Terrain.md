@@ -5,6 +5,29 @@ Certain objects in the sandbox have specifically been designed to be edited on t
 If an object has aspects that can be edited, they will show up as buttons after you click this button.  
 ### --object edit--  
 List of buttons to edit aspects of the selected object. If there are not edit options for the object, no buttons will show up.  
+# +Bodies/Nebulae  
+This opens up buttons to handle asteroids, planets and nebulae.
+![Screen Shot 2023-04-11 at 6 41 25 PM](https://user-images.githubusercontent.com/35241832/231311751-1fb79cb7-8767-4ae3-9b47-f41172fb2092.png)  
+## Planet+  
+This is where you can add or tweak planets
+![Screen Shot 2023-04-11 at 6 43 59 PM](https://user-images.githubusercontent.com/35241832/231312030-efee3d07-4073-48fe-badb-fde393c6157a.png)  
+### Select Planet  
+This button will be present if you have not yet selected a planet. It will show Change Planet if you've already selected a planet plus more buttons will be revealed. If you don't have a planet selected when you click this button, you'll get a message telling you to select a planet. The planet you select will remain selected or remembered as the current selected planet until you change it or you go back to the Bodies/Nebula set of buttons. The subsequent planet manipulation action swill be taken on the remembered selected planet.  
+### +Add Planet  
+The built in button that lets you create a planet defaults to a 5 unit radius planet on the movement plane without any texture, atmosphere or cloud layer. This was added so that some of those things could be set before the planet is created.
+- +Size 5.0U  
+This allows you to set the size of the planet you're about to add.  
+  - ^1U from 5.0U  
+Increase the size by 1U, Current size is at the end of the text of the button  
+  - ^5U from 5.0U
+Increase the size by 5U, Current size is at the end of the text of the button  
+  - v5U from 5.0u  
+Decrease the size by 5U, Current size is at the end of the text of the button  
+  - v1U from 5.0U  
+Decrease the size by 1U, Current size is at the end of the text of the button  
+- +Plane 0.0U  
+This allows you to set the distance of the planet from the movement plane. Between the planet radius and the distance from the movement plane, the collision radius is determined. Once the planet is created, the collision radius is set and can't be changed. This is why I want to set these things prior to planet creation. I understand that future EE versions will have this limitation addressed, but for now, it's a problem.  
+  - ^1U from 0.0U  
 # Pulse Asteroid  
 This button pulses the selected asteroid. This only works for the asteroids in the Icarus region near station Speculator (sectors J4 - L8).  
 # Jump Corridor Off 
